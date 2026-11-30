@@ -93,6 +93,27 @@ export PATH="$NODE_DIR:$PATH"
 cd "$PROJECT_DIR"
 log() { echo "[$(date '+%H:%M:%S')] $*"; }
 
+# Capture the actual output for each build/check step, keeping temporary logs private.
+run_checked_stage() {
+  local stage="$1" log_file rc
+  shift
+  log_file="$(mktemp "${TMPDIR:-/tmp}/rebocap-build.XXXXXXXX")"
+  chmod 600 "$log_file"
+  if "$@" 2>&1 | tee "$log_file"; then
+    rm -f "$log_file"
+    return 0
+  else
+    rc=${PIPESTATUS[0]}
+    if [ "$rc" -eq 0 ]; then rc=1; fi
+    if ! "$NODE_BIN" "$PROJECT_DIR/scripts/deploy-error-report.mjs" "$log_file" "$stage"; then
+      notify_feishu "failure" "${stage} 失败（退出码 ${rc}），错误报告或飞书通知生成失败，请检查服务器日志。"
+    fi
+    rm -f "$log_file"
+    LAST_ERROR="sent"
+    return "$rc"
+  fi
+}
+
 # ─── Disk guard & pre-build cleanup (D + C) ─────────────────
 # 目的：磁盘写满时 git 只会抛 "fatal: ..." 并以 128 退出，告警里看不出是磁盘问题。
 #       这里在写入磁盘之前显式检查，并在构建前清掉无上限增长的构建缓存。
@@ -238,25 +259,19 @@ log "Synced to origin/main (${REMOTE_COMMIT_FOR_MSG:-forced})"
 # 核心修改：使用原生构建，保障跨语言路由，同时限制内存
 log "Building Docusaurus natively (all locales)..."
 log "Clearing Docusaurus cache..."
-npx docusaurus clear
+run_checked_stage "清理 Docusaurus 缓存" npx docusaurus clear
 
 # 移除画蛇添足的 for 循环，让 Docusaurus 原生一口气按顺序编译
 # 这样不仅能恢复完美的语言菜单，还能恢复根目录的自动跳转
-NODE_OPTIONS="--max-old-space-size=1536" npx docusaurus build 2>&1
-
-if [ ${PIPESTATUS[0]} -ne 0 ]; then
-    log "Docusaurus native build FAILED!"
-    LAST_ERROR="sent"
-    notify_feishu "failure" "Docusaurus 原生全量编译失败，请检查日志。"
-    exit 1
-fi
+run_checked_stage "Docusaurus 多语言编译" env NODE_OPTIONS="--max-old-space-size=1536" npx docusaurus build
 
 # 构建成功后，将 build 产物移动到暂存区
 log "Checking source-rendered legacy heading aliases and internal page links..."
-"$NODE_BIN" "$PROJECT_DIR/scripts/check-sidebars.mjs"
-"$NODE_BIN" "$PROJECT_DIR/scripts/check-anchor-aliases.mjs"
-"$NODE_BIN" "$PROJECT_DIR/scripts/check-media-layout.mjs"
-"$NODE_BIN" "$PROJECT_DIR/scripts/check-internal-links.mjs"
+run_checked_stage "侧边栏检查" "$NODE_BIN" "$PROJECT_DIR/scripts/check-sidebars.mjs"
+run_checked_stage "公告检查" "$NODE_BIN" "$PROJECT_DIR/scripts/check-announcements.mjs"
+run_checked_stage "兼容锚点检查" "$NODE_BIN" "$PROJECT_DIR/scripts/check-anchor-aliases.mjs"
+run_checked_stage "媒体布局检查" "$NODE_BIN" "$PROJECT_DIR/scripts/check-media-layout.mjs"
+run_checked_stage "站内链接检查" "$NODE_BIN" "$PROJECT_DIR/scripts/check-internal-links.mjs"
 rm -rf "$STAGING_DIR"
 mv build "$STAGING_DIR"
 
@@ -293,7 +308,7 @@ log "Docusaurus sequential build OK"
 # ── 2. Pagefind 内存保护 ──────────────────────────────────────────────
 log "Running pagefind..."
 # 核心修改：pagefind 同样极其消耗内存和 CPU，限制其并发线程数为 1（默认是全核心跑满，会卡死单核服务器）
-npx pagefind --site "$STAGING_DIR" 2>&1
+run_checked_stage "Pagefind 搜索索引" npx pagefind --site "$STAGING_DIR"
 
 # ═══════════════════════════════════════════════════════════
 # Step 5 — Publish to nginx serving directory
