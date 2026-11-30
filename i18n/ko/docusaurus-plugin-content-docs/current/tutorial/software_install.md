@@ -40,26 +40,16 @@ title: "소프트웨어 다운로드"
 <span class="os-switch-download-meta">정식 버전 · 현재 Release</span>
 <span class="os-switch-download-date">업데이트 날짜: 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/img/files/rebocap_release_v02_beta02.exe">
-<span class="os-switch-download-main">Rebocap V02 Beta02 다운로드</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<span class="os-switch-download-main">Rebocap V02 Beta03 다운로드</span>
 <span class="os-switch-download-meta">Beta 버전 · 공개 테스트</span>
-<span class="os-switch-download-date">업데이트 날짜: 2026.02.24</span>
-</a>
-<a class="os-switch-download" data-gray-release-download="true" href="https://doc.rebocap.com/files/rebocap_v02_beta02.2_gray02-2.exe" title="rebocap_v02_beta02.2_gray02-2.exe">
-<span class="os-switch-download-main">Rebocap V02 Beta02.2 gray02-2 다운로드</span>
-<span class="os-switch-download-meta">Beta 버전 · 그레이 테스트</span>
-<span class="os-switch-download-date">업데이트 날짜: 2026.11.11</span>
+<span class="os-switch-download-date">업데이트 날짜: 2026.11.30</span>
 </a>
 </div>
 
-<p class="os-firmware-warning">리시버 V8 펌웨어에서 비정상 연결 끊김 버그가 발견되어 USB 리시버를 자주 뽑았다가 다시 연결해야 합니다.<br>V7을 유지하거나 V9 펌웨어 출시를 기다려 주세요.<br>이미 V8인 리시버는 V7로 되돌려 주세요.</p>
-
-
-
-
 - 버전 선택: \
   V01 - 자기장이 안정적인 환경에 적합하며, 춤출 때 사용하기 좋습니다.<br />
-  V02 Beta02.2(gray02-2) - 일부 새로운 UI 모듈을 체험하고 싶거나, 플레이 영역에 금속 부품이 많거나 트램펄린 등 자기장 환경이 좋지 않은 영역에서 사용합니다.<br />
+  V02 Beta03 - 일부 새로운 UI 모듈을 체험하고 싶거나, 플레이 영역에 금속 부품이 많거나 트램펄린 등 자기장 환경이 좋지 않은 영역에서 사용합니다.<br />
 
 
 - 시스템 드라이브가 아닌 다른 드라이브에 설치하는 것을 권장합니다 (C 드라이브에 설치하지 마세요).
@@ -80,6 +70,8 @@ title: "소프트웨어 다운로드"
    &emsp;&emsp;&emsp; (미공개) release_v02 beta02.1 - ◼️트래커 : V16  ,  📡리시버 : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️트래커 : V16 ,  📡리시버 : V6 / V7 / V8 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03 - ◼️트래커 : V18 ,  📡리시버 : V9 <br /> 
 
 
 
@@ -433,6 +425,36 @@ Android 버전은 `.apk` 설치 패키지를 사용합니다:
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Windows 업데이트 내역</p>
+
+#### 2026-11-30 업데이트: Rebocap Release V02 Beta03
+
+**펌웨어**
+1. 📡 리시버 펌웨어 V9
+    > V8에서 발생하던 연결 불안정(USB를 반복해서 뽑았다 꽂아야 복구되는 문제)을 수정했습니다.
+
+2. ◼️ 트래커 펌웨어 V18
+    > 비항자기 모드는 사실상 재구성했습니다. 항자기 모드에서는 자세가 되돌아오지 않던 일부 상황을 수정했고,<br>강한 자기장 간섭 후 자기장이 올바른 값으로 캘리브레이션되지 않던 문제도 수정했습니다.
+
+**소프트웨어**
+1. SteamVR 고프레임 모드
+    > 고프레임 모드를 추가해 움직임이 훨씬 부드러워졌습니다.
+
+    ![V02 Beta03 전후 비교: VR 트래킹이 더 부드러워짐](/img/softawre_install/v02_beta03_vr_compare.gif)
+
+2. 더블 탭 개선
+    > 더 쉽게 인식되고 오작동이 크게 줄었으며, 더블 탭 동작을 자유롭게 지정할 수 있습니다.
+
+3. 캘리브레이션 자동 적응
+    > 캘리브레이션 속도가 크게 빨라졌습니다.
+
+4. UI 업데이트
+    > 화면과 조작이 더 편해졌습니다.
+
+5. 알려진 버그를 수정하고 전반적인 사용감을 개선했습니다.
+
+**비고**
+- 새 3D 엔진은 GPU 자동 클럭 조절을 지원합니다. 작업 관리자의 GPU 사용률이 높게 보일 수 있지만 이는 클럭 조절에 따른 표시 차이일 뿐 버그가 아닙니다. 실제 성능은 이전과 비슷하고 전력 소모는 오히려 줄어들며, 내장 그래픽 사용률은 더 낮습니다.
+- 패키지의 dll / exe / pyd가 모두 디지털 서명되어 백신 오탐이 줄어듭니다.
 
 #### 2026-11-11 업데이트
 

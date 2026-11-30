@@ -49,26 +49,16 @@ Beta 版本为公开测试版本，应对磁场干扰明显的区域效果更好
 <span class="os-switch-download-meta">正式版本 · 当前 Release</span>
 <span class="os-switch-download-date">更新时间：2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/img/files/rebocap_release_v02_beta02.exe">
-<span class="os-switch-download-main">下载 Rebocap V02 Beta02</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<span class="os-switch-download-main">下载 Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Beta 版本 · 公开测试</span>
-<span class="os-switch-download-date">更新时间：2026.02.24</span>
-</a>
-<a class="os-switch-download" data-gray-release-download="true" href="https://doc.rebocap.com/files/rebocap_v02_beta02.2_gray02-2.exe" title="rebocap_v02_beta02.2_gray02-2.exe">
-<span class="os-switch-download-main">下载 Rebocap V02 Beta02.2 gray02-2</span>
-<span class="os-switch-download-meta">Beta 版本 · 灰度测试</span>
-<span class="os-switch-download-date">更新时间：2026.11.11</span>
+<span class="os-switch-download-date">更新时间：2026.11.30</span>
 </a>
 </div>
 
-<p class="os-firmware-warning">接收器 V8 固件发现异常断连 bug，导致需要频繁拔插 USB 接收器。<br>请保持在 V7，或等待 V9 固件发布，<br>已经处于 V8 固件的接收器刷回 V7。</p>
-
-
-
-
 - 版本选择：\
   V01 - 适合磁场稳定的环境，适用于跳舞。<br />
-  V02 Beta02.2（gray02-2）- 想体验部分新的ui模块，以及游玩区域金属件多、弹簧床等磁场环境不良的区域使用。<br />
+  V02 Beta03 - 想体验部分新的ui模块，以及游玩区域金属件多、弹簧床等磁场环境不良的区域使用。<br />
 
 
 - 推荐安装在非系统盘（不要装在 C 盘）。
@@ -89,6 +79,8 @@ Beta 版本为公开测试版本，应对磁场干扰明显的区域效果更好
    &emsp;&emsp;&emsp; (未公开) release_v02 beta02.1 - ◼️tracker : V16  ,  📡receiver : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16 ,  📡receiver : V6 / V7 / V8 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18 ,  📡receiver : V9 <br /> 
 
 
 
@@ -441,6 +433,36 @@ Android 版使用 `.apk` 安装包：
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Windows 更新日志</p>
+
+#### 2026-11-30 更新: rebocap Release V02 Beta03
+
+**固件**
+1. 📡 接收器固件 V9
+    > 修复 V8 固件连接不稳定、需要反复拔插 USB 才能恢复的问题。
+
+2. ◼️ 追踪器固件 V18
+    > 非抗磁模式相当于一次重构；抗磁模式修复部分场景「不回正」的问题，<br>并修复强磁干扰后磁场无法校准到正确数值的问题。
+
+**软件**
+1. SteamVR 高帧率模式
+    > 新增高帧率模式，画面更顺滑。
+
+    ![V02 Beta03 前后对比：VR 流畅度提升](/img/softawre_install/v02_beta03_vr_compare.gif)
+
+2. 双击优化
+    > 更容易触发，误触概率大幅降低；双击动作支持自由分配。
+
+3. 校准流程支持自适应
+    > 校准速度大幅提升。
+
+4. UI 更新
+    > 界面与操作体验更人性化。
+
+5. 修复若干已知 bug，整体体验优化。
+
+**备注**
+- 新版 3D 引擎支持 GPU 自动调度降频：任务管理器里 GPU 占用看起来会变高，这是频率调度导致的显示差异，不是 bug；实际性能与之前接近，原则上更省电，集显占用更低。
+- 安装包内的 dll / exe / pyd 已全部完成数字签名，对杀毒软件更友好，误报更少。
 
 #### 2026-11-11 更新
 

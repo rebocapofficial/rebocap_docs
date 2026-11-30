@@ -39,26 +39,16 @@ La version Beta est une version de test publique ; elle est plus efficace dans l
 <span class="os-switch-download-meta">Version officielle · Release actuelle</span>
 <span class="os-switch-download-date">Date de mise à jour : 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/img/files/rebocap_release_v02_beta02.exe">
-<span class="os-switch-download-main">Télécharger Rebocap V02 Beta02</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<span class="os-switch-download-main">Télécharger Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Version Beta · Test public</span>
-<span class="os-switch-download-date">Date de mise à jour : 2026.02.24</span>
-</a>
-<a class="os-switch-download" data-gray-release-download="true" href="https://doc.rebocap.com/files/rebocap_v02_beta02.2_gray02-2.exe" title="rebocap_v02_beta02.2_gray02-2.exe">
-<span class="os-switch-download-main">Télécharger Rebocap V02 Beta02.2 gray02-2</span>
-<span class="os-switch-download-meta">Version Beta · Déploiement progressif</span>
-<span class="os-switch-download-date">Date de mise à jour : 2026.11.11</span>
+<span class="os-switch-download-date">Date de mise à jour : 2026.11.30</span>
 </a>
 </div>
 
-<p class="os-firmware-warning">Un bug de déconnexion anormale a été détecté dans le firmware V8 du récepteur, obligeant à débrancher et rebrancher fréquemment le récepteur USB.<br>Restez en V7 ou attendez la sortie du firmware V9.<br>Les récepteurs déjà en V8 doivent être reflashés en V7.</p>
-
-
-
-
 - Sélection de la Version :\
   V01 - Convient aux environnements à champ magnétique stable et à la danse.<br />
-  V02 Beta02.2 (gray02-2)- Pour découvrir certains nouveaux modules d'interface utilisateur, et pour les zones où l'environnement magnétique est médiocre (nombreuses pièces métalliques, trampolines, etc.).<br />
+  V02 Beta03 - Pour découvrir certains nouveaux modules d'interface utilisateur, et pour les zones où l'environnement magnétique est médiocre (nombreuses pièces métalliques, trampolines, etc.).<br />
 
 
 - Il est recommandé de l'installer sur un disque non système (ne pas installer sur le lecteur C).
@@ -79,6 +69,8 @@ La version Beta est une version de test publique ; elle est plus efficace dans l
    &emsp;&emsp;&emsp; (Non publié) release_v02 beta02.1 - ◼️tracker : V16  ,  📡récepteur : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16 ,  📡récepteur : V6 / V7 / V8 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18 ,  📡récepteur : V9 <br /> 
 
 
 
@@ -423,6 +415,36 @@ La version Android utilise le paquet d'installation `.apk` :
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Notes de mise à jour Windows</p>
+
+#### Mise à jour du 2026-11-30 : Rebocap Release V02 Beta03
+
+**Firmware**
+1. 📡 Firmware du récepteur V9
+    > Corrige la connexion instable introduite par la V8, qui obligeait à débrancher puis rebrancher l’USB.
+
+2. ◼️ Firmware du tracker V18
+    > Le mode non antimagnétique est quasiment réécrit ; le mode antimagnétique corrige des cas où la pose ne revenait pas en place,<br>et corrige le champ magnétique qui ne se calibrait pas à la bonne valeur après de fortes interférences.
+
+**Logiciel**
+1. Mode SteamVR à haute fréquence d’images
+    > Nouveau mode haute fréquence, avec un rendu nettement plus fluide.
+
+    ![V02 Beta03 avant / après : suivi VR plus fluide](/img/softawre_install/v02_beta03_vr_compare.gif)
+
+2. Amélioration du double-tap
+    > Plus facile à déclencher, beaucoup moins de faux déclenchements, et l’action peut être assignée librement.
+
+3. Calibration adaptative
+    > La calibration est bien plus rapide.
+
+4. Mise à jour de l’interface
+    > Interface et interactions plus agréables.
+
+5. Correction de plusieurs bugs et amélioration générale de l’expérience.
+
+**Remarques**
+- Le nouveau moteur 3D gère l’ajustement automatique de fréquence du GPU : le Gestionnaire des tâches peut afficher une utilisation GPU plus élevée. C’est un effet d’affichage dû à la modulation de fréquence, pas un bug ; les performances réelles sont proches et la consommation devrait être plus faible, avec une utilisation réduite sur GPU intégré.
+- Tous les dll / exe / pyd du paquet sont désormais signés numériquement, ce qui limite les faux positifs des antivirus.
 
 #### Mise à jour du 2026-11-11
 

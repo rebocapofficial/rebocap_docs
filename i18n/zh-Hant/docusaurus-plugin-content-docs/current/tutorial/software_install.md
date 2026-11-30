@@ -49,26 +49,16 @@ Beta 版本為公開測試版本，應對磁場干擾明顯的區域效果更好
 <span class="os-switch-download-meta">正式版本 · 目前 Release</span>
 <span class="os-switch-download-date">更新時間：2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/img/files/rebocap_release_v02_beta02.exe">
-<span class="os-switch-download-main">下載 Rebocap V02 Beta02</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<span class="os-switch-download-main">下載 Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Beta 版本 · 公開測試</span>
-<span class="os-switch-download-date">更新時間：2026.02.24</span>
-</a>
-<a class="os-switch-download" data-gray-release-download="true" href="https://doc.rebocap.com/files/rebocap_v02_beta02.2_gray02-2.exe" title="rebocap_v02_beta02.2_gray02-2.exe">
-<span class="os-switch-download-main">下載 Rebocap V02 Beta02.2 gray02-2</span>
-<span class="os-switch-download-meta">Beta 版本 · 灰度測試</span>
-<span class="os-switch-download-date">更新時間：2026.11.11</span>
+<span class="os-switch-download-date">更新時間：2026.11.30</span>
 </a>
 </div>
 
-<p class="os-firmware-warning">接收器 V8 韌體發現異常斷連 bug，導致需要頻繁拔插 USB 接收器。<br>請保持在 V7，或等待 V9 韌體發布，<br>已經處於 V8 韌體的接收器刷回 V7。</p>
-
-
-
-
 - 版本選擇：\
   V01 - 適合磁場穩定的環境，適用於跳舞。<br />
-  V02 Beta02.2（gray02-2）- 想體驗部分新的 UI 模組，以及在遊玩區域金屬件多、彈簧床等磁場環境不良的區域使用。<br />
+  V02 Beta03 - 想體驗部分新的 UI 模組，以及在遊玩區域金屬件多、彈簧床等磁場環境不良的區域使用。<br />
 
 
 - 推薦安裝在非系統碟（不要裝在 C 碟）。
@@ -89,6 +79,8 @@ Beta 版本為公開測試版本，應對磁場干擾明顯的區域效果更好
    &emsp;&emsp;&emsp; (未公開) release_v02 beta02.1 - ◼️tracker : V16  ,  📡receiver : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16 ,  📡receiver : V6 / V7 / V8 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18 ,  📡receiver : V9 <br /> 
 
 
 
@@ -441,6 +433,36 @@ Android 版使用 `.apk` 安裝包：
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Windows 更新日誌</p>
+
+#### 2026-11-30 更新: rebocap Release V02 Beta03
+
+**韌體**
+1. 📡 接收器韌體 V9
+    > 修復 V8 韌體連線不穩定、需要反覆拔插 USB 才能恢復的問題。
+
+2. ◼️ 追蹤器韌體 V18
+    > 非抗磁模式相當於一次重構；抗磁模式修復部分場景「不回正」的問題，<br>並修復強磁干擾後磁場無法校準到正確數值的問題。
+
+**軟體**
+1. SteamVR 高幀率模式
+    > 新增高幀率模式，畫面更順暢。
+
+    ![V02 Beta03 前後對比：VR 流暢度提升](/img/softawre_install/v02_beta03_vr_compare.gif)
+
+2. 雙擊優化
+    > 更容易觸發，誤觸機率大幅降低；雙擊動作支援自由分配。
+
+3. 校準流程支援自適應
+    > 校準速度大幅提升。
+
+4. UI 更新
+    > 介面與操作體驗更人性化。
+
+5. 修復若干已知 bug，整體體驗最佳化。
+
+**備註**
+- 新版 3D 引擎支援 GPU 自動排程降頻：工作管理員裡 GPU 使用率看起來會變高，這是頻率調度造成的顯示差異，不是 bug；實際效能與之前接近，原則上更省電，內顯使用率更低。
+- 安裝包內的 dll / exe / pyd 已全部完成數位簽章，對防毒軟體更友善，誤報更少。
 
 #### 2026-11-11 更新
 

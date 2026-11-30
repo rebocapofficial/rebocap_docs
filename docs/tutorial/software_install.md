@@ -41,26 +41,16 @@ The Beta version is a public test build that performs better in areas with signi
 <span class="os-switch-download-meta">Stable version · Current Release</span>
 <span class="os-switch-download-date">Updated: 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/img/files/rebocap_release_v02_beta02.exe">
-<span class="os-switch-download-main">Download Rebocap V02 Beta02</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<span class="os-switch-download-main">Download Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Beta version · Public test</span>
-<span class="os-switch-download-date">Updated: 2026.02.24</span>
-</a>
-<a class="os-switch-download" data-gray-release-download="true" href="https://doc.rebocap.com/files/rebocap_v02_beta02.2_gray02-2.exe" title="rebocap_v02_beta02.2_gray02-2.exe">
-<span class="os-switch-download-main">Download Rebocap V02 Beta02.2 gray02-2</span>
-<span class="os-switch-download-meta">Beta version · Gray release</span>
-<span class="os-switch-download-date">Updated: 2026.11.11</span>
+<span class="os-switch-download-date">Updated: 2026.11.30</span>
 </a>
 </div>
 
-<p class="os-firmware-warning">A disconnection bug has been found in receiver firmware V8, causing frequent need to unplug and replug the USB receiver.<br>Please stay on V7 or wait for the V9 firmware release.<br>Receivers already on V8 should be flashed back to V7.</p>
-
-
-
-
 - Version Selection:\
   V01 - Suitable for environments with stable magnetic fields, recommended for dancing.<br />
-  V02 Beta02.2(gray02-2) - For trying some of the new UI modules, and for play areas with poor magnetic environments, such as areas with many metal parts or trampolines.<br />
+  V02 Beta03 - For trying some of the new UI modules, and for play areas with poor magnetic environments, such as areas with many metal parts or trampolines.<br />
 
 
 - It is recommended to install on a non-system drive (do not install on the C drive).
@@ -81,6 +71,8 @@ The Beta version is a public test build that performs better in areas with signi
    &emsp;&emsp;&emsp; (Unpublished) release_v02 beta02.1 - ◼️tracker : V16  ,  📡receiver : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16  ,  📡receiver : V6 / V7 / V8 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18  ,  📡receiver : V9 <br /> 
 
 
 
@@ -421,6 +413,36 @@ The Android version uses an `.apk` installer package:
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Windows update notes</p>
+
+#### 2026-11-30 Update: Rebocap Release V02 Beta03
+
+**Firmware**
+1. 📡 Receiver firmware V9
+    > Fixes the unstable connection introduced by V8, where the receiver had to be unplugged and replugged to recover.
+
+2. ◼️ Tracker firmware V18
+    > Non-anti-magnetic mode is effectively a rewrite; anti-magnetic mode fixes cases where the pose did not return to centre,<br>and fixes the magnetic field failing to calibrate to the correct value after strong interference.
+
+**Software**
+1. SteamVR high frame-rate mode
+    > A new high frame-rate mode with noticeably smoother motion.
+
+    ![V02 Beta03 before and after: smoother VR tracking](/img/softawre_install/v02_beta03_vr_compare.gif)
+
+2. Double-tap improvements
+    > Easier to trigger, far fewer false triggers, and the double-tap action can be assigned freely.
+
+3. Adaptive calibration
+    > Calibration is now much faster.
+
+4. UI update
+    > A friendlier interface and interaction.
+
+5. Various bug fixes and overall experience improvements.
+
+**Notes**
+- The new 3D engine supports automatic GPU clock scaling: Task Manager may show higher GPU usage. That is a display artefact of the frequency scaling, not a bug; real performance is on par with before, and the system should use less power, with lower usage on integrated GPUs.
+- All dll / exe / pyd files in the package are digitally signed, which is friendlier to antivirus software and reduces false positives.
 
 #### 2026-11-11 Update
 

@@ -49,26 +49,16 @@ Beta 版は公開テスト版であり、磁場干渉が顕著なエリアでの
 <span class="os-switch-download-meta">正式版 · 現在の Release</span>
 <span class="os-switch-download-date">更新日：2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/img/files/rebocap_release_v02_beta02.exe">
-<span class="os-switch-download-main">Rebocap V02 Beta02 をダウンロード</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<span class="os-switch-download-main">Rebocap V02 Beta03 をダウンロード</span>
 <span class="os-switch-download-meta">Beta 版 · 公開テスト</span>
-<span class="os-switch-download-date">更新日：2026.02.24</span>
-</a>
-<a class="os-switch-download" data-gray-release-download="true" href="https://doc.rebocap.com/files/rebocap_v02_beta02.2_gray02-2.exe" title="rebocap_v02_beta02.2_gray02-2.exe">
-<span class="os-switch-download-main">Rebocap V02 Beta02.2 gray02-2 をダウンロード</span>
-<span class="os-switch-download-meta">Beta 版 · グレーリリース（ファイル名 rebocap_v02_beta02.2_gray02-2.exe）</span>
-<span class="os-switch-download-date">更新日：2026.11.11</span>
+<span class="os-switch-download-date">更新日：2026.11.30</span>
 </a>
 </div>
 
-<p class="os-firmware-warning">レシーバー V8 ファームウェアに異常切断の不具合が確認されており、USB レシーバーの抜き差しが頻繁に必要になります。<br>V7 のまま使用するか、V9 ファームウェアの公開をお待ちください。<br>すでに V8 になっているレシーバーは V7 に戻してください。</p>
-
-
-
-
 - バージョンの選択：\
   V01 - 磁場が安定している環境に適しており、ダンスに適しています。<br />
-  V02 Beta02.2（gray02-2）- 一部の新しい UI モジュールを試したい場合のほか、プレイエリアに金属部品が多い場所やトランポリンなど磁場環境が良くない場所での使用に適しています。<br />
+  V02 Beta03 - 一部の新しい UI モジュールを試したい場合のほか、プレイエリアに金属部品が多い場所やトランポリンなど磁場環境が良くない場所での使用に適しています。<br />
 
 
 - システムドライブ以外（Cドライブ以外）へのインストールを推奨します。
@@ -89,6 +79,8 @@ Beta 版は公開テスト版であり、磁場干渉が顕著なエリアでの
    &emsp;&emsp;&emsp; (未公開) release_v02 beta02.1 - ◼️tracker : V16  ,  📡receiver : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16  ,  📡receiver : V6 / V7 / V8 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18  ,  📡receiver : V9 <br /> 
 
 
 
@@ -441,6 +433,36 @@ Android 版は `.apk` インストールパッケージを使用します：
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Windows の更新履歴</p>
+
+#### 2026-11-30 更新: rebocap Release V02 Beta03
+
+**ファームウェア**
+1. 📡 レシーバーファームウェア V9
+    > V8 で発生していた接続不安定（USB を抜き差ししないと復帰しない）問題を修正しました。
+
+2. ◼️ トラッカーファームウェア V18
+    > 非抗磁モードは実質的に作り直し。抗磁モードでは姿勢が戻らない一部のケースを修正し、<br>強磁場の影響後に磁場が正しい値へキャリブレーションできない問題も修正しました。
+
+**ソフトウェア**
+1. SteamVR 高フレームレートモード
+    > 高フレームレートモードを追加し、動きがより滑らかになりました。
+
+    ![V02 Beta03 の前後比較：VR トラッキングがより滑らかに](/img/softawre_install/v02_beta03_vr_compare.gif)
+
+2. ダブルタップの改善
+    > 反応しやすくなり、誤操作が大幅に減少。ダブルタップの動作も自由に割り当てできます。
+
+3. キャリブレーションの自動調整
+    > キャリブレーション速度が大幅に向上しました。
+
+4. UI 更新
+    > より使いやすい画面・操作に更新しました。
+
+5. 既知の不具合を修正し、全体的な使い勝手を改善しました。
+
+**備考**
+- 新しい 3D エンジンは GPU の自動クロック調整に対応しています。タスクマネージャーの GPU 使用率は高く見えますが、これは周波数調整による表示上の違いで不具合ではありません。実際の性能は従来と同程度で、消費電力はむしろ抑えられ、内蔵 GPU では使用率が低くなります。
+- パッケージ内の dll / exe / pyd はすべてデジタル署名済みで、セキュリティソフトの誤検知が減ります。
 
 #### 2026-11-11 更新
 
