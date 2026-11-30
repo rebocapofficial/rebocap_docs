@@ -14,43 +14,23 @@
   },
   "items": [
     {
-      "id": "2026-11-28-receiver-v8",
-      "type": "notice",
-      "level": "important",
-      "backfill": false,
-      "pinned": true,
-      "publishAt": "2026-11-28T10:00:00+08:00",
-      "expireAt": null,
-      "title": "Firmware V8 del receptor: problema de desconexión",
-      "summary": "El firmware V8 provoca desconexiones USB frecuentes. Mantenga V7; si ya actualizó, vuelva a V7.",
-      "body": [
-        "Síntoma: el receptor se desconecta durante el uso y solo se recupera desenchufando y volviendo a enchufar el USB.",
-        "Acción: mantenga la versión V7. Los receptores ya actualizados a V8 deben volver a V7.",
-        "Siguiente: V9 está en corrección y se anunciará aquí cuando se publique."
-      ],
-      "link": {
-        "label": "Notas de firmware y descargas",
-        "href": "/es/docs/tutorial/software_install#software-download"
-      }
-    },
-    {
-      "id": "2026-11-26-blender-rollback",
-      "type": "notice",
-      "level": "important",
+      "id": "2026-11-30-v02-beta03",
+      "type": "version",
+      "level": "normal",
       "backfill": false,
       "pinned": false,
-      "publishAt": "2026-11-26T18:00:00+08:00",
+      "publishAt": "2026-11-30T19:00:00+08:00",
       "expireAt": null,
-      "title": "Complemento de Blender Beta 11.20 en pausa",
-      "summary": "Beta 11.20 presenta comportamientos anómalos; su descarga está pausada. Siga usando Beta 11.16.",
+      "title": "V02 Beta03 disponible",
+      "summary": "El instalador V02 Beta03 ya está disponible. Indicado para zonas con mucha interferencia magnética.",
       "body": [
-        "Hemos recibido informes de comportamiento anómalo en Beta 11.20, por lo que su descarga se ha retirado.",
-        "Siga usando Beta 11.16 hasta que se publique una versión corregida.",
-        "Si instaló 11.20 desde otra fuente, desinstálelo y vuelva a 11.16."
+        "Descarga: Descarga de software → pestaña Windows → tarjeta «Rebocap V02 Beta03».",
+        "A partir del 2026.12.01, los dispositivos nuevos solo pueden usar esta versión (el firmware del rastreador debe ser V18).",
+        "V02 Beta03 sustituye a las entradas de descarga Beta02 / Beta02.2."
       ],
       "link": {
-        "label": "Descargas del complemento de Blender",
-        "href": "/es/docs/plugins/blender"
+        "label": "Ver descargas de software",
+        "href": "/es/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -90,7 +70,7 @@
       ],
       "link": {
         "label": "Descargas de Android / Meta",
-        "href": "/es/docs/tutorial/software_install#software-download"
+        "href": "/es/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -111,26 +91,6 @@
       "link": {
         "label": "Descargas del SDK",
         "href": "/es/docs/SDK/"
-      }
-    },
-    {
-      "id": "2026-11-11-v02-beta022",
-      "type": "version",
-      "level": "normal",
-      "backfill": true,
-      "pinned": false,
-      "publishAt": "2026-11-11T12:00:00+08:00",
-      "expireAt": null,
-      "title": "Rebocap V02 Beta02.2 (gray02-2): versión gradual",
-      "summary": "Versión gradual para interferencia magnética fuerte y los nuevos módulos de UI. Los nuevos usuarios deben usar V01.",
-      "body": [
-        "Compatible con rastreador V16 y receptor V6 / V7 / V8.",
-        "Recomendada para zonas con mucho metal o camas elásticas, y para probar los nuevos módulos de UI.",
-        "Es una versión gradual; si empieza con Rebocap, use primero la V01 estable."
-      ],
-      "link": {
-        "label": "Descargas de software",
-        "href": "/es/docs/tutorial/software_install#software-download"
       }
     }
   ]

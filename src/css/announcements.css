@@ -522,7 +522,7 @@
 
 .ann-item__head {
   display: grid;
-  grid-template-columns: 86px minmax(0, 1fr) 18px;
+  grid-template-columns: 86px minmax(0, 1fr);
   gap: 16px;
   align-items: start;
   width: 100%;
@@ -531,13 +531,9 @@
   border-radius: 8px;
   background: transparent;
   text-align: left;
-  cursor: pointer;
+  cursor: default;
   font: inherit;
   color: inherit;
-}
-
-.ann-item__head:hover {
-  background: var(--ifm-color-emphasis-100);
 }
 
 .ann-item__date {
@@ -579,10 +575,6 @@
   color: var(--ifm-font-color-base);
 }
 
-.ann-item__head:hover .ann-item__title {
-  color: var(--ifm-color-primary-dark);
-}
-
 .ann-item__sum {
   display: block;
   font-size: 13px;
@@ -591,22 +583,6 @@
   display: -webkit-box;
   -webkit-line-clamp: 1;
   -webkit-box-orient: vertical;
-}
-
-.ann-item__chev {
-  padding-top: 5px;
-  color: var(--ifm-color-emphasis-600);
-  transition: transform 0.18s;
-}
-
-.ann-item__chev svg {
-  width: 15px;
-  height: 15px;
-}
-
-.ann-item.is-open .ann-item__chev {
-  transform: rotate(90deg);
-  color: var(--ifm-color-primary);
 }
 
 .ann-item__body {
@@ -721,7 +697,7 @@
 
   /* 手机上收掉日期列，日期并进 meta 行，避免挤占标题宽度 */
   .ann-item__head {
-    grid-template-columns: minmax(0, 1fr) 16px;
+    grid-template-columns: minmax(0, 1fr);
     gap: 8px;
     padding: 14px 0;
   }

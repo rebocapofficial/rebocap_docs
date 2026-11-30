@@ -14,43 +14,23 @@
   },
   "items": [
     {
-      "id": "2026-11-28-receiver-v8",
-      "type": "notice",
-      "level": "important",
-      "backfill": false,
-      "pinned": true,
-      "publishAt": "2026-11-28T10:00:00+08:00",
-      "expireAt": null,
-      "title": "レシーバー V8 ファームウェアの切断問題",
-      "summary": "V8 ファームウェアで USB 切断が頻発します。V7 のままにするか、V8 の場合は V7 に戻してください。",
-      "body": [
-        "症状：使用中にレシーバーが切断され、USB を抜き差ししないと復帰しません。",
-        "対応：V7 のままご利用ください。V8 に更新済みのレシーバーは V7 に戻してください。",
-        "今後：V9 ファームウェアを修正中です。公開時に本ページで再度お知らせします。"
-      ],
-      "link": {
-        "label": "ファームウェアの説明とダウンロード",
-        "href": "/ja/docs/tutorial/software_install#software-download"
-      }
-    },
-    {
-      "id": "2026-11-26-blender-rollback",
-      "type": "notice",
-      "level": "important",
+      "id": "2026-11-30-v02-beta03",
+      "type": "version",
+      "level": "normal",
       "backfill": false,
       "pinned": false,
-      "publishAt": "2026-11-26T18:00:00+08:00",
+      "publishAt": "2026-11-30T19:00:00+08:00",
       "expireAt": null,
-      "title": "Blender プラグイン Beta 11.20 を一時停止",
-      "summary": "Beta 11.20 で異常報告があったためダウンロードを停止しました。Beta 11.16 をご利用ください。",
+      "title": "V02 Beta03 公開",
+      "summary": "V02 Beta03 ビルドを公開しました。磁場干渉が強い環境に適しています。",
       "body": [
-        "Beta 11.20 の異常動作の報告を受け、該当バージョンのダウンロードを停止しました。",
-        "修正版が公開されるまで Beta 11.16 をご利用ください。",
-        "他の経路で 11.20 を導入済みの場合は、アンインストールして 11.16 に戻してください。"
+        "ダウンロード場所：ソフトウェアダウンロード → Windows タブ → 「Rebocap V02 Beta03」カード。",
+        "2026.12.01 以降に購入したデバイスはこのバージョンのみ使用できます（トラッカーのファームウェアは V18 のみ対応）。",
+        "V02 Beta03 は以前の Beta02 / Beta02.2 のダウンロード入口を置き換えます。"
       ],
       "link": {
-        "label": "Blender プラグインのダウンロード",
-        "href": "/ja/docs/plugins/blender"
+        "label": "ソフトウェアダウンロードを見る",
+        "href": "/ja/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -90,7 +70,7 @@
       ],
       "link": {
         "label": "Android / Meta のダウンロード",
-        "href": "/ja/docs/tutorial/software_install#software-download"
+        "href": "/ja/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -111,26 +91,6 @@
       "link": {
         "label": "SDK のダウンロード",
         "href": "/ja/docs/SDK/"
-      }
-    },
-    {
-      "id": "2026-11-11-v02-beta022",
-      "type": "version",
-      "level": "normal",
-      "backfill": true,
-      "pinned": false,
-      "publishAt": "2026-11-11T12:00:00+08:00",
-      "expireAt": null,
-      "title": "Rebocap V02 Beta02.2（gray02-2）グレー公開",
-      "summary": "強い磁気干渉環境と新しい UI モジュール向けのグレー版です。初めての方は V01 をご利用ください。",
-      "body": [
-        "トラッカー V16、レシーバー V6 / V7 / V8 に対応します。",
-        "金属が多い場所やトランポリンなど磁場環境の悪い場所、新しい UI を試したい方向けです。",
-        "グレー版のため、初めての方は安定版 V01 を先にご利用ください。"
-      ],
-      "link": {
-        "label": "ソフトウェアのダウンロード",
-        "href": "/ja/docs/tutorial/software_install#software-download"
       }
     }
   ]

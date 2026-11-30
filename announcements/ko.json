@@ -14,43 +14,23 @@
   },
   "items": [
     {
-      "id": "2026-11-28-receiver-v8",
-      "type": "notice",
-      "level": "important",
-      "backfill": false,
-      "pinned": true,
-      "publishAt": "2026-11-28T10:00:00+08:00",
-      "expireAt": null,
-      "title": "리시버 V8 펌웨어 연결 끊김 문제",
-      "summary": "V8 펌웨어에서 USB 연결이 자주 끊깁니다. V7을 유지하고, 이미 업데이트했다면 V7로 되돌리세요.",
-      "body": [
-        "증상: 사용 중 리시버 연결이 끊기고, USB를 뽑았다 다시 꽂아야 복구됩니다.",
-        "조치: V7 펌웨어를 유지하세요. 이미 V8로 올린 리시버는 V7로 되돌려야 합니다.",
-        "향후: V9 펌웨어를 수정 중이며, 공개 시 이 페이지에서 다시 공지합니다."
-      ],
-      "link": {
-        "label": "펌웨어 안내 및 다운로드",
-        "href": "/ko/docs/tutorial/software_install#software-download"
-      }
-    },
-    {
-      "id": "2026-11-26-blender-rollback",
-      "type": "notice",
-      "level": "important",
+      "id": "2026-11-30-v02-beta03",
+      "type": "version",
+      "level": "normal",
       "backfill": false,
       "pinned": false,
-      "publishAt": "2026-11-26T18:00:00+08:00",
+      "publishAt": "2026-11-30T19:00:00+08:00",
       "expireAt": null,
-      "title": "Blender 플러그인 Beta 11.20 배포 중단",
-      "summary": "Beta 11.20에서 이상 동작이 보고되어 다운로드를 중단했습니다. Beta 11.16을 사용하세요.",
+      "title": "V02 Beta03 출시",
+      "summary": "V02 Beta03 빌드가 출시되었습니다. 자기장 간섭이 강한 환경에 적합합니다.",
       "body": [
-        "Beta 11.20의 이상 동작 보고를 받아 해당 버전의 다운로드를 내렸습니다.",
-        "수정 버전이 나올 때까지 Beta 11.16을 계속 사용하세요.",
-        "다른 경로로 11.20을 설치했다면 삭제하고 11.16으로 되돌리세요."
+        "다운로드 위치: 소프트웨어 다운로드 → Windows 탭 → 「Rebocap V02 Beta03」 카드.",
+        "2026.12.01부터 새로 구매한 기기는 이 버전만 사용할 수 있습니다(트래커 펌웨어는 V18만 지원).",
+        "V02 Beta03은 이전 Beta02 / Beta02.2 다운로드 항목을 대체합니다."
       ],
       "link": {
-        "label": "Blender 플러그인 다운로드",
-        "href": "/ko/docs/plugins/blender"
+        "label": "소프트웨어 다운로드 보기",
+        "href": "/ko/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -90,7 +70,7 @@
       ],
       "link": {
         "label": "Android / Meta 다운로드",
-        "href": "/ko/docs/tutorial/software_install#software-download"
+        "href": "/ko/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -111,26 +91,6 @@
       "link": {
         "label": "SDK 다운로드",
         "href": "/ko/docs/SDK/"
-      }
-    },
-    {
-      "id": "2026-11-11-v02-beta022",
-      "type": "version",
-      "level": "normal",
-      "backfill": true,
-      "pinned": false,
-      "publishAt": "2026-11-11T12:00:00+08:00",
-      "expireAt": null,
-      "title": "Rebocap V02 Beta02.2(gray02-2) 그레이 배포",
-      "summary": "강한 자기 간섭 환경과 새 UI 모듈을 위한 그레이 버전입니다. 처음 사용자는 V01을 쓰세요.",
-      "body": [
-        "트래커 V16, 리시버 V6 / V7 / V8을 지원합니다.",
-        "금속이 많은 곳이나 트램폴린처럼 자기장 환경이 나쁜 장소, 새 UI 모듈을 먼저 써보려는 사용자에게 적합합니다.",
-        "그레이 버전이므로 처음 사용하는 분은 안정 버전 V01을 먼저 사용하세요."
-      ],
-      "link": {
-        "label": "소프트웨어 다운로드",
-        "href": "/ko/docs/tutorial/software_install#software-download"
       }
     }
   ]

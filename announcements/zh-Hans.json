@@ -14,43 +14,23 @@
   },
   "items": [
     {
-      "id": "2026-11-28-receiver-v8",
-      "type": "notice",
-      "level": "important",
-      "backfill": false,
-      "pinned": true,
-      "publishAt": "2026-11-28T10:00:00+08:00",
-      "expireAt": null,
-      "title": "接收器 V8 固件断连问题说明",
-      "summary": "V8 固件会导致 USB 频繁断连。请保持在 V7，已升级的请回刷 V7。",
-      "body": [
-        "现象：接收器会在使用中异常断连，需要反复拔插 USB 才能恢复。",
-        "处理：请保持在 V7 固件；已经升级到 V8 的接收器，请回刷 V7。",
-        "后续：V9 固件正在修复，发布后会在本页再次公告。"
-      ],
-      "link": {
-        "label": "查看固件说明与下载",
-        "href": "/zh-Hans/docs/tutorial/software_install#software-download"
-      }
-    },
-    {
-      "id": "2026-11-26-blender-rollback",
-      "type": "notice",
-      "level": "important",
+      "id": "2026-11-30-v02-beta03",
+      "type": "version",
+      "level": "normal",
       "backfill": false,
       "pinned": false,
-      "publishAt": "2026-11-26T18:00:00+08:00",
+      "publishAt": "2026-11-30T19:00:00+08:00",
       "expireAt": null,
-      "title": "Blender 插件 Beta 11.20 暂停下载",
-      "summary": "Beta 11.20 收到异常反馈，下载已暂停。请继续使用 Beta 11.16。",
+      "title": "V02 Beta03 发布，可下载",
+      "summary": "V02 Beta03 安装包已上线，适合磁场干扰明显的场景。",
       "body": [
-        "已收到 Beta 11.20 的异常行为反馈，该版本的下载入口已下架。",
-        "请继续使用 Beta 11.16，直到修复版发布。",
-        "已从其他渠道安装 11.20 的，建议卸载并换回 11.16。"
+        "下载位置：软件下载页 → Windows 面板 → 「Rebocap V02 Beta03」卡片。",
+        "2026.12.01 起，新购买的设备只能使用该版本（追踪器固件只能使用 V18）。",
+        "V02 Beta03 已取代此前的 Beta02 / Beta02.2 下载入口。"
       ],
       "link": {
-        "label": "查看 Blender 插件下载",
-        "href": "/zh-Hans/docs/plugins/blender"
+        "label": "查看软件下载",
+        "href": "/zh-Hans/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -90,7 +70,7 @@
       ],
       "link": {
         "label": "查看 Android / Meta 下载",
-        "href": "/zh-Hans/docs/tutorial/software_install#software-download"
+        "href": "/zh-Hans/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -111,26 +91,6 @@
       "link": {
         "label": "查看 SDK 下载",
         "href": "/zh-Hans/docs/SDK/"
-      }
-    },
-    {
-      "id": "2026-11-11-v02-beta022",
-      "type": "version",
-      "level": "normal",
-      "backfill": true,
-      "pinned": false,
-      "publishAt": "2026-11-11T12:00:00+08:00",
-      "expireAt": null,
-      "title": "Rebocap V02 Beta02.2（gray02-2）灰度开放",
-      "summary": "面向强磁干扰环境与新 UI 模块的灰度版本；新手请先用 V01 正式版。",
-      "body": [
-        "支持追踪器 V16、接收器 V6 / V7 / V8。",
-        "适合金属多、蹦床等磁场环境较差的场地，以及想尝鲜新 UI 模块的用户。",
-        "这是灰度版本，新用户建议先使用稳定的 V01。"
-      ],
-      "link": {
-        "label": "查看软件下载",
-        "href": "/zh-Hans/docs/tutorial/software_install#software-download"
       }
     }
   ]

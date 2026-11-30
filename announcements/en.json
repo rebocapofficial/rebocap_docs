@@ -14,43 +14,23 @@
   },
   "items": [
     {
-      "id": "2026-11-28-receiver-v8",
-      "type": "notice",
-      "level": "important",
-      "backfill": false,
-      "pinned": true,
-      "publishAt": "2026-11-28T10:00:00+08:00",
-      "expireAt": null,
-      "title": "Receiver firmware V8: disconnection issue",
-      "summary": "Firmware V8 causes frequent USB disconnects. Stay on V7; if you already updated, flash back to V7.",
-      "body": [
-        "Symptom: the receiver disconnects during use and only recovers after unplugging and replugging the USB receiver.",
-        "Action: stay on V7. Receivers already on V8 should be flashed back to V7.",
-        "Next: V9 is being fixed and will be announced here when released."
-      ],
-      "link": {
-        "label": "Firmware notes and downloads",
-        "href": "/docs/tutorial/software_install#software-download"
-      }
-    },
-    {
-      "id": "2026-11-26-blender-rollback",
-      "type": "notice",
-      "level": "important",
+      "id": "2026-11-30-v02-beta03",
+      "type": "version",
+      "level": "normal",
       "backfill": false,
       "pinned": false,
-      "publishAt": "2026-11-26T18:00:00+08:00",
+      "publishAt": "2026-11-30T19:00:00+08:00",
       "expireAt": null,
-      "title": "Blender plugin Beta 11.20 paused",
-      "summary": "Beta 11.20 has abnormal behaviour reports; its download is paused. Keep using Beta 11.16.",
+      "title": "V02 Beta03 released",
+      "summary": "The V02 Beta03 build is now available. It suits areas with strong magnetic interference.",
       "body": [
-        "We received reports of abnormal behaviour in Beta 11.20, so its download has been taken down.",
-        "Keep using Beta 11.16 until a fixed build is released.",
-        "If you installed 11.20 from another source, uninstall it and go back to 11.16."
+        "Where: Software downloads → Windows tab → the “Rebocap V02 Beta03” card.",
+        "From 2026.12.01, newly purchased devices can only use this version (tracker firmware must be V18).",
+        "V02 Beta03 replaces the previous Beta02 / Beta02.2 download entries."
       ],
       "link": {
-        "label": "Blender plugin downloads",
-        "href": "/docs/plugins/blender"
+        "label": "View software downloads",
+        "href": "/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -90,7 +70,7 @@
       ],
       "link": {
         "label": "Android / Meta downloads",
-        "href": "/docs/tutorial/software_install#software-download"
+        "href": "/docs/tutorial/software_install#software-download-toc"
       }
     },
     {
@@ -111,26 +91,6 @@
       "link": {
         "label": "SDK downloads",
         "href": "/docs/SDK/"
-      }
-    },
-    {
-      "id": "2026-11-11-v02-beta022",
-      "type": "version",
-      "level": "normal",
-      "backfill": true,
-      "pinned": false,
-      "publishAt": "2026-11-11T12:00:00+08:00",
-      "expireAt": null,
-      "title": "Rebocap V02 Beta02.2 (gray02-2) gray release",
-      "summary": "A gray release for strong magnetic interference and the new UI modules. New users should stay on V01.",
-      "body": [
-        "Supports tracker V16 and receiver V6 / V7 / V8.",
-        "Recommended for areas with heavy metal or trampolines, and for trying the new UI modules.",
-        "This is a gray release; if you are new to Rebocap, use the stable V01 first."
-      ],
-      "link": {
-        "label": "Software downloads",
-        "href": "/docs/tutorial/software_install#software-download"
       }
     }
   ]

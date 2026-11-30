@@ -6,12 +6,6 @@ import type {Announcement, AnnouncementType} from './types';
 
 type Filter = 'all' | AnnouncementType;
 
-const Chevron = () => (
-  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
-    <path d="m9 18 6-6-6-6" />
-  </svg>
-);
-
 /** 日期是主信息，统一用 ISO 日期（2026-11-28），不用序号 */
 const dateLabel = (iso: string): string => iso.slice(0, 10);
 
@@ -27,19 +21,13 @@ const Arrow = () => (
 export default function AnnouncementPage(): JSX.Element | null {
   const data = useAnnouncementData();
   const [filter, setFilter] = useState<Filter>('all');
-  const [openId, setOpenId] = useState<string | null>(null);
 
   const items: Announcement[] = data?.items ?? [];
 
-  // 进到公告页就把当前列表标记为已读；支持 #ann-<id> 深链
+  // 进到公告页就把当前列表标记为已读
   useEffect(() => {
     if (!items.length) return;
     markRead(items.map((item) => item.id));
-
-    const hash = decodeURIComponent(window.location.hash.replace(/^#ann-/, ''));
-    if (hash && items.some((item) => item.id === hash)) {
-      setOpenId(hash);
-    }
   }, [items]);
 
   if (!data) return null;
@@ -96,16 +84,9 @@ export default function AnnouncementPage(): JSX.Element | null {
           <h2 className="ann-month">{monthLabel(monthKey)}</h2>
 
           {group.map((item) => {
-            const open = openId === item.id;
             return (
-              <article key={item.id} id={`ann-${item.id}`} className={`ann-item${open ? ' is-open' : ''}`}>
-                <button
-                  type="button"
-                  className="ann-item__head"
-                  aria-expanded={open}
-                  aria-controls={`ann-body-${item.id}`}
-                  onClick={() => setOpenId(open ? null : item.id)}
-                >
+              <article key={item.id} id={`ann-${item.id}`} className="ann-item is-open">
+                <div className="ann-item__head">
                   <span className="ann-item__date">{dateLabel(item.publishAt)}</span>
 
                   <span className="ann-item__main">
@@ -116,25 +97,19 @@ export default function AnnouncementPage(): JSX.Element | null {
                     <span className="ann-item__title">{item.title}</span>
                     <span className="ann-item__sum">{item.summary}</span>
                   </span>
+                </div>
 
-                  <span className="ann-item__chev" aria-hidden="true">
-                    <Chevron />
-                  </span>
-                </button>
-
-                {open && (
-                  <div className="ann-item__body" id={`ann-body-${item.id}`}>
-                    <ul>
-                      {item.body.map((line, i) => (
-                        <li key={i}>{line}</li>
-                      ))}
-                    </ul>
-                    <Link className="ann-item__go" to={item.link.href}>
-                      {item.link.label}
-                      <Arrow />
-                    </Link>
-                  </div>
-                )}
+                <div className="ann-item__body" id={`ann-body-${item.id}`}>
+                  <ul>
+                    {item.body.map((line, i) => (
+                      <li key={i}>{line}</li>
+                    ))}
+                  </ul>
+                  <Link className="ann-item__go" to={item.link.href}>
+                    {item.link.label}
+                    <Arrow />
+                  </Link>
+                </div>
               </article>
             );
           })}
