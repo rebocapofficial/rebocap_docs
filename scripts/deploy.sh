@@ -154,7 +154,7 @@ cleanup_before_build() {
 git_fetch_with_retry() {
   local attempt rc err safe
   for attempt in 1 2; do
-    err="$(git fetch origin 2>&1)" && rc=0 || rc=$?
+    err="$(timeout -k 10 "${GIT_FETCH_TIMEOUT:-300}" git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 fetch origin 2>&1)" && rc=0 || rc=$?
     if [ "$rc" -eq 0 ]; then
       log "git fetch OK（第 ${attempt} 次尝试）"
       return 0
@@ -167,7 +167,7 @@ git_fetch_with_retry() {
 
   if [ -n "${https_proxy:-}" ] || [ -n "${http_proxy:-}" ]; then
     log "代理方式失败，改试直连（清空 https_proxy/http_proxy）..."
-    if err="$(https_proxy= http_proxy= git fetch origin 2>&1)"; then
+    if err="$(https_proxy= http_proxy= timeout -k 10 "${GIT_FETCH_TIMEOUT:-300}" git -c http.lowSpeedLimit=1000 -c http.lowSpeedTime=30 fetch origin 2>&1)"; then
       log "直连 git fetch OK"
       return 0
     fi
@@ -203,17 +203,15 @@ require_disk "${GIT_MIN_FREE_MB:-512}" "$PROJECT_DIR" "git 同步"
 # 失败时不再抛裸 128，由函数把 git 原文写进日志与飞书
 git_fetch_with_retry || exit 1
 
-if [ "$FORCE" = false ]; then
-  LOCAL=$(git rev-parse HEAD)
-  REMOTE=$(git rev-parse origin/main)
-
-  if [ "$LOCAL" = "$REMOTE" ]; then
-    log "No new commits — skipping build"
-    exit 0
-  fi
-  log "New commits: ${LOCAL:0:7} → ${REMOTE:0:7}"
-  REMOTE_COMMIT_FOR_MSG="${REMOTE:0:7}"
+REMOTE=$(git rev-parse origin/main)
+DEPLOYED_COMMIT_FILE="$(git rev-parse --git-dir)/rebocap-deployed-commit"
+DEPLOYED=$(cat "$DEPLOYED_COMMIT_FILE" 2>/dev/null || true)
+REMOTE_COMMIT_FOR_MSG="${REMOTE:0:7}"
+if [ "$FORCE" = false ] && [ "$DEPLOYED" = "$REMOTE" ]; then
+  log "Commit ${REMOTE:0:7} already deployed — skipping build"
+  exit 0
 fi
+log "Deploying ${REMOTE:0:7} (last successful: ${DEPLOYED:0:7})"
 
 # D-2 + C：先清理缓存与遗留产物腾出空间，再按构建真实需求预检。
 # 顺序不可颠倒：磁盘将满时若先要求 7 GB 才清理，会「因没有空间而无法腾空间」。
@@ -349,5 +347,10 @@ else
   exit 1
 fi
 
+# Record only a fully published production deployment, including CDN refresh.
+if [ "$SKIP_CDN" = false ]; then
+  printf '%s\n' "$REMOTE" > "${DEPLOYED_COMMIT_FILE}.tmp"
+  mv "${DEPLOYED_COMMIT_FILE}.tmp" "$DEPLOYED_COMMIT_FILE"
+fi
 log "=== Deploy complete ==="
 notify_feishu "success" "部署完成。新 commits: ${REMOTE_COMMIT_FOR_MSG:-?} ，站点已更新 → ${DCDN_DOMAIN}"

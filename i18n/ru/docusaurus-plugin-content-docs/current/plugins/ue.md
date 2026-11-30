@@ -2,6 +2,8 @@
 sidebar_position: 3
 title: "Скачать плагин UE"
 ---
+<span id="ue-plugin-download" class="legacy-anchor-alias" aria-hidden="true"></span>
+
 # Скачать плагин UE
 
 ## Скачать

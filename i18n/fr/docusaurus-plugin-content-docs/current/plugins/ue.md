@@ -2,6 +2,8 @@
 sidebar_position: 3
 title: "Téléchargement du Plugin UE"
 ---
+<span id="ue-plugin-download" class="legacy-anchor-alias" aria-hidden="true"></span>
+
 # Téléchargement du Plugin UE
 
 ## Téléchargement
