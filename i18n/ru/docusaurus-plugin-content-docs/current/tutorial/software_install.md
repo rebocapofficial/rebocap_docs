@@ -39,12 +39,65 @@ title: "Загрузка ПО"
 <span class="os-switch-download-meta">Стабильная версия · текущий Release</span>
 <span class="os-switch-download-date">Дата обновления: 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<div class="os-beta-card-wrap">
+<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
 <span class="os-switch-download-main">Скачать Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Бета-версия · публичное тестирование</span>
 <span class="os-switch-download-date">Дата обновления: 2026.11.30</span>
 </a>
+<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="Посмотреть известные проблемы V02 Beta03: прошивка — 1, ПО — 3">
+<span class="os-beta-issues-chip">Известные проблемы: 4</span>
+<span class="os-beta-issues-count">Прошивка 1 · ПО 3</span>
+</button>
 </div>
+</div>
+
+<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
+<div class="os-beta-issues-body">
+<div class="os-beta-issues-head">
+<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">Известные проблемы V02 Beta03</div>
+<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="Закрыть">×</button>
+</div>
+<p class="os-beta-issues-meta">Информация обновлена: 2026.12.05</p>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">Прошивка</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-high">Высокая</span>
+<div class="os-beta-issue-copy">
+<strong>Прошивка V18 трекера может вызывать мерцание с колебаниями влево-вправо</strong>
+<p>Прошивка V16 работает нормально.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">ПО</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">Средняя</span>
+<div class="os-beta-issue-copy">
+<strong>Режим высокой частоты SteamVR может влиять на определение ударов трекера</strong>
+<p>Переключитесь на 90 или 120 Гц.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">Средняя</span>
+<div class="os-beta-issue-copy">
+<strong>ПО продолжает захват в фоновом режиме, но подключение трекера не отображается</strong>
+<p>Причина — аномальная проверка одного из трекеров; перезапуск трекера решает проблему.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-low">Низкая</span>
+<div class="os-beta-issue-copy">
+<strong>Отображаемое трекером магнитное поле может неожиданно «улететь в космос»</strong>
+<p>Достаточно обычного использования.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-actions">
+<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">Начать загрузку</a>
+</div>
+</div>
+</dialog>
 
 - Выбор версии:\
   V01 - подходит для сред со стабильным магнитным полем, рекомендуется для танцев.<br />

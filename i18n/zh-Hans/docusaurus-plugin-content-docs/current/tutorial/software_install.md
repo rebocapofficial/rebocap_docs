@@ -49,12 +49,65 @@ Beta 版本为公开测试版本，应对磁场干扰明显的区域效果更好
 <span class="os-switch-download-meta">正式版本 · 当前 Release</span>
 <span class="os-switch-download-date">更新时间：2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<div class="os-beta-card-wrap">
+<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
 <span class="os-switch-download-main">下载 Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Beta 版本 · 公开测试</span>
 <span class="os-switch-download-date">更新时间：2026.11.30</span>
 </a>
+<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="查看 V02 Beta03 已知问题：固件 1 项，软件 3 项">
+<span class="os-beta-issues-chip">已知问题 4</span>
+<span class="os-beta-issues-count">固件 1 · 软件 3</span>
+</button>
 </div>
+</div>
+
+<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
+<div class="os-beta-issues-body">
+<div class="os-beta-issues-head">
+<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">V02 Beta03 已知问题</div>
+<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="关闭">×</button>
+</div>
+<p class="os-beta-issues-meta">信息更新时间：2026.12.05</p>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">固件</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-high">高</span>
+<div class="os-beta-issue-copy">
+<strong>追踪器 V18 固件会出现左右摇摆的闪烁</strong>
+<p>使用 V16 固件可以正常工作</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">软件</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">中</span>
+<div class="os-beta-issue-copy">
+<strong>SteamVR 高帧率模式会影响追踪器敲打的判断</strong>
+<p>可以切换为 90 或 120Hz。</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">中</span>
+<div class="os-beta-issue-copy">
+<strong>软件后台能持续正常运行捕捉，但软件看不到追踪器的连接</strong>
+<p>原因是某个追踪器的验证异常，重启追踪器可以解决。</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-low">低</span>
+<div class="os-beta-issue-copy">
+<strong>追踪器显示的磁场可能会意外‘突破天际’</strong>
+<p>正常使用即可。</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-actions">
+<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">开始下载</a>
+</div>
+</div>
+</dialog>
 
 - 版本选择：\
   V01 - 适合磁场稳定的环境，适用于跳舞。<br />

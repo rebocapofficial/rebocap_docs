@@ -41,12 +41,65 @@ The Beta version is a public test build that performs better in areas with signi
 <span class="os-switch-download-meta">Stable version · Current Release</span>
 <span class="os-switch-download-date">Updated: 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<div class="os-beta-card-wrap">
+<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
 <span class="os-switch-download-main">Download Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Beta version · Public test</span>
 <span class="os-switch-download-date">Updated: 2026.11.30</span>
 </a>
+<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="View V02 Beta03 known issues: 1 firmware, 3 software">
+<span class="os-beta-issues-chip">4 known issues</span>
+<span class="os-beta-issues-count">Firmware 1 · Software 3</span>
+</button>
 </div>
+</div>
+
+<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
+<div class="os-beta-issues-body">
+<div class="os-beta-issues-head">
+<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">V02 Beta03 Known Issues</div>
+<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="Close">×</button>
+</div>
+<p class="os-beta-issues-meta">Information updated: 2026.12.05</p>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">Firmware</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-high">High</span>
+<div class="os-beta-issue-copy">
+<strong>Tracker V18 firmware can cause left-right shaking and flickering</strong>
+<p>Using V16 firmware works normally.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">Software</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">Medium</span>
+<div class="os-beta-issue-copy">
+<strong>SteamVR high frame rate mode can affect the tracker's knock detection</strong>
+<p>Switch to 90 or 120 Hz.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">Medium</span>
+<div class="os-beta-issue-copy">
+<strong>The software keeps capturing in the background, but the tracker connection is not shown</strong>
+<p>This is caused by an abnormal validation of a tracker; restarting the tracker resolves it.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-low">Low</span>
+<div class="os-beta-issue-copy">
+<strong>The magnetic field displayed by the tracker may unexpectedly go off the charts</strong>
+<p>Normal use is fine.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-actions">
+<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">Start download</a>
+</div>
+</div>
+</dialog>
 
 - Version Selection:\
   V01 - Suitable for environments with stable magnetic fields, recommended for dancing.<br />

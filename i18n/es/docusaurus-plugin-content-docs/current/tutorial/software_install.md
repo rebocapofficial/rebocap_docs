@@ -39,12 +39,65 @@ La versión Beta es una versión de prueba pública, que funciona mejor en área
 <span class="os-switch-download-meta">Versión estable · Release actual</span>
 <span class="os-switch-download-date">Fecha de actualización: 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<div class="os-beta-card-wrap">
+<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
 <span class="os-switch-download-main">Descargar Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Versión Beta · Prueba pública</span>
 <span class="os-switch-download-date">Fecha de actualización: 2026.11.30</span>
 </a>
+<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="Ver problemas conocidos de V02 Beta03: 1 de firmware, 3 de software">
+<span class="os-beta-issues-chip">4 problemas conocidos</span>
+<span class="os-beta-issues-count">Firmware 1 · Software 3</span>
+</button>
 </div>
+</div>
+
+<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
+<div class="os-beta-issues-body">
+<div class="os-beta-issues-head">
+<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">Problemas conocidos de V02 Beta03</div>
+<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="Cerrar">×</button>
+</div>
+<p class="os-beta-issues-meta">Información actualizada: 2026.12.05</p>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">Firmware</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-high">Alta</span>
+<div class="os-beta-issue-copy">
+<strong>El firmware V18 del rastreador puede provocar parpadeos con oscilación de izquierda a derecha</strong>
+<p>El firmware V16 funciona correctamente.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">Software</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">Media</span>
+<div class="os-beta-issue-copy">
+<strong>El modo de alta frecuencia de SteamVR puede afectar la detección de golpes del rastreador</strong>
+<p>Cambia a 90 o 120 Hz.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">Media</span>
+<div class="os-beta-issue-copy">
+<strong>El software sigue capturando en segundo plano, pero no muestra la conexión del rastreador</strong>
+<p>Se debe a una validación anómala de algún rastreador; reiniciarlo lo soluciona.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-low">Baja</span>
+<div class="os-beta-issue-copy">
+<strong>El campo magnético que muestra el rastreador puede dispararse de forma inesperada</strong>
+<p>El uso normal es suficiente.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-actions">
+<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">Iniciar descarga</a>
+</div>
+</div>
+</dialog>
 
 - Selección de Versión:\
   V01 - Adecuada para entornos con campos magnéticos estables, apropiada para bailar.<br />

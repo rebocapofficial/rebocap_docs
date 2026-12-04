@@ -49,12 +49,65 @@ Beta 版本為公開測試版本，應對磁場干擾明顯的區域效果更好
 <span class="os-switch-download-meta">正式版本 · 目前 Release</span>
 <span class="os-switch-download-date">更新時間：2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<div class="os-beta-card-wrap">
+<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
 <span class="os-switch-download-main">下載 Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Beta 版本 · 公開測試</span>
 <span class="os-switch-download-date">更新時間：2026.11.30</span>
 </a>
+<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="查看 V02 Beta03 已知問題：韌體 1 項，軟體 3 項">
+<span class="os-beta-issues-chip">已知問題 4</span>
+<span class="os-beta-issues-count">韌體 1 · 軟體 3</span>
+</button>
 </div>
+</div>
+
+<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
+<div class="os-beta-issues-body">
+<div class="os-beta-issues-head">
+<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">V02 Beta03 已知問題</div>
+<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="關閉">×</button>
+</div>
+<p class="os-beta-issues-meta">資訊更新時間：2026.12.05</p>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">韌體</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-high">高</span>
+<div class="os-beta-issue-copy">
+<strong>追蹤器 V18 韌體會出現左右搖擺的閃爍</strong>
+<p>使用 V16 韌體可以正常工作</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">軟體</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">中</span>
+<div class="os-beta-issue-copy">
+<strong>SteamVR 高幀率模式會影響追蹤器敲打的判斷</strong>
+<p>可以切換為 90 或 120Hz。</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">中</span>
+<div class="os-beta-issue-copy">
+<strong>軟體後台能持續正常運行捕捉，但軟體看不到追蹤器的連接</strong>
+<p>原因是某個追蹤器的驗證異常，重啟追蹤器可以解決。</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-low">低</span>
+<div class="os-beta-issue-copy">
+<strong>追蹤器顯示的磁場可能會意外「突破天際」</strong>
+<p>正常使用即可。</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-actions">
+<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">開始下載</a>
+</div>
+</div>
+</dialog>
 
 - 版本選擇：\
   V01 - 適合磁場穩定的環境，適用於跳舞。<br />

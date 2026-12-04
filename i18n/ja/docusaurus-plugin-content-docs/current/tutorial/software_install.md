@@ -49,12 +49,65 @@ Beta 版は公開テスト版であり、磁場干渉が顕著なエリアでの
 <span class="os-switch-download-meta">正式版 · 現在の Release</span>
 <span class="os-switch-download-date">更新日：2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<div class="os-beta-card-wrap">
+<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
 <span class="os-switch-download-main">Rebocap V02 Beta03 をダウンロード</span>
 <span class="os-switch-download-meta">Beta 版 · 公開テスト</span>
 <span class="os-switch-download-date">更新日：2026.11.30</span>
 </a>
+<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="V02 Beta03 の既知の問題を表示：ファームウェア 1 件、ソフトウェア 3 件">
+<span class="os-beta-issues-chip">既知の問題 4</span>
+<span class="os-beta-issues-count">ファームウェア 1 · ソフトウェア 3</span>
+</button>
 </div>
+</div>
+
+<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
+<div class="os-beta-issues-body">
+<div class="os-beta-issues-head">
+<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">V02 Beta03 既知の問題</div>
+<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="閉じる">×</button>
+</div>
+<p class="os-beta-issues-meta">情報更新日：2026.12.05</p>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">ファームウェア</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-high">高</span>
+<div class="os-beta-issue-copy">
+<strong>トラッカー V18 ファームウェアで左右に揺れるちらつきが発生する</strong>
+<p>V16 ファームウェアを使用すれば正常に動作します</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">ソフトウェア</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">中</span>
+<div class="os-beta-issue-copy">
+<strong>SteamVR の高リフレッシュレートモードはトラッカーの叩き判定に影響する</strong>
+<p>90 または 120Hz に切り替えてください。</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">中</span>
+<div class="os-beta-issue-copy">
+<strong>ソフトウェアはバックグラウンドでキャプチャを続けられるが、トラッカーの接続が表示されない</strong>
+<p>いずれかのトラッカーの認証異常が原因です。トラッカーを再起動すると解決します。</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-low">低</span>
+<div class="os-beta-issue-copy">
+<strong>トラッカーに表示される磁場が予期せず大きく表示されることがある</strong>
+<p>通常どおり使用してください。</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-actions">
+<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">ダウンロード開始</a>
+</div>
+</div>
+</dialog>
 
 - バージョンの選択：\
   V01 - 磁場が安定している環境に適しており、ダンスに適しています。<br />

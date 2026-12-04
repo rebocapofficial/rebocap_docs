@@ -39,12 +39,65 @@ La version Beta est une version de test publique ; elle est plus efficace dans l
 <span class="os-switch-download-meta">Version officielle · Release actuelle</span>
 <span class="os-switch-download-date">Date de mise à jour : 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<div class="os-beta-card-wrap">
+<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
 <span class="os-switch-download-main">Télécharger Rebocap V02 Beta03</span>
 <span class="os-switch-download-meta">Version Beta · Test public</span>
 <span class="os-switch-download-date">Date de mise à jour : 2026.11.30</span>
 </a>
+<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="Voir les problèmes connus de V02 Beta03 : 1 firmware, 3 logiciels">
+<span class="os-beta-issues-chip">4 problèmes connus</span>
+<span class="os-beta-issues-count">Firmware 1 · Logiciel 3</span>
+</button>
 </div>
+</div>
+
+<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
+<div class="os-beta-issues-body">
+<div class="os-beta-issues-head">
+<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">Problèmes connus de V02 Beta03</div>
+<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="Fermer">×</button>
+</div>
+<p class="os-beta-issues-meta">Informations mises à jour : 2026.12.05</p>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">Firmware</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-high">Élevée</span>
+<div class="os-beta-issue-copy">
+<strong>Le firmware V18 du tracker peut provoquer des scintillements avec une oscillation gauche-droite</strong>
+<p>Le firmware V16 fonctionne normalement.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">Logiciel</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">Moyenne</span>
+<div class="os-beta-issue-copy">
+<strong>Le mode haut taux de rafraîchissement de SteamVR peut affecter la détection des coups du tracker</strong>
+<p>Passez à 90 ou 120 Hz.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">Moyenne</span>
+<div class="os-beta-issue-copy">
+<strong>Le logiciel continue à capturer en arrière-plan, mais la connexion du tracker ne s'affiche pas</strong>
+<p>Cela vient d'une validation anormale d'un tracker ; redémarrer le tracker résout le problème.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-low">Faible</span>
+<div class="os-beta-issue-copy">
+<strong>Le champ magnétique affiché par le tracker peut s'envoler de façon inattendue</strong>
+<p>L'utilisation normale suffit.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-actions">
+<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">Démarrer le téléchargement</a>
+</div>
+</div>
+</dialog>
 
 - Sélection de la Version :\
   V01 - Convient aux environnements à champ magnétique stable et à la danse.<br />

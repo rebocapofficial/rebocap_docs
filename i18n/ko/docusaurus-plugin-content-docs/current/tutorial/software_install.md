@@ -40,12 +40,65 @@ title: "소프트웨어 다운로드"
 <span class="os-switch-download-meta">정식 버전 · 현재 Release</span>
 <span class="os-switch-download-date">업데이트 날짜: 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
+<div class="os-beta-card-wrap">
+<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
 <span class="os-switch-download-main">Rebocap V02 Beta03 다운로드</span>
 <span class="os-switch-download-meta">Beta 버전 · 공개 테스트</span>
 <span class="os-switch-download-date">업데이트 날짜: 2026.11.30</span>
 </a>
+<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="V02 Beta03 알려진 문제 보기: 펌웨어 1개, 소프트웨어 3개">
+<span class="os-beta-issues-chip">알려진 문제 4</span>
+<span class="os-beta-issues-count">펌웨어 1 · 소프트웨어 3</span>
+</button>
 </div>
+</div>
+
+<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
+<div class="os-beta-issues-body">
+<div class="os-beta-issues-head">
+<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">V02 Beta03 알려진 문제</div>
+<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="닫기">×</button>
+</div>
+<p class="os-beta-issues-meta">정보 업데이트: 2026.12.05</p>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">펌웨어</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-high">높음</span>
+<div class="os-beta-issue-copy">
+<strong>트래커 V18 펌웨어에서 좌우로 흔들리는 깜빡임이 발생할 수 있습니다</strong>
+<p>V16 펌웨어를 사용하면 정상적으로 작동합니다.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-section">
+<div class="os-beta-issues-section-title">소프트웨어</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">보통</span>
+<div class="os-beta-issue-copy">
+<strong>SteamVR 고주사율 모드는 트래커의 두드림 판정에 영향을 줄 수 있습니다</strong>
+<p>90 또는 120Hz로 전환하세요.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-mid">보통</span>
+<div class="os-beta-issue-copy">
+<strong>소프트웨어는 백그라운드에서 계속 캡처하지만 트래커 연결이 표시되지 않습니다</strong>
+<p>일부 트래커의 인증 이상 때문이며, 트래커를 재시작하면 해결됩니다.</p>
+</div>
+</div>
+<div class="os-beta-issue">
+<span class="os-beta-tag os-beta-tag-low">낮음</span>
+<div class="os-beta-issue-copy">
+<strong>트래커에 표시되는 자기장이 예기치 않게 크게 표시될 수 있습니다</strong>
+<p>정상적으로 사용하시면 됩니다.</p>
+</div>
+</div>
+</div>
+<div class="os-beta-issues-actions">
+<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">다운로드 시작</a>
+</div>
+</div>
+</dialog>
 
 - 버전 선택: \
   V01 - 자기장이 안정적인 환경에 적합하며, 춤출 때 사용하기 좋습니다.<br />
