@@ -108,6 +108,7 @@ const config: Config = {
           // editUrl: 'https://github.com/rebocapofficial/rebocap_docs/tree/main/',
           showLastUpdateTime: true,
           numberPrefixParser: false,
+          remarkPlugins: [require('./scripts/remark-version-selection.cjs')],
           rehypePlugins: [[require('./scripts/rehype-image-dimensions.cjs'), {
             // Invalidate cached MDX when the media transform changes.
             cacheKey: require('node:crypto').createHash('sha256').update(

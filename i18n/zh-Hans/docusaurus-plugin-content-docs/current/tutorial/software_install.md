@@ -60,24 +60,7 @@ Beta 版本为公开测试版本，应对磁场干扰明显的区域效果更好
 </a>
 </div>
 
-<div class="os-version-select">
-<p class="os-version-select-title">版本选择：</p>
-<div class="os-version-entry os-version-entry--stable">
-<span class="os-version-pole" aria-hidden="true"></span>
-<div class="os-version-copy">
-<p><strong>V01</strong> - 只适合磁场稳定的环境，2026.12.01起购买的设备无法使用。</p>
-<p>版本对应固件：追踪器 - V7，接收器 - V7（无法连接V8之后的接收器）</p>
-</div>
-</div>
-<div class="os-version-entry os-version-entry--beta">
-<span class="os-version-pole" aria-hidden="true"></span>
-<div class="os-version-copy">
-<p><strong>V02 Beta03.4</strong> - 想体验部分新的ui模块、新的抗磁算法、以及游玩区域金属件多、弹簧床等磁场环境不良的区域使用。</p>
-<p><mark class="os-beta-must-use">2026.12.01起购买的设备必须使用该版本。</mark></p>
-<p>版本对应固件：追踪器 - V19，接收器 - V10</p>
-</div>
-</div>
-</div>
+VERSION_SELECTION_PLACEHOLDER
 
 - 推荐安装在非系统盘（不要装在 C 盘）。
 

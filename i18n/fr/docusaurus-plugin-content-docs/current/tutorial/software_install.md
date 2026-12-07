@@ -50,24 +50,7 @@ La version Beta est une version de test publique ; elle est plus efficace dans l
 </a>
 </div>
 
-<div class="os-version-select">
-<p class="os-version-select-title">Sélection de la Version :</p>
-<div class="os-version-entry os-version-entry--stable">
-<span class="os-version-pole" aria-hidden="true"></span>
-<div class="os-version-copy">
-<p><strong>V01</strong> - Convient uniquement aux environnements à champ magnétique stable. Les appareils achetés à partir du 01.12.2026 ne peuvent pas l'utiliser.</p>
-<p>Firmware correspondant : tracker - V7, récepteur - V7 (impossible de se connecter aux récepteurs V8 et suivants)</p>
-</div>
-</div>
-<div class="os-version-entry os-version-entry--beta">
-<span class="os-version-pole" aria-hidden="true"></span>
-<div class="os-version-copy">
-<p><strong>V02 Beta03.4</strong> - Pour découvrir certains nouveaux modules d'interface, le nouvel algorithme antimagnétique, et pour les zones où l'environnement magnétique est médiocre (nombreuses pièces métalliques, trampolines, etc.).</p>
-<p><mark class="os-beta-must-use">Les appareils achetés à partir du 01.12.2026 doivent utiliser cette version.</mark></p>
-<p>Firmware correspondant : tracker - V19, récepteur - V10</p>
-</div>
-</div>
-</div>
+VERSION_SELECTION_PLACEHOLDER
 
 - Il est recommandé de l'installer sur un disque non système (ne pas installer sur le lecteur C).
 
