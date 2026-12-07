@@ -16,17 +16,18 @@
     {
       "id": "2026-11-30-v02-beta03",
       "type": "version",
-      "level": "normal",
+      "level": "important",
       "backfill": false,
       "pinned": false,
-      "publishAt": "2026-11-30T19:00:00+08:00",
+      "publishAt": "2026-12-07T12:00:00+08:00",
       "expireAt": null,
-      "title": "V02 Beta03 發布，可下載",
-      "summary": "V02 Beta03 安裝包已上線，適合磁場干擾明顯的場景。",
+      "title": "V02 Beta03.4 發布，可下載",
+      "summary": "V02 Beta03.4 已上線：追蹤器 V19、接收器 V10，修復抖動與雙擊問題。",
       "body": [
-        "下載位置：軟體下載頁 → Windows 面板 → 「Rebocap V02 Beta03」卡片。",
-        "2026.12.01 起，新購買的裝置只能使用該版本（追蹤器韌體只能使用 V18）。",
-        "V02 Beta03 已取代先前的 Beta02 / Beta02.2 下載入口。"
+        "下載位置：軟體下載頁 → Windows 面板 → 「Rebocap V02 Beta03.4」卡片。",
+        "韌體更新：追蹤器 V19、接收器 V10。",
+        "修復 V18 偶發抖動，以及 VR 高幀率下的雙擊問題。",
+        "V02 Beta03.4 已取代先前的 Beta03 / Beta02 / Beta02.2 下載入口。"
       ],
       "link": {
         "label": "查看軟體下載",

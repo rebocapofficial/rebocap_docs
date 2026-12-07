@@ -41,69 +41,23 @@ The Beta version is a public test build that performs better in areas with signi
 <span class="os-switch-download-meta">Stable version · Current Release</span>
 <span class="os-switch-download-date">Updated: 2025.12.03</span>
 </a>
-<div class="os-beta-card-wrap">
-<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
-<span class="os-switch-download-main">Download Rebocap V02 Beta03</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
+<span class="os-switch-download-main">Download Rebocap V02 Beta03.4</span>
 <span class="os-switch-download-meta">Beta version · Public test</span>
-<span class="os-switch-download-date">Updated: 2026.11.30</span>
+<span class="os-switch-download-date">Updated: 2026.12.07</span>
+<span class="os-beta-release-new">
+<span class="os-beta-release-new-label">NEW</span>
+<span class="os-beta-release-new-text">Devices purchased from Dec 1, 2026 must use this version</span>
+</span>
 </a>
-<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="View V02 Beta03 known issues: 1 firmware, 3 software">
-<span class="os-beta-issues-chip">4 known issues</span>
-<span class="os-beta-issues-count">Firmware 1 · Software 3</span>
-</button>
 </div>
-</div>
-
-<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
-<div class="os-beta-issues-body">
-<div class="os-beta-issues-head">
-<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">V02 Beta03 Known Issues</div>
-<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="Close">×</button>
-</div>
-<p class="os-beta-issues-meta">Information updated: 2026.12.05</p>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">Firmware</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-high">High</span>
-<div class="os-beta-issue-copy">
-<strong>Tracker V18 firmware can cause left-right shaking and flickering</strong>
-<p>Using V16 firmware works normally.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">Software</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">Medium</span>
-<div class="os-beta-issue-copy">
-<strong>SteamVR high frame rate mode can affect the tracker's knock detection</strong>
-<p>Switch to 90 or 120 Hz.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">Medium</span>
-<div class="os-beta-issue-copy">
-<strong>The software keeps capturing in the background, but the tracker connection is not shown</strong>
-<p>This is caused by an abnormal validation of a tracker; restarting the tracker resolves it.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-low">Low</span>
-<div class="os-beta-issue-copy">
-<strong>The magnetic field displayed by the tracker may unexpectedly go off the charts</strong>
-<p>Normal use is fine.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-actions">
-<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">Start download</a>
-</div>
-</div>
-</dialog>
 
 - Version Selection:\
-  V01 - Suitable for environments with stable magnetic fields, recommended for dancing.<br />
-  V02 Beta03 - For trying some of the new UI modules, and for play areas with poor magnetic environments, such as areas with many metal parts or trampolines.<br />
+  V01 - Only suitable for environments with stable magnetic fields. Devices purchased from 2026.12.01 cannot use it.<br />
+  Corresponding firmware: tracker - V7, receiver - V7 (cannot connect to receivers after V8)<br /><br />
+  V02 Beta03.4 - For trying some of the new UI modules, the new anti-magnetic algorithm, and for play areas with poor magnetic environments, such as areas with many metal parts or trampolines.<br />
+  <mark class="os-beta-must-use">Devices purchased from 2026.12.01 must use this version.</mark><br />
+  Corresponding firmware: tracker - V19, receiver - V10
 
 
 - It is recommended to install on a non-system drive (do not install on the C drive).
@@ -126,6 +80,8 @@ The Beta version is a public test build that performs better in areas with signi
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16  ,  📡receiver : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18  ,  📡receiver : V9 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03.4 - ◼️tracker : V19  ,  📡receiver : V10 <br />
 
 
 
@@ -466,6 +422,25 @@ The Android version uses an `.apk` installer package:
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Windows update notes</p>
+
+#### 2026-12-07 Update: rebocap Release V02 Beta03.4
+
+**Firmware**
+1. ◼️ Tracker firmware V19
+    > Fixes occasional V18 jitter, especially when moving slowly left and right.
+
+2. 📡 Receiver firmware V10
+    > Receiver firmware upgraded to V10.
+
+**Software**
+1. Double-click under high-frame-rate VR
+    > Fixes double-click issues in VR high-frame-rate mode and reduces false triggers.
+
+2. Double-click with default settings
+    > Fixes an issue where a hard double-click might not be recognized under default settings.
+
+3. Other small bugs
+    > Fixes an occasional issue where the system seems disconnected but the white avatar keeps moving.
 
 #### 2026-11-30 Update: Rebocap Release V02 Beta03
 

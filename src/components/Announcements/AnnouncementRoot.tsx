@@ -95,7 +95,7 @@ function AnnouncementLayer(): JSX.Element | null {
     <>
       {phase === 'card' && (
         <aside
-          className="ann-card"
+          className={`ann-card ann-card--${item.level}`}
           aria-label={data.ui.pill}
           onMouseEnter={stopTimer}
           onMouseLeave={() => startTimer()}

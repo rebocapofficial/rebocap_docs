@@ -21,6 +21,20 @@
   --ann-shadow: 0 18px 44px -18px rgba(0, 0, 0, 0.85), 0 3px 10px -4px rgba(0, 0, 0, 0.5);
 }
 
+[data-theme='dark'] .ann-card--important {
+  border-color: #8a4a2e;
+}
+
+[data-theme='dark'] .ann-card--important .ann-card__title,
+[data-theme='dark'] .ann-item--important .ann-item__title {
+  color: #ffb38a;
+}
+
+[data-theme='dark'] .ann-card--important .ann-badge,
+[data-theme='dark'] .ann-item--important .ann-badge {
+  --ann-c: #ff9b6a;
+}
+
 /* ============================================================
    浮卡（默认形态）：左下角，不遮正文、不锁滚动
    ============================================================ */
@@ -55,6 +69,26 @@
   inset: 0 0 auto;
   height: 3px;
   background: linear-gradient(90deg, #d373aa, #8b7fd0 48%, #6d97cf);
+}
+
+.ann-card--important {
+  border-color: #e7a37f;
+}
+
+.ann-card--important .ann-card__accent {
+  background: linear-gradient(90deg, #d9480f, #f08c00);
+}
+
+.ann-card--important .ann-card__title {
+  color: #8a2c0d;
+}
+
+.ann-card--important .ann-badge {
+  --ann-c: #d9480f;
+}
+
+.ann-card--important .ann-new {
+  background: linear-gradient(135deg, #f08c00, #d9480f);
 }
 
 .ann-card__meta {
@@ -326,6 +360,22 @@
   width: 100%;
 }
 
+.ann-ticker__item--important .ann-ticker__badge {
+  --ann-c: #d9480f;
+}
+
+.ann-ticker__item--important .ann-ticker__title {
+  color: #8a2c0d;
+}
+
+[data-theme='dark'] .ann-ticker__item--important .ann-ticker__badge {
+  --ann-c: #ff9b6a;
+}
+
+[data-theme='dark'] .ann-ticker__item--important .ann-ticker__title {
+  color: #ffb38a;
+}
+
 .ann-ticker__date {
   flex: none;
   font-size: 12px;
@@ -443,6 +493,14 @@
 .ann-badge--notice { --ann-c: var(--ann-color-notice); }
 .ann-badge--maintenance { --ann-c: var(--ann-color-maintenance); }
 .ann-badge--event { --ann-c: var(--ann-color-event); }
+
+.ann-item--important .ann-item__title {
+  color: #8a2c0d;
+}
+
+.ann-item--important .ann-badge {
+  --ann-c: #d9480f;
+}
 
 .ann-new {
   font-size: 10px;

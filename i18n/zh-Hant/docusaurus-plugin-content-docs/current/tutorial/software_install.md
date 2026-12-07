@@ -49,69 +49,23 @@ Beta 版本為公開測試版本，應對磁場干擾明顯的區域效果更好
 <span class="os-switch-download-meta">正式版本 · 目前 Release</span>
 <span class="os-switch-download-date">更新時間：2025.12.03</span>
 </a>
-<div class="os-beta-card-wrap">
-<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
-<span class="os-switch-download-main">下載 Rebocap V02 Beta03</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
+<span class="os-switch-download-main">下載 Rebocap V02 Beta03.4</span>
 <span class="os-switch-download-meta">Beta 版本 · 公開測試</span>
-<span class="os-switch-download-date">更新時間：2026.11.30</span>
+<span class="os-switch-download-date">更新時間：2026.12.07</span>
+<span class="os-beta-release-new">
+<span class="os-beta-release-new-label">NEW</span>
+<span class="os-beta-release-new-text">2026.12.01 起購買的裝置必須使用此版本</span>
+</span>
 </a>
-<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="查看 V02 Beta03 已知問題：韌體 1 項，軟體 3 項">
-<span class="os-beta-issues-chip">已知問題 4</span>
-<span class="os-beta-issues-count">韌體 1 · 軟體 3</span>
-</button>
 </div>
-</div>
-
-<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
-<div class="os-beta-issues-body">
-<div class="os-beta-issues-head">
-<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">V02 Beta03 已知問題</div>
-<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="關閉">×</button>
-</div>
-<p class="os-beta-issues-meta">資訊更新時間：2026.12.05</p>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">韌體</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-high">高</span>
-<div class="os-beta-issue-copy">
-<strong>追蹤器 V18 韌體會出現左右搖擺的閃爍</strong>
-<p>使用 V16 韌體可以正常工作</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">軟體</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">中</span>
-<div class="os-beta-issue-copy">
-<strong>SteamVR 高幀率模式會影響追蹤器敲打的判斷</strong>
-<p>可以切換為 90 或 120Hz。</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">中</span>
-<div class="os-beta-issue-copy">
-<strong>軟體後台能持續正常運行捕捉，但軟體看不到追蹤器的連接</strong>
-<p>原因是某個追蹤器的驗證異常，重啟追蹤器可以解決。</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-low">低</span>
-<div class="os-beta-issue-copy">
-<strong>追蹤器顯示的磁場可能會意外「突破天際」</strong>
-<p>正常使用即可。</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-actions">
-<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">開始下載</a>
-</div>
-</div>
-</dialog>
 
 - 版本選擇：\
-  V01 - 適合磁場穩定的環境，適用於跳舞。<br />
-  V02 Beta03 - 想體驗部分新的 UI 模組，以及在遊玩區域金屬件多、彈簧床等磁場環境不良的區域使用。<br />
+  V01 - 只適合磁場穩定的環境，2026.12.01 起購買的裝置無法使用。<br />
+  版本對應韌體：追蹤器 - V7，接收器 - V7（無法連接 V8 之後的接收器）<br /><br />
+  V02 Beta03.4 - 想體驗部分新的 UI 模組、新的抗磁演算法，以及遊玩區域金屬件多、彈簧床等磁場環境不良的區域使用。<br />
+  <mark class="os-beta-must-use">2026.12.01 起購買的裝置必須使用此版本。</mark><br />
+  版本對應韌體：追蹤器 - V19，接收器 - V10
 
 
 - 推薦安裝在非系統碟（不要裝在 C 碟）。
@@ -134,6 +88,8 @@ Beta 版本為公開測試版本，應對磁場干擾明顯的區域效果更好
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16 ,  📡receiver : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18 ,  📡receiver : V9 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03.4 - ◼️tracker : V19 ,  📡receiver : V10 <br />
 
 
 
@@ -486,6 +442,25 @@ Android 版使用 `.apk` 安裝包：
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Windows 更新日誌</p>
+
+#### 2026-12-07 更新: rebocap Release V02 Beta03.4
+
+**韌體**
+1. ◼️ 追蹤器韌體 V19
+    > 修復 V18 偶發抖動問題，尤其是緩慢左右移動時出現的抖動。
+
+2. 📡 接收器韌體 V10
+    > 接收器韌體升級至 V10。
+
+**軟體**
+1. VR 高幀率下的雙擊
+    > 修復 VR 高幀率模式下的雙擊問題，降低誤觸機率。
+
+2. 預設配置下的雙擊
+    > 修復預設配置下大力雙擊可能無法辨識的問題。
+
+3. 其它小 bug
+    > 修復偶發「整體像斷連，但白色人偶仍在動」的問題。
 
 #### 2026-11-30 更新: rebocap Release V02 Beta03
 

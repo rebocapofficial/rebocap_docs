@@ -16,17 +16,18 @@
     {
       "id": "2026-11-30-v02-beta03",
       "type": "version",
-      "level": "normal",
+      "level": "important",
       "backfill": false,
       "pinned": false,
-      "publishAt": "2026-11-30T19:00:00+08:00",
+      "publishAt": "2026-12-07T12:00:00+08:00",
       "expireAt": null,
-      "title": "V02 Beta03 disponible",
-      "summary": "El instalador V02 Beta03 ya está disponible. Indicado para zonas con mucha interferencia magnética.",
+      "title": "V02 Beta03.4 disponible",
+      "summary": "V02 Beta03.4 ya está disponible: rastreador V19 y receptor V10, con correcciones de vibración y doble clic.",
       "body": [
-        "Descarga: Descarga de software → pestaña Windows → tarjeta «Rebocap V02 Beta03».",
-        "A partir del 2026.12.01, los dispositivos nuevos solo pueden usar esta versión (el firmware del rastreador debe ser V18).",
-        "V02 Beta03 sustituye a las entradas de descarga Beta02 / Beta02.2."
+        "Descarga: página de descargas → panel Windows → tarjeta «Rebocap V02 Beta03.4».",
+        "Actualización de firmware: rastreador V19 y receptor V10.",
+        "Corrige la vibración ocasional de V18 y el doble clic con alta frecuencia de VR.",
+        "V02 Beta03.4 sustituye a las descargas anteriores Beta03 / Beta02 / Beta02.2."
       ],
       "link": {
         "label": "Ver descargas de software",

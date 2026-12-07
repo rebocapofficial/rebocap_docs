@@ -92,7 +92,7 @@ export default function AnnouncementTicker(): JSX.Element | null {
             style={{transform: `translateY(-${index * 100}%)`}}
           >
             {items.map((item) => (
-              <span className="ann-ticker__item" key={item.id}>
+              <span className={`ann-ticker__item ann-ticker__item--${item.level}`} key={item.id}>
                 <span className="ann-ticker__date">{item.publishAt.slice(0, 10)}</span>
                 <span className={`ann-badge ann-badge--${item.type} ann-ticker__badge`}>
                   {data.ui[item.type]}

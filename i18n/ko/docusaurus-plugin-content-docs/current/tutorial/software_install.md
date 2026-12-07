@@ -40,69 +40,23 @@ title: "소프트웨어 다운로드"
 <span class="os-switch-download-meta">정식 버전 · 현재 Release</span>
 <span class="os-switch-download-date">업데이트 날짜: 2025.12.03</span>
 </a>
-<div class="os-beta-card-wrap">
-<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
-<span class="os-switch-download-main">Rebocap V02 Beta03 다운로드</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
+<span class="os-switch-download-main">Rebocap V02 Beta03.4 다운로드</span>
 <span class="os-switch-download-meta">Beta 버전 · 공개 테스트</span>
-<span class="os-switch-download-date">업데이트 날짜: 2026.11.30</span>
+<span class="os-switch-download-date">업데이트 날짜: 2026.12.07</span>
+<span class="os-beta-release-new">
+<span class="os-beta-release-new-label">NEW</span>
+<span class="os-beta-release-new-text">2026.12.01 이후 구매한 기기는 이 버전을 사용해야 합니다</span>
+</span>
 </a>
-<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="V02 Beta03 알려진 문제 보기: 펌웨어 1개, 소프트웨어 3개">
-<span class="os-beta-issues-chip">알려진 문제 4</span>
-<span class="os-beta-issues-count">펌웨어 1 · 소프트웨어 3</span>
-</button>
 </div>
-</div>
-
-<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
-<div class="os-beta-issues-body">
-<div class="os-beta-issues-head">
-<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">V02 Beta03 알려진 문제</div>
-<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="닫기">×</button>
-</div>
-<p class="os-beta-issues-meta">정보 업데이트: 2026.12.05</p>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">펌웨어</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-high">높음</span>
-<div class="os-beta-issue-copy">
-<strong>트래커 V18 펌웨어에서 좌우로 흔들리는 깜빡임이 발생할 수 있습니다</strong>
-<p>V16 펌웨어를 사용하면 정상적으로 작동합니다.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">소프트웨어</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">보통</span>
-<div class="os-beta-issue-copy">
-<strong>SteamVR 고주사율 모드는 트래커의 두드림 판정에 영향을 줄 수 있습니다</strong>
-<p>90 또는 120Hz로 전환하세요.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">보통</span>
-<div class="os-beta-issue-copy">
-<strong>소프트웨어는 백그라운드에서 계속 캡처하지만 트래커 연결이 표시되지 않습니다</strong>
-<p>일부 트래커의 인증 이상 때문이며, 트래커를 재시작하면 해결됩니다.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-low">낮음</span>
-<div class="os-beta-issue-copy">
-<strong>트래커에 표시되는 자기장이 예기치 않게 크게 표시될 수 있습니다</strong>
-<p>정상적으로 사용하시면 됩니다.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-actions">
-<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">다운로드 시작</a>
-</div>
-</div>
-</dialog>
 
 - 버전 선택: \
-  V01 - 자기장이 안정적인 환경에 적합하며, 춤출 때 사용하기 좋습니다.<br />
-  V02 Beta03 - 일부 새로운 UI 모듈을 체험하고 싶거나, 플레이 영역에 금속 부품이 많거나 트램펄린 등 자기장 환경이 좋지 않은 영역에서 사용합니다.<br />
+  V01 - 자기장이 안정적인 환경에만 적합합니다. 2026.12.01 이후 구매한 기기에서는 사용할 수 없습니다.<br />
+  대응 펌웨어: 트래커 - V7, 리시버 - V7 (V8 이후 리시버에는 연결할 수 없음)<br /><br />
+  V02 Beta03.4 - 일부 새로운 UI 모듈과 새로운 항자기 알고리즘을 체험하고 싶거나, 플레이 영역에 금속 부품이 많거나 트램펄린 등 자기장 환경이 좋지 않은 영역에서 사용합니다.<br />
+  <mark class="os-beta-must-use">2026.12.01 이후 구매한 기기는 이 버전을 사용해야 합니다.</mark><br />
+  대응 펌웨어: 트래커 - V19, 리시버 - V10
 
 
 - 시스템 드라이브가 아닌 다른 드라이브에 설치하는 것을 권장합니다 (C 드라이브에 설치하지 마세요).
@@ -125,6 +79,8 @@ title: "소프트웨어 다운로드"
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️트래커 : V16 ,  📡리시버 : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta03 - ◼️트래커 : V18 ,  📡리시버 : V9 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03.4 - ◼️트래커 : V19 ,  📡리시버 : V10 <br />
 
 
 
@@ -478,6 +434,25 @@ Android 버전은 `.apk` 설치 패키지를 사용합니다:
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Windows 업데이트 내역</p>
+
+#### 2026-12-07 업데이트: Rebocap Release V02 Beta03.4
+
+**펌웨어**
+1. ◼️ 트래커 펌웨어 V19
+    > V18의 간헐적 흔들림, 특히 천천히 좌우로 움직일 때 발생하는 흔들림을 수정했습니다.
+
+2. 📡 리시버 펌웨어 V10
+    > 리시버 펌웨어를 V10으로 업그레이드했습니다.
+
+**소프트웨어**
+1. VR 고주사율 환경의 더블 클릭
+    > VR 고주사율 모드의 더블 클릭 문제를 수정하고 오작동 가능성을 줄였습니다.
+
+2. 기본 설정의 더블 클릭
+    > 기본 설정에서 강하게 더블 클릭해도 인식되지 않을 수 있는 문제를 수정했습니다.
+
+3. 기타 작은 버그
+    > 전체가 끊긴 것처럼 보이지만 흰색 아바타는 계속 움직이는 간헐적 문제를 수정했습니다.
 
 #### 2026-11-30 업데이트: Rebocap Release V02 Beta03
 

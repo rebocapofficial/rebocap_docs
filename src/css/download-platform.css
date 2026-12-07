@@ -264,6 +264,45 @@ body:has(#os-platform-win:checked) .os-switch-install-win {
   margin: 14px 0 16px;
 }
 
+.os-beta-release-new {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin: 4px 0 0;
+  color: #6b4a1a;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.os-beta-release-new-label {
+  display: inline-flex;
+  align-items: center;
+  padding: 2px 8px;
+  border-radius: 999px;
+  background: #d9480f;
+  color: #ffffff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  line-height: 1.5;
+}
+
+.os-beta-release-new-text {
+  color: #6b4a1a;
+}
+
+.os-beta-must-use {
+  padding: 1px 4px;
+  border-radius: 3px;
+  background: #fff0c2;
+  color: #7a4b00;
+  font-weight: 600;
+  box-decoration-break: clone;
+  -webkit-box-decoration-break: clone;
+}
+
 /* Linux / Android 目前各只有一个安装包，卡片不铺满整行 */
 .os-switch-panel-linux .os-switch-downloads,
 .os-switch-panel-android .os-switch-downloads {
@@ -339,6 +378,11 @@ body:has(#os-platform-win:checked) .os-switch-install-win {
 .os-switch-download:hover .os-switch-download-note,
 .os-switch-download:focus-visible .os-switch-download-note {
   color: rgba(255, 255, 255, 0.82);
+}
+
+.os-switch-download:hover .os-beta-release-new-text,
+.os-switch-download:focus-visible .os-beta-release-new-text {
+  color: rgba(255, 255, 255, 0.9);
 }
 
 .os-switch-download:hover .os-switch-download-note,
@@ -799,6 +843,19 @@ body:has(.os-beta-issues-dialog[open]) {
   color: #a8d8bd;
 }
 
+[data-theme='dark'] .os-beta-release-new {
+  color: #e6e0d4;
+}
+
+[data-theme='dark'] .os-beta-release-new-text {
+  color: #d8cdb8;
+}
+
+[data-theme='dark'] .os-beta-must-use {
+  background: rgba(255, 204, 128, 0.16);
+  color: #ffcc80;
+}
+
 [data-theme='dark'] .os-beta-issues-chip {
   border-color: #7a633d;
   background: rgba(255, 204, 128, 0.12);
@@ -910,7 +967,8 @@ body:has(.os-beta-issues-dialog[open]) {
   }
 
   .os-switch-download .os-switch-download-version,
-  .os-switch-download .os-switch-download-note {
+  .os-switch-download .os-switch-download-note,
+  .os-switch-download .os-beta-release-new-text {
     color: rgba(255, 255, 255, 0.82);
   }
 
@@ -947,6 +1005,11 @@ body:has(.os-beta-issues-dialog[open]) {
     left: 12px;
     bottom: 8px;
     gap: 6px;
+  }
+
+  .os-beta-release-new {
+    gap: 6px;
+    font-size: 11px;
   }
 
   .os-beta-issues-chip {

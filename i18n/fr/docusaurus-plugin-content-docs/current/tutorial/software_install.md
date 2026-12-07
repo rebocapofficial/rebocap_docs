@@ -39,69 +39,23 @@ La version Beta est une version de test publique ; elle est plus efficace dans l
 <span class="os-switch-download-meta">Version officielle · Release actuelle</span>
 <span class="os-switch-download-date">Date de mise à jour : 2025.12.03</span>
 </a>
-<div class="os-beta-card-wrap">
-<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
-<span class="os-switch-download-main">Télécharger Rebocap V02 Beta03</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
+<span class="os-switch-download-main">Télécharger Rebocap V02 Beta03.4</span>
 <span class="os-switch-download-meta">Version Beta · Test public</span>
-<span class="os-switch-download-date">Date de mise à jour : 2026.11.30</span>
+<span class="os-switch-download-date">Date de mise à jour : 2026.12.07</span>
+<span class="os-beta-release-new">
+<span class="os-beta-release-new-label">NEW</span>
+<span class="os-beta-release-new-text">Les appareils achetés à partir du 01.12.2026 doivent utiliser cette version</span>
+</span>
 </a>
-<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="Voir les problèmes connus de V02 Beta03 : 1 firmware, 3 logiciels">
-<span class="os-beta-issues-chip">4 problèmes connus</span>
-<span class="os-beta-issues-count">Firmware 1 · Logiciel 3</span>
-</button>
 </div>
-</div>
-
-<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
-<div class="os-beta-issues-body">
-<div class="os-beta-issues-head">
-<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">Problèmes connus de V02 Beta03</div>
-<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="Fermer">×</button>
-</div>
-<p class="os-beta-issues-meta">Informations mises à jour : 2026.12.05</p>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">Firmware</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-high">Élevée</span>
-<div class="os-beta-issue-copy">
-<strong>Le firmware V18 du tracker peut provoquer des scintillements avec une oscillation gauche-droite</strong>
-<p>Le firmware V16 fonctionne normalement.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">Logiciel</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">Moyenne</span>
-<div class="os-beta-issue-copy">
-<strong>Le mode haut taux de rafraîchissement de SteamVR peut affecter la détection des coups du tracker</strong>
-<p>Passez à 90 ou 120 Hz.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">Moyenne</span>
-<div class="os-beta-issue-copy">
-<strong>Le logiciel continue à capturer en arrière-plan, mais la connexion du tracker ne s'affiche pas</strong>
-<p>Cela vient d'une validation anormale d'un tracker ; redémarrer le tracker résout le problème.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-low">Faible</span>
-<div class="os-beta-issue-copy">
-<strong>Le champ magnétique affiché par le tracker peut s'envoler de façon inattendue</strong>
-<p>L'utilisation normale suffit.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-actions">
-<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">Démarrer le téléchargement</a>
-</div>
-</div>
-</dialog>
 
 - Sélection de la Version :\
-  V01 - Convient aux environnements à champ magnétique stable et à la danse.<br />
-  V02 Beta03 - Pour découvrir certains nouveaux modules d'interface utilisateur, et pour les zones où l'environnement magnétique est médiocre (nombreuses pièces métalliques, trampolines, etc.).<br />
+  V01 - Convient uniquement aux environnements à champ magnétique stable. Les appareils achetés à partir du 01.12.2026 ne peuvent pas l'utiliser.<br />
+  Firmware correspondant : tracker - V7, récepteur - V7 (impossible de se connecter aux récepteurs V8 et suivants)<br /><br />
+  V02 Beta03.4 - Pour découvrir certains nouveaux modules d'interface, le nouvel algorithme antimagnétique, et pour les zones où l'environnement magnétique est médiocre (nombreuses pièces métalliques, trampolines, etc.).<br />
+  <mark class="os-beta-must-use">Les appareils achetés à partir du 01.12.2026 doivent utiliser cette version.</mark><br />
+  Firmware correspondant : tracker - V19, récepteur - V10
 
 
 - Il est recommandé de l'installer sur un disque non système (ne pas installer sur le lecteur C).
@@ -124,6 +78,8 @@ La version Beta est une version de test publique ; elle est plus efficace dans l
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16 ,  📡récepteur : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18 ,  📡récepteur : V9 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03.4 - ◼️tracker : V19 ,  📡récepteur : V10 <br />
 
 
 
@@ -468,6 +424,25 @@ La version Android utilise le paquet d'installation `.apk` :
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Notes de mise à jour Windows</p>
+
+#### Mise à jour du 2026-12-07 : Rebocap Release V02 Beta03.4
+
+**Firmware**
+1. ◼️ Firmware du tracker V19
+    > Corrige les vibrations occasionnelles de la V18, en particulier lors de déplacements lents de gauche à droite.
+
+2. 📡 Firmware du récepteur V10
+    > Firmware du récepteur mis à jour vers V10.
+
+**Logiciel**
+1. Double-clic en VR à haut taux de rafraîchissement
+    > Corrige le problème de double-clic en mode VR à haut taux de rafraîchissement et réduit les déclenchements accidentels.
+
+2. Double-clic avec la configuration par défaut
+    > Corrige un problème où un double-clic fort pouvait ne pas être reconnu avec la configuration par défaut.
+
+3. Autres petits bugs
+    > Corrige un problème occasionnel où tout semble déconnecté mais l'avatar blanc continue de bouger.
 
 #### Mise à jour du 2026-11-30 : Rebocap Release V02 Beta03
 

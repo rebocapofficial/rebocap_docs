@@ -39,69 +39,23 @@ La versión Beta es una versión de prueba pública, que funciona mejor en área
 <span class="os-switch-download-meta">Versión estable · Release actual</span>
 <span class="os-switch-download-date">Fecha de actualización: 2025.12.03</span>
 </a>
-<div class="os-beta-card-wrap">
-<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
-<span class="os-switch-download-main">Descargar Rebocap V02 Beta03</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
+<span class="os-switch-download-main">Descargar Rebocap V02 Beta03.4</span>
 <span class="os-switch-download-meta">Versión Beta · Prueba pública</span>
-<span class="os-switch-download-date">Fecha de actualización: 2026.11.30</span>
+<span class="os-switch-download-date">Fecha de actualización: 2026.12.07</span>
+<span class="os-beta-release-new">
+<span class="os-beta-release-new-label">NEW</span>
+<span class="os-beta-release-new-text">Los dispositivos comprados a partir del 2026.12.01 deben usar esta versión</span>
+</span>
 </a>
-<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="Ver problemas conocidos de V02 Beta03: 1 de firmware, 3 de software">
-<span class="os-beta-issues-chip">4 problemas conocidos</span>
-<span class="os-beta-issues-count">Firmware 1 · Software 3</span>
-</button>
 </div>
-</div>
-
-<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
-<div class="os-beta-issues-body">
-<div class="os-beta-issues-head">
-<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">Problemas conocidos de V02 Beta03</div>
-<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="Cerrar">×</button>
-</div>
-<p class="os-beta-issues-meta">Información actualizada: 2026.12.05</p>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">Firmware</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-high">Alta</span>
-<div class="os-beta-issue-copy">
-<strong>El firmware V18 del rastreador puede provocar parpadeos con oscilación de izquierda a derecha</strong>
-<p>El firmware V16 funciona correctamente.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">Software</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">Media</span>
-<div class="os-beta-issue-copy">
-<strong>El modo de alta frecuencia de SteamVR puede afectar la detección de golpes del rastreador</strong>
-<p>Cambia a 90 o 120 Hz.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">Media</span>
-<div class="os-beta-issue-copy">
-<strong>El software sigue capturando en segundo plano, pero no muestra la conexión del rastreador</strong>
-<p>Se debe a una validación anómala de algún rastreador; reiniciarlo lo soluciona.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-low">Baja</span>
-<div class="os-beta-issue-copy">
-<strong>El campo magnético que muestra el rastreador puede dispararse de forma inesperada</strong>
-<p>El uso normal es suficiente.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-actions">
-<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">Iniciar descarga</a>
-</div>
-</div>
-</dialog>
 
 - Selección de Versión:\
-  V01 - Adecuada para entornos con campos magnéticos estables, apropiada para bailar.<br />
-  V02 Beta03 - Para experimentar algunos de los nuevos módulos de UI, y para usar en zonas de juego con muchas piezas metálicas, camas elásticas y otros entornos con un campo magnético deficiente.<br />
+  V01 - Solo apta para entornos con campos magnéticos estables. Los dispositivos comprados a partir del 2026.12.01 no pueden usarla.<br />
+  Firmware correspondiente: rastreador - V7, receptor - V7 (no se puede conectar a receptores posteriores al V8)<br /><br />
+  V02 Beta03.4 - Para probar algunos de los nuevos módulos de UI y el nuevo algoritmo antimagnético, y para zonas de juego con muchas piezas metálicas, camas elásticas y otros entornos con un campo magnético deficiente.<br />
+  <mark class="os-beta-must-use">Los dispositivos comprados a partir del 2026.12.01 deben usar esta versión.</mark><br />
+  Firmware correspondiente: rastreador - V19, receptor - V10
 
 
 - Se recomienda instalar en un disco que no sea del sistema (no instalar en el disco C).
@@ -124,6 +78,8 @@ La versión Beta es una versión de prueba pública, que funciona mejor en área
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16 ,  📡receiver : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18 ,  📡receiver : V9 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03.4 - ◼️tracker : V19 ,  📡receiver : V10 <br />
 
 
 
@@ -468,6 +424,25 @@ La versión Android utiliza el paquete de instalación `.apk`:
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Notas de actualización de Windows</p>
+
+#### Actualización 2026-12-07: Rebocap Release V02 Beta03.4
+
+**Firmware**
+1. ◼️ Firmware del rastreador V19
+    > Corrige la vibración ocasional de V18, especialmente al moverse lentamente de izquierda a derecha.
+
+2. 📡 Firmware del receptor V10
+    > Firmware del receptor actualizado a V10.
+
+**Software**
+1. Doble clic con alta frecuencia de VR
+    > Corrige el problema de doble clic en el modo de alta frecuencia de VR y reduce los falsos disparos.
+
+2. Doble clic con la configuración predeterminada
+    > Corrige un problema por el que un doble clic fuerte podía no reconocerse con la configuración predeterminada.
+
+3. Otros errores menores
+    > Corrige un problema ocasional en el que todo parece desconectado pero el avatar blanco sigue moviéndose.
 
 #### Actualización 2026-11-30: Rebocap Release V02 Beta03
 

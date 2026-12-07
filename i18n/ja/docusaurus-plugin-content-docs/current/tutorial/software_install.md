@@ -49,69 +49,23 @@ Beta 版は公開テスト版であり、磁場干渉が顕著なエリアでの
 <span class="os-switch-download-meta">正式版 · 現在の Release</span>
 <span class="os-switch-download-date">更新日：2025.12.03</span>
 </a>
-<div class="os-beta-card-wrap">
-<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
-<span class="os-switch-download-main">Rebocap V02 Beta03 をダウンロード</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
+<span class="os-switch-download-main">Rebocap V02 Beta03.4 をダウンロード</span>
 <span class="os-switch-download-meta">Beta 版 · 公開テスト</span>
-<span class="os-switch-download-date">更新日：2026.11.30</span>
+<span class="os-switch-download-date">更新日：2026.12.07</span>
+<span class="os-beta-release-new">
+<span class="os-beta-release-new-label">NEW</span>
+<span class="os-beta-release-new-text">2026.12.01 以降に購入したデバイスはこのバージョンを使用してください</span>
+</span>
 </a>
-<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="V02 Beta03 の既知の問題を表示：ファームウェア 1 件、ソフトウェア 3 件">
-<span class="os-beta-issues-chip">既知の問題 4</span>
-<span class="os-beta-issues-count">ファームウェア 1 · ソフトウェア 3</span>
-</button>
 </div>
-</div>
-
-<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
-<div class="os-beta-issues-body">
-<div class="os-beta-issues-head">
-<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">V02 Beta03 既知の問題</div>
-<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="閉じる">×</button>
-</div>
-<p class="os-beta-issues-meta">情報更新日：2026.12.05</p>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">ファームウェア</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-high">高</span>
-<div class="os-beta-issue-copy">
-<strong>トラッカー V18 ファームウェアで左右に揺れるちらつきが発生する</strong>
-<p>V16 ファームウェアを使用すれば正常に動作します</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">ソフトウェア</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">中</span>
-<div class="os-beta-issue-copy">
-<strong>SteamVR の高リフレッシュレートモードはトラッカーの叩き判定に影響する</strong>
-<p>90 または 120Hz に切り替えてください。</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">中</span>
-<div class="os-beta-issue-copy">
-<strong>ソフトウェアはバックグラウンドでキャプチャを続けられるが、トラッカーの接続が表示されない</strong>
-<p>いずれかのトラッカーの認証異常が原因です。トラッカーを再起動すると解決します。</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-low">低</span>
-<div class="os-beta-issue-copy">
-<strong>トラッカーに表示される磁場が予期せず大きく表示されることがある</strong>
-<p>通常どおり使用してください。</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-actions">
-<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">ダウンロード開始</a>
-</div>
-</div>
-</dialog>
 
 - バージョンの選択：\
-  V01 - 磁場が安定している環境に適しており、ダンスに適しています。<br />
-  V02 Beta03 - 一部の新しい UI モジュールを試したい場合のほか、プレイエリアに金属部品が多い場所やトランポリンなど磁場環境が良くない場所での使用に適しています。<br />
+  V01 - 磁場が安定している環境にのみ適しています。2026.12.01 以降に購入したデバイスでは使用できません。<br />
+  対応ファームウェア：トラッカー - V7、レシーバー - V7（V8 以降のレシーバーには接続できません）<br /><br />
+  V02 Beta03.4 - 一部の新しい UI モジュール、新しい抗磁気アルゴリズムを試したい場合のほか、プレイエリアに金属部品が多い場所やトランポリンなど磁場環境が良くない場所での使用に適しています。<br />
+  <mark class="os-beta-must-use">2026.12.01 以降に購入したデバイスはこのバージョンを使用してください。</mark><br />
+  対応ファームウェア：トラッカー - V19、レシーバー - V10
 
 
 - システムドライブ以外（Cドライブ以外）へのインストールを推奨します。
@@ -134,6 +88,8 @@ Beta 版は公開テスト版であり、磁場干渉が顕著なエリアでの
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️tracker : V16  ,  📡receiver : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta03 - ◼️tracker : V18  ,  📡receiver : V9 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03.4 - ◼️tracker : V19  ,  📡receiver : V10 <br />
 
 
 
@@ -486,6 +442,25 @@ Android 版は `.apk` インストールパッケージを使用します：
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Windows の更新履歴</p>
+
+#### 2026-12-07 更新: rebocap Release V02 Beta03.4
+
+**ファームウェア**
+1. ◼️ トラッカーファームウェア V19
+    > V18 の偶発的な揺れ、特にゆっくり左右に動かしたときの揺れを修正。
+
+2. 📡 レシーバーファームウェア V10
+    > レシーバーファームウェアを V10 に更新。
+
+**ソフトウェア**
+1. VR 高リフレッシュレート時のダブルクリック
+    > VR 高リフレッシュレートモードでのダブルクリック問題を修正し、誤操作の可能性を低減。
+
+2. デフォルト設定でのダブルクリック
+    > デフォルト設定で強くダブルクリックしても認識されないことがある問題を修正。
+
+3. その他の小さな不具合
+    > 「全体が切断されたように見えるが、白い人形は動き続ける」という偶発的な問題を修正。
 
 #### 2026-11-30 更新: rebocap Release V02 Beta03
 

@@ -85,7 +85,7 @@ export default function AnnouncementPage(): JSX.Element | null {
 
           {group.map((item) => {
             return (
-              <article key={item.id} id={`ann-${item.id}`} className="ann-item is-open">
+              <article key={item.id} id={`ann-${item.id}`} className={`ann-item is-open ann-item--${item.level}`}>
                 <div className="ann-item__head">
                   <span className="ann-item__date">{dateLabel(item.publishAt)}</span>
 

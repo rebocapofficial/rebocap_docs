@@ -39,69 +39,23 @@ title: "Загрузка ПО"
 <span class="os-switch-download-meta">Стабильная версия · текущий Release</span>
 <span class="os-switch-download-date">Дата обновления: 2025.12.03</span>
 </a>
-<div class="os-beta-card-wrap">
-<a class="os-switch-download" data-beta-download="beta-issues-win" href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" title="rebocap_v02_beta03.exe">
-<span class="os-switch-download-main">Скачать Rebocap V02 Beta03</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
+<span class="os-switch-download-main">Скачать Rebocap V02 Beta03.4</span>
 <span class="os-switch-download-meta">Бета-версия · публичное тестирование</span>
-<span class="os-switch-download-date">Дата обновления: 2026.11.30</span>
+<span class="os-switch-download-date">Дата обновления: 2026.12.07</span>
+<span class="os-beta-release-new">
+<span class="os-beta-release-new-label">NEW</span>
+<span class="os-beta-release-new-text">Устройства, купленные с 01.12.2026, должны использовать эту версию</span>
+</span>
 </a>
-<button type="button" class="os-beta-issues-bar" data-beta-dialog="beta-issues-win" aria-haspopup="dialog" aria-label="Посмотреть известные проблемы V02 Beta03: прошивка — 1, ПО — 3">
-<span class="os-beta-issues-chip">Известные проблемы: 4</span>
-<span class="os-beta-issues-count">Прошивка 1 · ПО 3</span>
-</button>
 </div>
-</div>
-
-<dialog id="beta-issues-win" class="os-beta-issues-dialog" aria-labelledby="beta-issues-title">
-<div class="os-beta-issues-body">
-<div class="os-beta-issues-head">
-<div class="os-beta-issues-title" id="beta-issues-title" role="heading" aria-level="2">Известные проблемы V02 Beta03</div>
-<button type="button" class="os-beta-issues-close" data-beta-dialog-close aria-label="Закрыть">×</button>
-</div>
-<p class="os-beta-issues-meta">Информация обновлена: 2026.12.05</p>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">Прошивка</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-high">Высокая</span>
-<div class="os-beta-issue-copy">
-<strong>Прошивка V18 трекера может вызывать мерцание с колебаниями влево-вправо</strong>
-<p>Прошивка V16 работает нормально.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-section">
-<div class="os-beta-issues-section-title">ПО</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">Средняя</span>
-<div class="os-beta-issue-copy">
-<strong>Режим высокой частоты SteamVR может влиять на определение ударов трекера</strong>
-<p>Переключитесь на 90 или 120 Гц.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-mid">Средняя</span>
-<div class="os-beta-issue-copy">
-<strong>ПО продолжает захват в фоновом режиме, но подключение трекера не отображается</strong>
-<p>Причина — аномальная проверка одного из трекеров; перезапуск трекера решает проблему.</p>
-</div>
-</div>
-<div class="os-beta-issue">
-<span class="os-beta-tag os-beta-tag-low">Низкая</span>
-<div class="os-beta-issue-copy">
-<strong>Отображаемое трекером магнитное поле может неожиданно «улететь в космос»</strong>
-<p>Достаточно обычного использования.</p>
-</div>
-</div>
-</div>
-<div class="os-beta-issues-actions">
-<a class="os-beta-issues-continue" data-beta-continue href="https://doc.rebocap.com/files/rebocap_v02_beta03.exe" target="_blank" rel="noopener noreferrer">Начать загрузку</a>
-</div>
-</div>
-</dialog>
 
 - Выбор версии:\
-  V01 - подходит для сред со стабильным магнитным полем, рекомендуется для танцев.<br />
-  V02 Beta03 - для тех, кто хочет опробовать часть новых UI-модулей, а также для использования в игровых зонах с плохим магнитным окружением: там, где много металлических деталей, есть батуты и т. п.<br />
+  V01 - Подходит только для сред со стабильным магнитным полем. Устройства, купленные с 01.12.2026, не могут её использовать.<br />
+  Соответствующая прошивка: трекер — V7, приёмник — V7 (нельзя подключить приёмники V8 и новее)<br /><br />
+  V02 Beta03.4 - Для тех, кто хочет опробовать часть новых UI-модулей, новый алгоритм борьбы с магнитными помехами, а также для игровых зон с плохим магнитным окружением: много металлических деталей, батуты и т. п.<br />
+  <mark class="os-beta-must-use">Устройства, купленные с 01.12.2026, должны использовать эту версию.</mark><br />
+  Соответствующая прошивка: трекер — V19, приёмник — V10
 
 
 - Рекомендуется устанавливать не на системный диск (не устанавливайте на диск C).
@@ -124,6 +78,8 @@ title: "Загрузка ПО"
    &emsp;&emsp;&emsp; release_v02 beta02.2 - ◼️трекер : V16 ,  📡приемник : V6 / V7 / V8 <br /> 
 
    &emsp;&emsp;&emsp; release_v02 beta03 - ◼️трекер : V18 ,  📡приемник : V9 <br /> 
+
+   &emsp;&emsp;&emsp; release_v02 beta03.4 - ◼️трекер : V19 ,  📡приемник : V10 <br />
 
 
 
@@ -472,6 +428,25 @@ sudo bash ~/.local/opt/rebocap/linux/install_linux_permissions.sh --install --us
 <div class="os-changelog os-changelog-windows">
 
 <p class="os-changelog-title">Обновления Windows</p>
+
+#### Обновление от 07.12.2026: Rebocap Release V02 Beta03.4
+
+**Прошивка**
+1. ◼️ Прошивка трекера V19
+    > Исправлено периодическое дрожание V18, особенно при медленном движении влево-вправо.
+
+2. 📡 Прошивка приёмника V10
+    > Прошивка приёмника обновлена до V10.
+
+**ПО**
+1. Двойной клик в VR с высокой частотой
+    > Исправлена проблема двойного клика в VR-режиме с высокой частотой и снижена вероятность ложных срабатываний.
+
+2. Двойной клик с настройками по умолчанию
+    > Исправлена проблема, когда сильный двойной клик мог не распознаваться с настройками по умолчанию.
+
+3. Прочие мелкие ошибки
+    > Исправлена периодическая проблема: кажется, что всё отключилось, но белый аватар продолжает двигаться.
 
 #### Обновление от 30.11.2026: Rebocap Release V02 Beta03
 

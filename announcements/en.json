@@ -16,17 +16,18 @@
     {
       "id": "2026-11-30-v02-beta03",
       "type": "version",
-      "level": "normal",
+      "level": "important",
       "backfill": false,
       "pinned": false,
-      "publishAt": "2026-11-30T19:00:00+08:00",
+      "publishAt": "2026-12-07T12:00:00+08:00",
       "expireAt": null,
-      "title": "V02 Beta03 released",
-      "summary": "The V02 Beta03 build is now available. It suits areas with strong magnetic interference.",
+      "title": "V02 Beta03.4 released",
+      "summary": "V02 Beta03.4 is now available with tracker V19 and receiver V10, fixing jitter and double-click issues.",
       "body": [
-        "Where: Software downloads → Windows tab → the “Rebocap V02 Beta03” card.",
-        "From 2026.12.01, newly purchased devices can only use this version (tracker firmware must be V18).",
-        "V02 Beta03 replaces the previous Beta02 / Beta02.2 download entries."
+        "Download location: Software Download page → Windows panel → “Rebocap V02 Beta03.4” card.",
+        "Firmware updates: tracker V19 and receiver V10.",
+        "Fixes occasional V18 jitter and double-click issues under high-frame-rate VR.",
+        "V02 Beta03.4 replaces the previous Beta03 / Beta02 / Beta02.2 downloads."
       ],
       "link": {
         "label": "View software downloads",
