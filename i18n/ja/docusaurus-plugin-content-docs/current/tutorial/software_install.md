@@ -60,13 +60,24 @@ Beta 版は公開テスト版であり、磁場干渉が顕著なエリアでの
 </a>
 </div>
 
-- バージョンの選択：\
-  V01 - 磁場が安定している環境にのみ適しています。2026.12.01 以降に購入したデバイスでは使用できません。<br />
-  対応ファームウェア：トラッカー - V7、レシーバー - V7（V8 以降のレシーバーには接続できません）<br /><br />
-  V02 Beta03.4 - 一部の新しい UI モジュール、新しい抗磁気アルゴリズムを試したい場合のほか、プレイエリアに金属部品が多い場所やトランポリンなど磁場環境が良くない場所での使用に適しています。<br />
-  <mark class="os-beta-must-use">2026.12.01 以降に購入したデバイスはこのバージョンを使用してください。</mark><br />
-  対応ファームウェア：トラッカー - V19、レシーバー - V10
-
+<div class="os-version-select">
+<p class="os-version-select-title">バージョンの選択：</p>
+<div class="os-version-entry os-version-entry--stable">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V01</strong> - 磁場が安定している環境にのみ適しています。2026.12.01 以降に購入したデバイスでは使用できません。</p>
+<p>対応ファームウェア：トラッカー - V7、レシーバー - V7（V8 以降のレシーバーには接続できません）</p>
+</div>
+</div>
+<div class="os-version-entry os-version-entry--beta">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V02 Beta03.4</strong> - 一部の新しい UI モジュール、新しい抗磁気アルゴリズムを試したい場合のほか、プレイエリアに金属部品が多い場所やトランポリンなど磁場環境が良くない場所での使用に適しています。</p>
+<p><mark class="os-beta-must-use">2026.12.01 以降に購入したデバイスはこのバージョンを使用してください。</mark></p>
+<p>対応ファームウェア：トラッカー - V19、レシーバー - V10</p>
+</div>
+</div>
+</div>
 
 - システムドライブ以外（Cドライブ以外）へのインストールを推奨します。
 

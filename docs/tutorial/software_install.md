@@ -52,13 +52,24 @@ The Beta version is a public test build that performs better in areas with signi
 </a>
 </div>
 
-- Version Selection:\
-  V01 - Only suitable for environments with stable magnetic fields. Devices purchased from 2026.12.01 cannot use it.<br />
-  Corresponding firmware: tracker - V7, receiver - V7 (cannot connect to receivers after V8)<br /><br />
-  V02 Beta03.4 - For trying some of the new UI modules, the new anti-magnetic algorithm, and for play areas with poor magnetic environments, such as areas with many metal parts or trampolines.<br />
-  <mark class="os-beta-must-use">Devices purchased from 2026.12.01 must use this version.</mark><br />
-  Corresponding firmware: tracker - V19, receiver - V10
-
+<div class="os-version-select">
+<p class="os-version-select-title">Version Selection:</p>
+<div class="os-version-entry os-version-entry--stable">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V01</strong> - Only suitable for environments with stable magnetic fields. Devices purchased from 2026.12.01 cannot use it.</p>
+<p>Corresponding firmware: tracker - V7, receiver - V7 (cannot connect to receivers after V8)</p>
+</div>
+</div>
+<div class="os-version-entry os-version-entry--beta">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V02 Beta03.4</strong> - For trying some of the new UI modules, the new anti-magnetic algorithm, and for play areas with poor magnetic environments, such as areas with many metal parts or trampolines.</p>
+<p><mark class="os-beta-must-use">Devices purchased from 2026.12.01 must use this version.</mark></p>
+<p>Corresponding firmware: tracker - V19, receiver - V10</p>
+</div>
+</div>
+</div>
 
 - It is recommended to install on a non-system drive (do not install on the C drive).
 

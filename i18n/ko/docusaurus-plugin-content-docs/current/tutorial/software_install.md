@@ -51,13 +51,24 @@ title: "소프트웨어 다운로드"
 </a>
 </div>
 
-- 버전 선택: \
-  V01 - 자기장이 안정적인 환경에만 적합합니다. 2026.12.01 이후 구매한 기기에서는 사용할 수 없습니다.<br />
-  대응 펌웨어: 트래커 - V7, 리시버 - V7 (V8 이후 리시버에는 연결할 수 없음)<br /><br />
-  V02 Beta03.4 - 일부 새로운 UI 모듈과 새로운 항자기 알고리즘을 체험하고 싶거나, 플레이 영역에 금속 부품이 많거나 트램펄린 등 자기장 환경이 좋지 않은 영역에서 사용합니다.<br />
-  <mark class="os-beta-must-use">2026.12.01 이후 구매한 기기는 이 버전을 사용해야 합니다.</mark><br />
-  대응 펌웨어: 트래커 - V19, 리시버 - V10
-
+<div class="os-version-select">
+<p class="os-version-select-title">버전 선택:</p>
+<div class="os-version-entry os-version-entry--stable">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V01</strong> - 자기장이 안정적인 환경에만 적합합니다. 2026.12.01 이후 구매한 기기에서는 사용할 수 없습니다.</p>
+<p>대응 펌웨어: 트래커 - V7, 리시버 - V7 (V8 이후 리시버에는 연결할 수 없음)</p>
+</div>
+</div>
+<div class="os-version-entry os-version-entry--beta">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V02 Beta03.4</strong> - 일부 새로운 UI 모듈과 새로운 항자기 알고리즘을 체험하고 싶거나, 플레이 영역에 금속 부품이 많거나 트램펄린 등 자기장 환경이 좋지 않은 영역에서 사용합니다.</p>
+<p><mark class="os-beta-must-use">2026.12.01 이후 구매한 기기는 이 버전을 사용해야 합니다.</mark></p>
+<p>대응 펌웨어: 트래커 - V19, 리시버 - V10</p>
+</div>
+</div>
+</div>
 
 - 시스템 드라이브가 아닌 다른 드라이브에 설치하는 것을 권장합니다 (C 드라이브에 설치하지 마세요).
 

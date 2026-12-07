@@ -60,13 +60,24 @@ Beta 版本為公開測試版本，應對磁場干擾明顯的區域效果更好
 </a>
 </div>
 
-- 版本選擇：\
-  V01 - 只適合磁場穩定的環境，2026.12.01 起購買的裝置無法使用。<br />
-  版本對應韌體：追蹤器 - V7，接收器 - V7（無法連接 V8 之後的接收器）<br /><br />
-  V02 Beta03.4 - 想體驗部分新的 UI 模組、新的抗磁演算法，以及遊玩區域金屬件多、彈簧床等磁場環境不良的區域使用。<br />
-  <mark class="os-beta-must-use">2026.12.01 起購買的裝置必須使用此版本。</mark><br />
-  版本對應韌體：追蹤器 - V19，接收器 - V10
-
+<div class="os-version-select">
+<p class="os-version-select-title">版本選擇：</p>
+<div class="os-version-entry os-version-entry--stable">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V01</strong> - 只適合磁場穩定的環境，2026.12.01 起購買的裝置無法使用。</p>
+<p>版本對應韌體：追蹤器 - V7，接收器 - V7（無法連接 V8 之後的接收器）</p>
+</div>
+</div>
+<div class="os-version-entry os-version-entry--beta">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V02 Beta03.4</strong> - 想體驗部分新的 UI 模組、新的抗磁演算法，以及遊玩區域金屬件多、彈簧床等磁場環境不良的區域使用。</p>
+<p><mark class="os-beta-must-use">2026.12.01 起購買的裝置必須使用此版本。</mark></p>
+<p>版本對應韌體：追蹤器 - V19，接收器 - V10</p>
+</div>
+</div>
+</div>
 
 - 推薦安裝在非系統碟（不要裝在 C 碟）。
 

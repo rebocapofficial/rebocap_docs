@@ -50,13 +50,24 @@ La versión Beta es una versión de prueba pública, que funciona mejor en área
 </a>
 </div>
 
-- Selección de Versión:\
-  V01 - Solo apta para entornos con campos magnéticos estables. Los dispositivos comprados a partir del 2026.12.01 no pueden usarla.<br />
-  Firmware correspondiente: rastreador - V7, receptor - V7 (no se puede conectar a receptores posteriores al V8)<br /><br />
-  V02 Beta03.4 - Para probar algunos de los nuevos módulos de UI y el nuevo algoritmo antimagnético, y para zonas de juego con muchas piezas metálicas, camas elásticas y otros entornos con un campo magnético deficiente.<br />
-  <mark class="os-beta-must-use">Los dispositivos comprados a partir del 2026.12.01 deben usar esta versión.</mark><br />
-  Firmware correspondiente: rastreador - V19, receptor - V10
-
+<div class="os-version-select">
+<p class="os-version-select-title">Selección de Versión:</p>
+<div class="os-version-entry os-version-entry--stable">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V01</strong> - Solo apta para entornos con campos magnéticos estables. Los dispositivos comprados a partir del 2026.12.01 no pueden usarla.</p>
+<p>Firmware correspondiente: rastreador - V7, receptor - V7 (no se puede conectar a receptores posteriores al V8)</p>
+</div>
+</div>
+<div class="os-version-entry os-version-entry--beta">
+<span class="os-version-pole" aria-hidden="true"></span>
+<div class="os-version-copy">
+<p><strong>V02 Beta03.4</strong> - Para probar algunos de los nuevos módulos de UI y el nuevo algoritmo antimagnético, y para zonas de juego con muchas piezas metálicas, camas elásticas y otros entornos con un campo magnético deficiente.</p>
+<p><mark class="os-beta-must-use">Los dispositivos comprados a partir del 2026.12.01 deben usar esta versión.</mark></p>
+<p>Firmware correspondiente: rastreador - V19, receptor - V10</p>
+</div>
+</div>
+</div>
 
 - Se recomienda instalar en un disco que no sea del sistema (no instalar en el disco C).
 

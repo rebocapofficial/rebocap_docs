@@ -303,6 +303,60 @@ body:has(#os-platform-win:checked) .os-switch-install-win {
   -webkit-box-decoration-break: clone;
 }
 
+.os-version-select {
+  margin: 12px 0 14px;
+}
+
+.os-version-select-title {
+  margin: 0 0 8px;
+  font-weight: 700;
+}
+
+.os-version-entry {
+  position: relative;
+  padding-left: 18px;
+  margin-top: 10px;
+}
+
+.os-version-entry + .os-version-entry {
+  margin-top: 14px;
+}
+
+.os-version-pole {
+  position: absolute;
+  left: 3px;
+  top: 14px;
+  bottom: 0;
+  width: 2px;
+  border-radius: 2px;
+  background: #a9c9b7;
+}
+
+.os-version-entry--beta .os-version-pole {
+  background: rgb(217, 72, 15);
+}
+
+.os-version-pole::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 50%;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: inherit;
+  transform: translate(-50%, -50%);
+}
+
+.os-version-copy p {
+  margin: 0 0 2px;
+  line-height: 1.55;
+}
+
+.os-version-copy p:last-child {
+  margin-bottom: 0;
+}
+
 /* Linux / Android 目前各只有一个安装包，卡片不铺满整行 */
 .os-switch-panel-linux .os-switch-downloads,
 .os-switch-panel-android .os-switch-downloads {
@@ -854,6 +908,14 @@ body:has(.os-beta-issues-dialog[open]) {
 [data-theme='dark'] .os-beta-must-use {
   background: rgba(255, 204, 128, 0.16);
   color: #ffcc80;
+}
+
+[data-theme='dark'] .os-version-pole {
+  background: #6d9a80;
+}
+
+[data-theme='dark'] .os-version-entry--beta .os-version-pole {
+  background: rgb(217, 72, 15);
 }
 
 [data-theme='dark'] .os-beta-issues-chip {
