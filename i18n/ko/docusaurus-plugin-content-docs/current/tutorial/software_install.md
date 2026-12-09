@@ -46,7 +46,6 @@ title: "소프트웨어 다운로드"
 <span class="os-switch-download-date">업데이트 날짜: 2026.12.07</span>
 <span class="os-beta-release-new">
 <span class="os-beta-release-new-label">NEW</span>
-<span class="os-beta-release-new-text">2026.12.01 이후 구매한 기기는 이 버전을 사용해야 합니다</span>
 </span>
 </a>
 </div>

@@ -13,7 +13,6 @@
         "tone": "beta",
         "paragraphs": [
           "<strong>V02 Beta03.4</strong> - For trying some of the new UI modules, the new anti-magnetic algorithm, and for play areas with poor magnetic environments, such as areas with many metal parts or trampolines.",
-          "<mark class=\"os-beta-must-use\">Devices purchased from 2026.12.01 must use this version.</mark>",
           "Corresponding firmware: tracker - V19, receiver - V10"
         ]
       }
@@ -33,7 +32,6 @@
         "tone": "beta",
         "paragraphs": [
           "<strong>V02 Beta03.4</strong> - 想体验部分新的ui模块、新的抗磁算法、以及游玩区域金属件多、弹簧床等磁场环境不良的区域使用。",
-          "<mark class=\"os-beta-must-use\">2026.12.01起购买的设备必须使用该版本。</mark>",
           "版本对应固件：追踪器 - V19，接收器 - V10"
         ]
       }
@@ -53,7 +51,6 @@
         "tone": "beta",
         "paragraphs": [
           "<strong>V02 Beta03.4</strong> - 想體驗部分新的 UI 模組、新的抗磁演算法，以及遊玩區域金屬件多、彈簧床等磁場環境不良的區域使用。",
-          "<mark class=\"os-beta-must-use\">2026.12.01 起購買的裝置必須使用此版本。</mark>",
           "版本對應韌體：追蹤器 - V19，接收器 - V10"
         ]
       }
@@ -73,7 +70,6 @@
         "tone": "beta",
         "paragraphs": [
           "<strong>V02 Beta03.4</strong> - 一部の新しい UI モジュール、新しい抗磁気アルゴリズムを試したい場合のほか、プレイエリアに金属部品が多い場所やトランポリンなど磁場環境が良くない場所での使用に適しています。",
-          "<mark class=\"os-beta-must-use\">2026.12.01 以降に購入したデバイスはこのバージョンを使用してください。</mark>",
           "対応ファームウェア：トラッカー - V19、レシーバー - V10"
         ]
       }
@@ -93,7 +89,6 @@
         "tone": "beta",
         "paragraphs": [
           "<strong>V02 Beta03.4</strong> - Para probar algunos de los nuevos módulos de UI y el nuevo algoritmo antimagnético, y para zonas de juego con muchas piezas metálicas, camas elásticas y otros entornos con un campo magnético deficiente.",
-          "<mark class=\"os-beta-must-use\">Los dispositivos comprados a partir del 2026.12.01 deben usar esta versión.</mark>",
           "Firmware correspondiente: rastreador - V19, receptor - V10"
         ]
       }
@@ -113,7 +108,6 @@
         "tone": "beta",
         "paragraphs": [
           "<strong>V02 Beta03.4</strong> - Pour découvrir certains nouveaux modules d'interface, le nouvel algorithme antimagnétique, et pour les zones où l'environnement magnétique est médiocre (nombreuses pièces métalliques, trampolines, etc.).",
-          "<mark class=\"os-beta-must-use\">Les appareils achetés à partir du 01.12.2026 doivent utiliser cette version.</mark>",
           "Firmware correspondant : tracker - V19, récepteur - V10"
         ]
       }
@@ -133,7 +127,6 @@
         "tone": "beta",
         "paragraphs": [
           "<strong>V02 Beta03.4</strong> - 일부 새로운 UI 모듈과 새로운 항자기 알고리즘을 체험하고 싶거나, 플레이 영역에 금속 부품이 많거나 트램펄린 등 자기장 환경이 좋지 않은 영역에서 사용합니다.",
-          "<mark class=\"os-beta-must-use\">2026.12.01 이후 구매한 기기는 이 버전을 사용해야 합니다.</mark>",
           "대응 펌웨어: 트래커 - V19, 리시버 - V10"
         ]
       }
@@ -153,7 +146,6 @@
         "tone": "beta",
         "paragraphs": [
           "<strong>V02 Beta03.4</strong> - Для тех, кто хочет опробовать часть новых UI-модулей, новый алгоритм борьбы с магнитными помехами, а также для игровых зон с плохим магнитным окружением: много металлических деталей, батуты и т. п.",
-          "<mark class=\"os-beta-must-use\">Устройства, купленные с 01.12.2026, должны использовать эту версию.</mark>",
           "Соответствующая прошивка: трекер — V19, приёмник — V10"
         ]
       }

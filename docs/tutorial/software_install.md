@@ -47,7 +47,6 @@ The Beta version is a public test build that performs better in areas with signi
 <span class="os-switch-download-date">Updated: 2026.12.07</span>
 <span class="os-beta-release-new">
 <span class="os-beta-release-new-label">NEW</span>
-<span class="os-beta-release-new-text">Devices purchased from Dec 1, 2026 must use this version</span>
 </span>
 </a>
 </div>

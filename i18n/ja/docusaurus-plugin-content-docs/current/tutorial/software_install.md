@@ -55,7 +55,6 @@ Beta 版は公開テスト版であり、磁場干渉が顕著なエリアでの
 <span class="os-switch-download-date">更新日：2026.12.07</span>
 <span class="os-beta-release-new">
 <span class="os-beta-release-new-label">NEW</span>
-<span class="os-beta-release-new-text">2026.12.01 以降に購入したデバイスはこのバージョンを使用してください</span>
 </span>
 </a>
 </div>

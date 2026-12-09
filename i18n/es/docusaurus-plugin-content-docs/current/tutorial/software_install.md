@@ -45,7 +45,6 @@ La versión Beta es una versión de prueba pública, que funciona mejor en área
 <span class="os-switch-download-date">Fecha de actualización: 2026.12.07</span>
 <span class="os-beta-release-new">
 <span class="os-beta-release-new-label">NEW</span>
-<span class="os-beta-release-new-text">Los dispositivos comprados a partir del 2026.12.01 deben usar esta versión</span>
 </span>
 </a>
 </div>

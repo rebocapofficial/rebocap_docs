@@ -289,20 +289,6 @@ body:has(#os-platform-win:checked) .os-switch-install-win {
   line-height: 1.5;
 }
 
-.os-beta-release-new-text {
-  color: #6b4a1a;
-}
-
-.os-beta-must-use {
-  padding: 1px 4px;
-  border-radius: 3px;
-  background: #fff0c2;
-  color: #7a4b00;
-  font-weight: 600;
-  box-decoration-break: clone;
-  -webkit-box-decoration-break: clone;
-}
-
 .os-version-select {
   margin: 12px 0 14px;
 }
@@ -432,11 +418,6 @@ body:has(#os-platform-win:checked) .os-switch-install-win {
 .os-switch-download:hover .os-switch-download-note,
 .os-switch-download:focus-visible .os-switch-download-note {
   color: rgba(255, 255, 255, 0.82);
-}
-
-.os-switch-download:hover .os-beta-release-new-text,
-.os-switch-download:focus-visible .os-beta-release-new-text {
-  color: rgba(255, 255, 255, 0.9);
 }
 
 .os-switch-download:hover .os-switch-download-note,
@@ -901,15 +882,6 @@ body:has(.os-beta-issues-dialog[open]) {
   color: #e6e0d4;
 }
 
-[data-theme='dark'] .os-beta-release-new-text {
-  color: #d8cdb8;
-}
-
-[data-theme='dark'] .os-beta-must-use {
-  background: rgba(255, 204, 128, 0.16);
-  color: #ffcc80;
-}
-
 [data-theme='dark'] .os-version-pole {
   background: #6d9a80;
 }
@@ -1029,8 +1001,7 @@ body:has(.os-beta-issues-dialog[open]) {
   }
 
   .os-switch-download .os-switch-download-version,
-  .os-switch-download .os-switch-download-note,
-  .os-switch-download .os-beta-release-new-text {
+  .os-switch-download .os-switch-download-note {
     color: rgba(255, 255, 255, 0.82);
   }
 

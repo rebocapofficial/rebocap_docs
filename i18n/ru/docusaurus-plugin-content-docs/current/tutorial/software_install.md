@@ -45,7 +45,6 @@ title: "Загрузка ПО"
 <span class="os-switch-download-date">Дата обновления: 2026.12.07</span>
 <span class="os-beta-release-new">
 <span class="os-beta-release-new-label">NEW</span>
-<span class="os-beta-release-new-text">Устройства, купленные с 01.12.2026, должны использовать эту версию</span>
 </span>
 </a>
 </div>

@@ -55,7 +55,6 @@ Beta 版本為公開測試版本，應對磁場干擾明顯的區域效果更好
 <span class="os-switch-download-date">更新時間：2026.12.07</span>
 <span class="os-beta-release-new">
 <span class="os-beta-release-new-label">NEW</span>
-<span class="os-beta-release-new-text">2026.12.01 起購買的裝置必須使用此版本</span>
 </span>
 </a>
 </div>
