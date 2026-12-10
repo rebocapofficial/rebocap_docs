@@ -39,8 +39,8 @@ title: "Загрузка ПО"
 <span class="os-switch-download-meta">Стабильная версия · текущий Release</span>
 <span class="os-switch-download-date">Дата обновления: 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
-<span class="os-switch-download-main">Скачать Rebocap V02 Beta03.4</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.1.exe" title="rebocap_v02_beta03.4.1.exe">
+<span class="os-switch-download-main">Скачать Rebocap V02 Beta03.4.1</span>
 <span class="os-switch-download-meta">Бета-версия · публичное тестирование</span>
 <span class="os-switch-download-date">Дата обновления: 2026.12.07</span>
 <span class="os-beta-release-new">

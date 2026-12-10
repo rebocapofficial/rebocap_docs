@@ -49,8 +49,8 @@ Beta 版本为公开测试版本，应对磁场干扰明显的区域效果更好
 <span class="os-switch-download-meta">正式版本 · 当前 Release</span>
 <span class="os-switch-download-date">更新时间：2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
-<span class="os-switch-download-main">下载 Rebocap V02 Beta03.4</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.1.exe" title="rebocap_v02_beta03.4.1.exe">
+<span class="os-switch-download-main">下载 Rebocap V02 Beta03.4.1</span>
 <span class="os-switch-download-meta">Beta 版本 · 公开测试</span>
 <span class="os-switch-download-date">更新时间：2026.12.07</span>
 <span class="os-beta-release-new">

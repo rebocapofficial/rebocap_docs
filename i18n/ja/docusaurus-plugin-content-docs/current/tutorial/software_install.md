@@ -49,8 +49,8 @@ Beta 版は公開テスト版であり、磁場干渉が顕著なエリアでの
 <span class="os-switch-download-meta">正式版 · 現在の Release</span>
 <span class="os-switch-download-date">更新日：2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
-<span class="os-switch-download-main">Rebocap V02 Beta03.4 をダウンロード</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.1.exe" title="rebocap_v02_beta03.4.1.exe">
+<span class="os-switch-download-main">Rebocap V02 Beta03.4.1 をダウンロード</span>
 <span class="os-switch-download-meta">Beta 版 · 公開テスト</span>
 <span class="os-switch-download-date">更新日：2026.12.07</span>
 <span class="os-beta-release-new">

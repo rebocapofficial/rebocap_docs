@@ -40,8 +40,8 @@ title: "소프트웨어 다운로드"
 <span class="os-switch-download-meta">정식 버전 · 현재 Release</span>
 <span class="os-switch-download-date">업데이트 날짜: 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
-<span class="os-switch-download-main">Rebocap V02 Beta03.4 다운로드</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.1.exe" title="rebocap_v02_beta03.4.1.exe">
+<span class="os-switch-download-main">Rebocap V02 Beta03.4.1 다운로드</span>
 <span class="os-switch-download-meta">Beta 버전 · 공개 테스트</span>
 <span class="os-switch-download-date">업데이트 날짜: 2026.12.07</span>
 <span class="os-beta-release-new">

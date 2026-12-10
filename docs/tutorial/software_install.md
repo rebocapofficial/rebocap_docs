@@ -41,8 +41,8 @@ The Beta version is a public test build that performs better in areas with signi
 <span class="os-switch-download-meta">Stable version · Current Release</span>
 <span class="os-switch-download-date">Updated: 2025.12.03</span>
 </a>
-<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.exe" title="rebocap_v02_beta03.4.exe">
-<span class="os-switch-download-main">Download Rebocap V02 Beta03.4</span>
+<a class="os-switch-download" href="https://doc.rebocap.com/files/rebocap_v02_beta03.4.1.exe" title="rebocap_v02_beta03.4.1.exe">
+<span class="os-switch-download-main">Download Rebocap V02 Beta03.4.1</span>
 <span class="os-switch-download-meta">Beta version · Public test</span>
 <span class="os-switch-download-date">Updated: 2026.12.07</span>
 <span class="os-beta-release-new">
