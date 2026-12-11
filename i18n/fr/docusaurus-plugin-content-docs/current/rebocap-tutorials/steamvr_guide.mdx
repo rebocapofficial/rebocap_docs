@@ -401,31 +401,65 @@ Cela signifie que même sans tracker physique pour une partie du corps spécifiq
 </div>
 </div>
 
-## Attributs de rôle du capteur configurés mais le jeu ne reconnaît pas les pieds et la taille
+## Les jeux OpenVR ne reconnaissent pas les points de suivi
 
-- Certains jeux utilisent l'environnement openVR pour reconnaître le suivi, mais le pilote SteamVR rebocap V01/V02 actuel présente un bug où il ne peut pas être reconnu en raison du nom [Relo] manquant,<br />
-Même si les attributs correspondants sont modifiés dans SteamVR, ils ne peuvent toujours pas être reconnus.<br />
-La solution actuelle consiste à le remplacer par l'ancien fichier driver_rebocap.dll.
+<p>Les attributs de rôle des trackers sont configurés, mais le jeu ne reconnaît pas les pieds et la taille.</p>
 
-Ce bug est en attente d'une correction par l'équipe de développement dans une future mise à jour.
+<p>Certains jeux lisent les points de suivi via OpenVR / OpenXR et attribuent les parties du corps selon le rôle SteamVR (Tracker Role). Le format du nom de rôle écrit par rebocap n'est actuellement pas interprété par SteamVR ; même après avoir modifié le rôle dans SteamVR, le jeu ne reconnaît donc toujours pas les pieds et la taille.</p>
 
-<div style="display: flex; flex-direction: row; gap: 20px; flex-wrap: wrap; align-items: center; margin: 15px 0;">
-<div style="flex: 1; min-width: 250px; text-align: center;">
+<p>Choisissez l’une des deux méthodes suivantes :</p>
 
-![p05dll](../../../../../static/img/steamvr_guide/p05dll.jpg)
-
+<div class="os-switch">
+<input type="radio" name="os-platform" id="os-platform-win" />
+<input type="radio" name="os-platform" id="os-platform-linux" />
+<div class="os-switch-tabs" style="grid-template-columns: repeat(2, minmax(0, 1fr));" role="group">
+<label class="os-switch-tab os-switch-tab-win" for="os-platform-win"><span class="os-switch-tab-name">Plugin OpenVR</span></label>
+<label class="os-switch-tab os-switch-tab-linux" for="os-platform-linux"><span class="os-switch-tab-name">Ancienne DLL</span></label>
 </div>
-<div style="flex: 1.5; min-width: 250px;">
-
-<a href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank" class="button button--primary button--sm" style="margin-bottom: 15px; display: inline-block; font-size: 1em;">Télécharger ( P05 ) driver_rebocap.dll</a><br />
-
-- Processus de remplacement :<br />
-1 - Gardez rebocap et SteamVR fermés.<br />
-2 - Allez dans le dossier d'installation de rebocap,<br />
-Trouvez le dossier "Rebocap\data\rebocap_driver\bin\win64",<br />
-Remplacez-y le fichier driver_rebocap.dll.<br />
-(Supprimez le préfixe "P05")<br />
-3 - Démarrez d'abord le logiciel Rebocap, attendez qu'il mette à jour le fichier du pilote SteamVR, puis démarrez SteamVR.
-
+<div class="os-switch-panel os-switch-panel-win">
+<h3>Utiliser le plugin de compatibilité OpenVR</h3>
+<p>Le plugin de compatibilité OpenVR complète l'interprétation du nom de rôle. Il ne modifie ni rebocap ni SteamVR ; une fois installé, il démarre automatiquement avec le système.</p>
+<p>Jeux susceptibles de l’utiliser : Cluster, VaM (Virt-a-Mate), Dragon Fist: VR Kung Fu et les autres jeux utilisant des points de suivi OpenVR.</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="https://doc.rebocap.com/files/img/RBC_OpenVRCompatibilityFix.exe" download target="_blank">
+<span class="os-switch-download-main">Télécharger OpenVR Compatibility Fix</span>
+<span class="os-switch-download-meta">Outil Windows · Correctif de compatibilité</span>
+<span class="os-switch-download-date">Date de mise à jour : 2026.12.11</span>
+</a>
+</div>
+<h4>Étapes d’installation</h4>
+<ol>
+<li>Gardez rebocap et SteamVR fermés.</li>
+<li>Double-cliquez sur OpenVRCompatibilityFix.exe, cliquez sur « Installer », puis sur « Oui » dans l’invite UAC.</li>
+<li>Démarrez d’abord rebocap, puis SteamVR, et vérifiez dans le jeu si les pieds et la taille fonctionnent.</li>
+</ol>
+<h4>Remarques</h4>
+<p>S'il n'y a pas de trackers de pied connectés (rebo_id_8/9 non connectés), les trackers de mollet rebo_id_6/7 servent automatiquement de pied gauche/droit. Pour attribuer une partie manuellement, cliquez sur « Réglages des rôles du tracker… ». La correspondance est <strong>ID hôte + 3 = ID SteamVR</strong> (hôte 3 = rebo_id_6).</p>
+<ul>
+<li>Redémarrez SteamVR après avoir modifié les rôles pour que le jeu les reconnaisse.</li>
+<li>Fermez SteamVR lors de l’installation ou de la désinstallation.</li>
+<li>Le pilote n’est pas signé numériquement ; l’antivirus peut signaler un programme inconnu, c’est normal.</li>
+</ul>
+</div>
+<div class="os-switch-panel os-switch-panel-linux">
+<h3>Utiliser l’ancien pilote DLL</h3>
+<p>L'ancien <code>driver_rebocap.dll</code> contourne le problème d'interprétation du nom de rôle en remplaçant le fichier du pilote.</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank">
+<span class="os-switch-download-main">Télécharger l’ancien driver_rebocap.dll</span>
+<span class="os-switch-download-meta">Ancien pilote · Windows</span>
+<span class="os-switch-download-date">Date de mise à jour : 2025.04.05</span>
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 12px;">
+<img src="/img/steamvr_guide/p05dll.jpg" alt="driver_rebocap.dll" style="flex: 1 1 220px; width: 100%; max-width: 260px; border: 1px solid var(--ifm-color-emphasis-200); border-radius: 8px;" />
+<div style="flex: 1.5 1 260px; min-width: 0;"><h4>Étapes de remplacement</h4>
+<ol>
+<li>Gardez rebocap et SteamVR fermés.</li>
+<li>Ouvrez le dossier d’installation de rebocap, trouvez <code>Rebocap\data\rebocap_driver\bin\win64</code> et remplacez-y <code>driver_rebocap.dll</code> (supprimez le préfixe « P05 »).</li>
+<li>Démarrez d’abord le logiciel Rebocap, attendez la mise à jour du fichier du pilote SteamVR, puis démarrez SteamVR.</li>
+</ol>
+</div>
+</div>
 </div>
 </div>

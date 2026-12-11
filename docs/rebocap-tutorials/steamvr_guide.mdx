@@ -401,31 +401,65 @@ This means even without a physical tracker for a specific point, tracking points
 </div>
 </div>
 
-## Tracker role attributes set but the game cannot recognize feet and waist
+## OpenVR games cannot recognize trackers
 
-- Some games use the openVR environment to recognize tracking, but the current rebocap V01/V02 SteamVR driver has a bug where it cannot be recognized due to the missing [Relo] name,<br />
-Even if the corresponding attributes are modified in SteamVR, they still cannot be recognized.<br />
-The current workaround is to replace it with the older driver_rebocap.dll file.
+<p>Tracker role attributes are set, but the game cannot recognize feet and waist.</p>
 
-This bug is awaiting a fix by the development team in a future update.
+<p>Some games read tracking points through OpenVR / OpenXR and assign body parts by SteamVR role. Currently the role name written by rebocap is not parsed by SteamVR, so the game still cannot recognize feet and waist after changing the role in SteamVR.</p>
 
-<div style="display: flex; flex-direction: row; gap: 20px; flex-wrap: wrap; align-items: center; margin: 15px 0;">
-<div style="flex: 1; min-width: 250px; text-align: center;">
+<p>Choose either method below:</p>
 
-![p05dll](../../static/img/steamvr_guide/p05dll.jpg)
-
+<div class="os-switch">
+<input type="radio" name="os-platform" id="os-platform-win" />
+<input type="radio" name="os-platform" id="os-platform-linux" />
+<div class="os-switch-tabs" style="grid-template-columns: repeat(2, minmax(0, 1fr));" role="group">
+<label class="os-switch-tab os-switch-tab-win" for="os-platform-win"><span class="os-switch-tab-name">OpenVR plugin</span></label>
+<label class="os-switch-tab os-switch-tab-linux" for="os-platform-linux"><span class="os-switch-tab-name">Legacy DLL</span></label>
 </div>
-<div style="flex: 1.5; min-width: 250px;">
-
-<a href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank" class="button button--primary button--sm" style="margin-bottom: 15px; display: inline-block; font-size: 1em;">Download ( P05 ) driver_rebocap.dll</a><br />
-
-- Replacement process:<br />
-1 - Keep rebocap and SteamVR closed.<br />
-2 - Go to the rebocap installation folder,<br />
-Find the "Rebocap\data\rebocap_driver\bin\win64" folder,<br />
-Replace the driver_rebocap.dll file in it.<br />
-(Remove the "P05" prefix)<br />
-3 - First start the Rebocap software, wait for it to update the SteamVR driver file, and then start SteamVR.
-
+<div class="os-switch-panel os-switch-panel-win">
+<h3>Use the OpenVR compatibility fix plugin</h3>
+<p>The OpenVR compatibility fix plugin fixes the role-name parsing step. It does not modify rebocap or SteamVR itself; once installed, it starts automatically on boot.</p>
+<p>Games that may use it: Cluster, VaM (Virt-a-Mate), Dragon Fist: VR Kung Fu, and other games that use OpenVR tracking points.</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="https://doc.rebocap.com/files/img/RBC_OpenVRCompatibilityFix.exe" download target="_blank">
+<span class="os-switch-download-main">Download OpenVR Compatibility Fix</span>
+<span class="os-switch-download-meta">Windows tool · Compatibility fix</span>
+<span class="os-switch-download-date">Updated: 2026.12.11</span>
+</a>
+</div>
+<h4>Installation steps</h4>
+<ol>
+<li>Keep rebocap and SteamVR closed.</li>
+<li>Double-click OpenVRCompatibilityFix.exe, click Install, and choose Yes on the UAC prompt.</li>
+<li>Start rebocap first, then SteamVR, and check whether feet and waist work in the game.</li>
+</ol>
+<h4>Notes</h4>
+<p>If no foot trackers are connected (rebo_id_8/9 not connected), lower-leg trackers rebo_id_6/7 automatically act as left/right feet. To assign a role manually, click “Tracker role settings…”. The mapping is <strong>host ID + 3 = SteamVR ID</strong> (host 3 = rebo_id_6).</p>
+<ul>
+<li>Restart SteamVR after changing roles so the game can recognize them.</li>
+<li>Close SteamVR when installing or uninstalling.</li>
+<li>The driver is not digitally signed, so antivirus software may warn about an unknown program. This is normal.</li>
+</ul>
+</div>
+<div class="os-switch-panel os-switch-panel-linux">
+<h3>Use the legacy DLL driver</h3>
+<p>The legacy <code>driver_rebocap.dll</code> bypasses the role-name parsing issue by replacing the driver file.</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank">
+<span class="os-switch-download-main">Download legacy driver_rebocap.dll</span>
+<span class="os-switch-download-meta">Legacy driver · Windows</span>
+<span class="os-switch-download-date">Updated: 2025.04.05</span>
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 12px;">
+<img src="/img/steamvr_guide/p05dll.jpg" alt="driver_rebocap.dll" style="flex: 1 1 220px; width: 100%; max-width: 260px; border: 1px solid var(--ifm-color-emphasis-200); border-radius: 8px;" />
+<div style="flex: 1.5 1 260px; min-width: 0;"><h4>Replacement steps</h4>
+<ol>
+<li>Keep rebocap and SteamVR closed.</li>
+<li>Open the rebocap installation folder, find <code>Rebocap\data\rebocap_driver\bin\win64</code>, and replace <code>driver_rebocap.dll</code> in it (remove the “P05” prefix).</li>
+<li>Start the Rebocap software first, wait for it to update the SteamVR driver file, and then start SteamVR.</li>
+</ol>
+</div>
+</div>
 </div>
 </div>

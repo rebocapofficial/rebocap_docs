@@ -401,31 +401,65 @@ rebocapのアドオンを再有効化した後は、SteamVRの再起動が必要
 </div>
 </div>
 
-## トラッキングポイントの役割属性を設定したが、ゲームが足と腰を認識できない
+## OpenVR のゲームでトラッキングポイントが認識されない
 
-- 一部のゲームはトラッキングを認識するためにopenVR環境を使用しますが、現在のrebocap V01/V02のSteamVRドライバーでは[Relo]という名前が欠落しているため、認識されないというバグがあります。<br />
-SteamVRで対応する属性を変更しても認識されません。<br />
-現在の対処法は、古い driver_rebocap.dll ファイルに交換することです。
+<p>トラッキングポイントの役割属性を設定したが、ゲームが足と腰を認識できない。</p>
 
-このバグは、今後のアップデートで開発チームによって修正される予定です。
+<p>一部のゲームは OpenVR / OpenXR 経由でトラッキングポイントを読み取り、SteamVR のロール（Tracker Role）で部位を割り当てます。現在 rebocap が書き込むロール名の形式は SteamVR に解析されないため、SteamVR で属性を変更してもゲーム側では足と腰を認識できません。</p>
 
-<div style="display: flex; flex-direction: row; gap: 20px; flex-wrap: wrap; align-items: center; margin: 15px 0;">
-<div style="flex: 1; min-width: 250px; text-align: center;">
+<p>以下のどちらかの方法を使用してください：</p>
 
-![p05dll](../../../../../static/img/steamvr_guide/p05dll.jpg)
-
+<div class="os-switch">
+<input type="radio" name="os-platform" id="os-platform-win" />
+<input type="radio" name="os-platform" id="os-platform-linux" />
+<div class="os-switch-tabs" style="grid-template-columns: repeat(2, minmax(0, 1fr));" role="group">
+<label class="os-switch-tab os-switch-tab-win" for="os-platform-win"><span class="os-switch-tab-name">OpenVR プラグイン</span></label>
+<label class="os-switch-tab os-switch-tab-linux" for="os-platform-linux"><span class="os-switch-tab-name">旧版 DLL</span></label>
 </div>
-<div style="flex: 1.5; min-width: 250px;">
-
-<a href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank" class="button button--primary button--sm" style="margin-bottom: 15px; display: inline-block; font-size: 1em;">ダウンロード ( P05 ) driver_rebocap.dll</a><br />
-
-- 交換手順：<br />
-1 - rebocapとSteamVRを閉じたままにします。<br />
-2 - rebocapのインストールフォルダを開き、<br />
-「Rebocap\data\rebocap_driver\bin\win64」フォルダを見つけます。<br />
-その中のdriver_rebocap.dllファイルを置き換えます。<br />
-（「P05」という接頭辞を削除します）<br />
-3 - まずRebocapソフトウェアを起動し、SteamVRドライバーファイルが更新されるのを待ってからSteamVRを起動します。
-
+<div class="os-switch-panel os-switch-panel-win">
+<h3>OpenVR 互換性修復プラグインを使用</h3>
+<p>OpenVR 互換性修復プラグインはロール名の解析を補うものです。rebocap と SteamVR 本体は変更せず、インストール後は起動時に自動実行されます。</p>
+<p>使用する可能性があるゲーム：Cluster、VaM（Virt-a-Mate）、Dragon Fist: VR Kung Fu など、OpenVR のトラッキングポイントを使用するゲーム。</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="https://doc.rebocap.com/files/img/RBC_OpenVRCompatibilityFix.exe" download target="_blank">
+<span class="os-switch-download-main">OpenVR 互換性修復プラグインをダウンロード</span>
+<span class="os-switch-download-meta">Windows ツール · 互換性修復</span>
+<span class="os-switch-download-date">更新日：2026.12.11</span>
+</a>
+</div>
+<h4>インストール手順</h4>
+<ol>
+<li>rebocap と SteamVR を終了しておきます。</li>
+<li>OpenVRCompatibilityFix.exe をダブルクリックし、「インストール」をクリック、UAC では「はい」を選択します。</li>
+<li>先に rebocap を起動し、次に SteamVR を起動して、ゲーム内で足と腰を確認します。</li>
+</ol>
+<h4>補足</h4>
+<p>足用トラッカー（rebo_id_8/9）が未接続の場合、すね用の rebo_id_6/7 が自動的に左右の足として動作します。個別に部位を指定する場合は「トラッカー役割設定…」をクリックしてください。換算は <strong>上位機 ID + 3 = SteamVR ID</strong>（上位機 3 番 = rebo_id_6）です。</p>
+<ul>
+<li>ロール変更後は SteamVR を再起動しないとゲームが認識しません。</li>
+<li>インストール/アンインストール時は SteamVR を終了してください。</li>
+<li>ドライバーにはデジタル署名がないため、ウイルス対策ソフトが未知のプログラムとして警告する場合がありますが正常です。</li>
+</ul>
+</div>
+<div class="os-switch-panel os-switch-panel-linux">
+<h3>旧版 dll ドライバーを使用</h3>
+<p>旧版の <code>driver_rebocap.dll</code> は、ドライバーファイルを置き換えることでロール名解析の問題を回避します。</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank">
+<span class="os-switch-download-main">旧版 driver_rebocap.dll をダウンロード</span>
+<span class="os-switch-download-meta">旧版ドライバー · Windows</span>
+<span class="os-switch-download-date">更新日：2025.04.05</span>
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 12px;">
+<img src="/img/steamvr_guide/p05dll.jpg" alt="driver_rebocap.dll" style="flex: 1 1 220px; width: 100%; max-width: 260px; border: 1px solid var(--ifm-color-emphasis-200); border-radius: 8px;" />
+<div style="flex: 1.5 1 260px; min-width: 0;"><h4>交換手順</h4>
+<ol>
+<li>rebocap と SteamVR を終了しておきます。</li>
+<li>rebocap のインストールフォルダを開き、<code>Rebocap\data\rebocap_driver\bin\win64</code> フォルダ内の <code>driver_rebocap.dll</code> を置き換えます（「P05」の接頭辞を削除）。</li>
+<li>先に Rebocap ソフトウェアを起動し、SteamVR ドライバーファイルが更新されるのを待ってから SteamVR を起動します。</li>
+</ol>
+</div>
+</div>
 </div>
 </div>

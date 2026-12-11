@@ -401,31 +401,65 @@ sidebar_position: 9
 </div>
 </div>
 
-## 設定了追蹤點的部位屬性但遊戲無法識別到腳和腰
+## OpenVR 的遊戲無法識別追蹤點
 
-- 一些遊戲使用openVR環境來識別追蹤，但目前rebocap V01/V02 版本的Steamvr驅動會因為[Relo]名稱缺失導致無法被識別的BUG，<br />
-即便steamvr中修改了對應的屬性也無法識別。<br />
-目前的處理方法為更換舊版 driver_rebocap.dll 檔案。
+<p>設定了追蹤點的部位屬性但遊戲無法識別到腳和腰。</p>
 
-此問題有待開發團隊後續修復
+<p>部分遊戲會透過 OpenVR / OpenXR 讀取追蹤點，並依 SteamVR 的角色（Tracker Role）分配部位。目前 rebocap 寫入的角色名稱格式無法被 SteamVR 解析，因此即使在 SteamVR 中修改屬性，遊戲仍無法識別腳和腰。</p>
 
-<div style="display: flex; flex-direction: row; gap: 20px; flex-wrap: wrap; align-items: center; margin: 15px 0;">
-<div style="flex: 1; min-width: 250px; text-align: center;">
+<p>以下兩種方式擇一使用：</p>
 
-![p05dll](../../../../../static/img/steamvr_guide/p05dll.jpg)
-
+<div class="os-switch">
+<input type="radio" name="os-platform" id="os-platform-win" />
+<input type="radio" name="os-platform" id="os-platform-linux" />
+<div class="os-switch-tabs" style="grid-template-columns: repeat(2, minmax(0, 1fr));" role="group">
+<label class="os-switch-tab os-switch-tab-win" for="os-platform-win"><span class="os-switch-tab-name">OpenVR 外掛</span></label>
+<label class="os-switch-tab os-switch-tab-linux" for="os-platform-linux"><span class="os-switch-tab-name">舊版 DLL</span></label>
 </div>
-<div style="flex: 1.5; min-width: 250px;">
-
-<a href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank" class="button button--primary button--sm" style="margin-bottom: 15px; display: inline-block; font-size: 1em;">下載 ( P05 ) driver_rebocap.dll</a><br />
-
-- 更換過程：<br />
-1 - 保持rebocap和steamvr關閉。<br />
-2 - 進入安裝rebocap的資料夾，<br />
-找到“Rebocap\data\rebocap_driver\bin\win64”資料夾，<br />
-替換其中的driver_rebocap.dll檔案。<br />
-（移除“P05”前綴）<br />
-3 - 首先啟動Rebocap軟體，待其更新SteamVR驅動檔案後，再啟動SteamVR。
-
+<div class="os-switch-panel os-switch-panel-win">
+<h3>使用 OpenVR 相容性修復外掛</h3>
+<p>OpenVR 相容性修復外掛會補上角色名稱解析這一步：不會修改 rebocap 與 SteamVR 本體，安裝後會隨開機自動執行。</p>
+<p>可能用到的遊戲：Cluster、VaM（Virt-a-Mate）、Dragon Fist: VR Kung Fu 等使用 OpenVR 追蹤點的遊戲。</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="https://doc.rebocap.com/files/img/RBC_OpenVRCompatibilityFix.exe" download target="_blank">
+<span class="os-switch-download-main">下載 OpenVR 相容性修復外掛</span>
+<span class="os-switch-download-meta">Windows 工具 · 相容性修復</span>
+<span class="os-switch-download-date">更新時間：2026.12.11</span>
+</a>
+</div>
+<h4>安裝步驟</h4>
+<ol>
+<li>保持 rebocap 和 SteamVR 關閉。</li>
+<li>雙擊 OpenVRCompatibilityFix.exe，點「安裝」，UAC 視窗選「是」。</li>
+<li>先啟動 rebocap，再啟動 SteamVR，進入遊戲確認腳和腰是否正常。</li>
+</ol>
+<h4>補充說明</h4>
+<p>沒有腳部追蹤器（rebo_id_8/9 未連接）時，小腿 rebo_id_6/7 會自動充當左右腳；需要單獨指定部位時，點「追蹤器角色設定…」，換算關係為 <strong>上位機 ID + 3 = SteamVR ID</strong>（上位機 3 號 = rebo_id_6）。</p>
+<ul>
+<li>角色變更後需要重新啟動 SteamVR，遊戲才會識別。</li>
+<li>安裝和解除安裝時需要關閉 SteamVR。</li>
+<li>驅動沒有數位簽章，防毒軟體可能提示未知程式，屬於正常現象。</li>
+</ul>
+</div>
+<div class="os-switch-panel os-switch-panel-linux">
+<h3>使用舊版 dll 驅動</h3>
+<p>舊版 <code>driver_rebocap.dll</code> 會透過替換驅動檔案繞過角色名稱解析問題。</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank">
+<span class="os-switch-download-main">下載舊版 driver_rebocap.dll</span>
+<span class="os-switch-download-meta">舊版驅動 · Windows</span>
+<span class="os-switch-download-date">更新時間：2025.04.05</span>
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 12px;">
+<img src="/img/steamvr_guide/p05dll.jpg" alt="driver_rebocap.dll" style="flex: 1 1 220px; width: 100%; max-width: 260px; border: 1px solid var(--ifm-color-emphasis-200); border-radius: 8px;" />
+<div style="flex: 1.5 1 260px; min-width: 0;"><h4>更換過程</h4>
+<ol>
+<li>保持 rebocap 和 SteamVR 關閉。</li>
+<li>進入安裝 rebocap 的資料夾，找到 <code>Rebocap\data\rebocap_driver\bin\win64</code> 資料夾，替換其中的 <code>driver_rebocap.dll</code> 檔案（移除「P05」前綴）。</li>
+<li>先啟動 Rebocap 軟體，待其更新 SteamVR 驅動檔案後，再啟動 SteamVR。</li>
+</ol>
+</div>
+</div>
 </div>
 </div>

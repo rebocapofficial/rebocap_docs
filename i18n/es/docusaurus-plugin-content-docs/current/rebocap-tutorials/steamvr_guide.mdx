@@ -401,31 +401,65 @@ Esto significa que incluso sin un rastreador físico para una parte específica 
 </div>
 </div>
 
-## Atributos de rol del rastreador configurados pero el juego no reconoce pies ni cintura
+## Los juegos de OpenVR no reconocen los puntos de seguimiento
 
-- Algunos juegos utilizan el entorno openVR para reconocer el rastreo, pero el controlador de SteamVR de rebocap V01/V02 actual tiene un error por el cual no se reconoce debido a la falta del nombre [Relo],<br />
-Incluso si los atributos correspondientes se modifican en SteamVR, todavía no se pueden reconocer.<br />
-La solución actual es reemplazarlo con el archivo driver_rebocap.dll antiguo.
+<p>Se configuraron los atributos de rol de los rastreadores, pero el juego no reconoce los pies ni la cintura.</p>
 
-Este error está esperando a ser solucionado por el equipo de desarrollo en una futura actualización.
+<p>Algunos juegos leen los puntos de seguimiento a través de OpenVR / OpenXR y asignan las partes del cuerpo según el rol de SteamVR (Tracker Role). Actualmente SteamVR no interpreta el formato del nombre de rol que escribe rebocap, por lo que el juego sigue sin reconocer pies y cintura aunque cambies el rol en SteamVR.</p>
 
-<div style="display: flex; flex-direction: row; gap: 20px; flex-wrap: wrap; align-items: center; margin: 15px 0;">
-<div style="flex: 1; min-width: 250px; text-align: center;">
+<p>Elige uno de estos dos métodos:</p>
 
-![p05dll](../../../../../static/img/steamvr_guide/p05dll.jpg)
-
+<div class="os-switch">
+<input type="radio" name="os-platform" id="os-platform-win" />
+<input type="radio" name="os-platform" id="os-platform-linux" />
+<div class="os-switch-tabs" style="grid-template-columns: repeat(2, minmax(0, 1fr));" role="group">
+<label class="os-switch-tab os-switch-tab-win" for="os-platform-win"><span class="os-switch-tab-name">Plugin OpenVR</span></label>
+<label class="os-switch-tab os-switch-tab-linux" for="os-platform-linux"><span class="os-switch-tab-name">DLL antigua</span></label>
 </div>
-<div style="flex: 1.5; min-width: 250px;">
-
-<a href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank" class="button button--primary button--sm" style="margin-bottom: 15px; display: inline-block; font-size: 1em;">Descargar ( P05 ) driver_rebocap.dll</a><br />
-
-- Proceso de reemplazo:<br />
-1 - Mantenga rebocap y SteamVR cerrados.<br />
-2 - Vaya a la carpeta de instalación de rebocap,<br />
-Encuentre la carpeta "Rebocap\data\rebocap_driver\bin\win64",<br />
-Reemplace el archivo driver_rebocap.dll en ella.<br />
-(Elimine el prefijo "P05")<br />
-3 - Primero inicie el software Rebocap, espere a que actualice el archivo del controlador de SteamVR y luego inicie SteamVR.
-
+<div class="os-switch-panel os-switch-panel-win">
+<h3>Usar el complemento de compatibilidad OpenVR</h3>
+<p>El complemento de compatibilidad OpenVR completa la interpretación del nombre de rol. No modifica rebocap ni SteamVR; una vez instalado, se inicia automáticamente con el sistema.</p>
+<p>Juegos que pueden usarlo: Cluster, VaM (Virt-a-Mate), Dragon Fist: VR Kung Fu y otros juegos que usan puntos de seguimiento OpenVR.</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="https://doc.rebocap.com/files/img/RBC_OpenVRCompatibilityFix.exe" download target="_blank">
+<span class="os-switch-download-main">Descargar OpenVR Compatibility Fix</span>
+<span class="os-switch-download-meta">Herramienta Windows · Corrección de compatibilidad</span>
+<span class="os-switch-download-date">Fecha de actualización: 2026.12.11</span>
+</a>
+</div>
+<h4>Pasos de instalación</h4>
+<ol>
+<li>Mantén rebocap y SteamVR cerrados.</li>
+<li>Haz doble clic en OpenVRCompatibilityFix.exe, pulsa «Instalar» y elige «Sí» en el aviso de UAC.</li>
+<li>Inicia primero rebocap, luego SteamVR y comprueba en el juego si funcionan los pies y la cintura.</li>
+</ol>
+<h4>Notas</h4>
+<p>Si no hay rastreadores de pie conectados (rebo_id_8/9 sin conexión), los rastreadores de pantorrilla rebo_id_6/7 actúan automáticamente como pie izquierdo/derecho. Para asignar una parte manualmente, pulsa «Configuración de roles del rastreador…». La equivalencia es <strong>ID del host + 3 = ID de SteamVR</strong> (host 3 = rebo_id_6).</p>
+<ul>
+<li>Reinicia SteamVR después de cambiar los roles para que el juego los reconozca.</li>
+<li>Cierra SteamVR al instalar o desinstalar.</li>
+<li>El controlador no tiene firma digital, por lo que el antivirus puede avisar de un programa desconocido. Es normal.</li>
+</ul>
+</div>
+<div class="os-switch-panel os-switch-panel-linux">
+<h3>Usar el controlador DLL antiguo</h3>
+<p>El <code>driver_rebocap.dll</code> antiguo evita el problema de interpretación del rol sustituyendo el archivo del controlador.</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank">
+<span class="os-switch-download-main">Descargar driver_rebocap.dll antiguo</span>
+<span class="os-switch-download-meta">Controlador antiguo · Windows</span>
+<span class="os-switch-download-date">Fecha de actualización: 2025.04.05</span>
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 12px;">
+<img src="/img/steamvr_guide/p05dll.jpg" alt="driver_rebocap.dll" style="flex: 1 1 220px; width: 100%; max-width: 260px; border: 1px solid var(--ifm-color-emphasis-200); border-radius: 8px;" />
+<div style="flex: 1.5 1 260px; min-width: 0;"><h4>Pasos de sustitución</h4>
+<ol>
+<li>Mantén rebocap y SteamVR cerrados.</li>
+<li>Abre la carpeta de instalación de rebocap, busca <code>Rebocap\data\rebocap_driver\bin\win64</code> y sustituye <code>driver_rebocap.dll</code> (elimina el prefijo «P05»).</li>
+<li>Inicia primero el software Rebocap, espera a que actualice el archivo del controlador de SteamVR y luego inicia SteamVR.</li>
+</ol>
+</div>
+</div>
 </div>
 </div>

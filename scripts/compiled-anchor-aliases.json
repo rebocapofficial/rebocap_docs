@@ -1089,17 +1089,6 @@
       }
     ]
   },
-  "i18n/zh-Hans/docusaurus-plugin-content-docs/current/rebocap-tutorials/steamvr_guide.mdx": {
-    "page": "zh-Hans/docs/rebocap-tutorials/steamvr_guide/index.html",
-    "aliases": [
-      {
-        "id": "设定了追踪点的部位属性但游戏无法识别到脚和腰",
-        "tag": "h2",
-        "text": "设定了追踪点的部位属性但游戏无法识别到脚和腰",
-        "occurrence": 0
-      }
-    ]
-  },
   "i18n/zh-Hans/docusaurus-plugin-content-docs/current/SDK/README.md": {
     "page": "zh-Hans/docs/SDK/index.html",
     "aliases": [

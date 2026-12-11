@@ -401,31 +401,65 @@ sidebar_position: 9
 </div>
 </div>
 
-## Атрибуты роли трекера установлены, но игра не распознает ступни и талию
+## Игры OpenVR не распознают точки отслеживания
 
-- Некоторые игры используют среду openVR для распознавания отслеживания, но текущий драйвер SteamVR rebocap V01/V02 имеет ошибку, из-за которой он не распознается из-за отсутствия имени [Relo],<br />
-Даже если соответствующие атрибуты изменены в SteamVR, они все равно не могут быть распознаны.<br />
-Текущий обходной путь - заменить его на старый файл driver_rebocap.dll.
+<p>Атрибуты роли трекеров заданы, но игра не распознаёт ступни и талию.</p>
 
-Эта ошибка ожидает исправления командой разработчиков в будущем обновлении.
+<p>Некоторые игры читают точки отслеживания через OpenVR / OpenXR и назначают части тела по роли SteamVR (Tracker Role). Сейчас SteamVR не распознаёт формат имени роли, который записывает rebocap, поэтому даже после изменения роли в SteamVR игра не видит ступни и талию.</p>
 
-<div style="display: flex; flex-direction: row; gap: 20px; flex-wrap: wrap; align-items: center; margin: 15px 0;">
-<div style="flex: 1; min-width: 250px; text-align: center;">
+<p>Выберите один из двух способов:</p>
 
-![p05dll](../../../../../static/img/steamvr_guide/p05dll.jpg)
-
+<div class="os-switch">
+<input type="radio" name="os-platform" id="os-platform-win" />
+<input type="radio" name="os-platform" id="os-platform-linux" />
+<div class="os-switch-tabs" style="grid-template-columns: repeat(2, minmax(0, 1fr));" role="group">
+<label class="os-switch-tab os-switch-tab-win" for="os-platform-win"><span class="os-switch-tab-name">Плагин OpenVR</span></label>
+<label class="os-switch-tab os-switch-tab-linux" for="os-platform-linux"><span class="os-switch-tab-name">Старый DLL</span></label>
 </div>
-<div style="flex: 1.5; min-width: 250px;">
-
-<a href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank" class="button button--primary button--sm" style="margin-bottom: 15px; display: inline-block; font-size: 1em;">Скачать ( P05 ) driver_rebocap.dll</a><br />
-
-- Процесс замены:<br />
-1 - Держите rebocap и SteamVR закрытыми.<br />
-2 - Перейдите в папку установки rebocap,<br />
-Найдите папку "Rebocap\data\rebocap_driver\bin\win64",<br />
-Замените в ней файл driver_rebocap.dll.<br />
-(Удалите префикс "P05")<br />
-3 - Сначала запустите программное обеспечение Rebocap, дождитесь обновления файла драйвера SteamVR, а затем запустите SteamVR.
-
+<div class="os-switch-panel os-switch-panel-win">
+<h3>Использовать плагин совместимости OpenVR</h3>
+<p>Плагин совместимости OpenVR дополняет разбор имени роли. Он не изменяет rebocap и SteamVR; после установки запускается автоматически при загрузке системы.</p>
+<p>Возможные игры: Cluster, VaM (Virt-a-Mate), Dragon Fist: VR Kung Fu и другие игры, использующие точки отслеживания OpenVR.</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="https://doc.rebocap.com/files/img/RBC_OpenVRCompatibilityFix.exe" download target="_blank">
+<span class="os-switch-download-main">Скачать OpenVR Compatibility Fix</span>
+<span class="os-switch-download-meta">Инструмент Windows · Исправление совместимости</span>
+<span class="os-switch-download-date">Дата обновления: 2026.12.11</span>
+</a>
+</div>
+<h4>Шаги установки</h4>
+<ol>
+<li>rebocap и SteamVR должны быть закрыты.</li>
+<li>Дважды щёлкните OpenVRCompatibilityFix.exe, нажмите «Установить» и выберите «Да» в окне UAC.</li>
+<li>Сначала запустите rebocap, затем SteamVR и проверьте в игре, работают ли ступни и талия.</li>
+</ol>
+<h4>Примечания</h4>
+<p>Если трекеры ступней не подключены (rebo_id_8/9), трекеры голени rebo_id_6/7 автоматически выполняют роль левой/правой ступни. Чтобы назначить часть вручную, нажмите «Настройки ролей трекеров…». Соответствие: <strong>ID хоста + 3 = ID SteamVR</strong> (хост 3 = rebo_id_6).</p>
+<ul>
+<li>После изменения ролей перезапустите SteamVR, иначе игра их не увидит.</li>
+<li>Закрывайте SteamVR при установке и удалении.</li>
+<li>Драйвер не имеет цифровой подписи, поэтому антивирус может предупредить о неизвестной программе — это нормально.</li>
+</ul>
+</div>
+<div class="os-switch-panel os-switch-panel-linux">
+<h3>Использовать старый драйвер DLL</h3>
+<p>Старый <code>driver_rebocap.dll</code> обходит проблему разбора имени роли заменой файла драйвера.</p>
+<div class="os-switch-downloads" style="grid-template-columns: minmax(0, 420px); margin: 14px 0 18px;">
+<a class="os-switch-download" href="/img/steamvr_guide/(%20P05%20)%20%20%20%20driver_rebocap.dll" download target="_blank">
+<span class="os-switch-download-main">Скачать старый driver_rebocap.dll</span>
+<span class="os-switch-download-meta">Старый драйвер · Windows</span>
+<span class="os-switch-download-date">Дата обновления: 2025.04.05</span>
+</a>
+</div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 20px; margin-top: 12px;">
+<img src="/img/steamvr_guide/p05dll.jpg" alt="driver_rebocap.dll" style="flex: 1 1 220px; width: 100%; max-width: 260px; border: 1px solid var(--ifm-color-emphasis-200); border-radius: 8px;" />
+<div style="flex: 1.5 1 260px; min-width: 0;"><h4>Шаги замены</h4>
+<ol>
+<li>rebocap и SteamVR должны быть закрыты.</li>
+<li>Откройте папку установки rebocap, найдите <code>Rebocap\data\rebocap_driver\bin\win64</code> и замените в ней <code>driver_rebocap.dll</code> (уберите префикс «P05»).</li>
+<li>Сначала запустите Rebocap, дождитесь обновления файла драйвера SteamVR, затем запустите SteamVR.</li>
+</ol>
+</div>
+</div>
 </div>
 </div>
