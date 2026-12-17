@@ -1,0 +1,966 @@
+/**
+ * UI 帮助文档：功能介绍卡片（L1）
+ * 作用域：全部使用 .rb- 前缀，不覆盖任何全局类。
+ * 主题：颜色统一取自 Infima 变量，亮色 / 暗色自动适配。
+ */
+
+/* ── 功能一览网格 ─────────────────────────────────────────────────────── */
+.rb-grid-lead {
+  margin: -4px 0 14px;
+  font-size: 0.86rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+.rb-feature-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0 0 30px;
+}
+
+.rb-feature {
+  display: flex;
+  gap: 12px;
+  align-items: flex-start;
+  padding: 14px 14px 13px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 12px;
+  background: var(--ifm-card-background-color, var(--ifm-background-surface-color));
+  color: inherit;
+  text-decoration: none;
+  transition: border-color .15s ease, box-shadow .15s ease, transform .15s ease;
+}
+
+.rb-feature:hover,
+.rb-feature:focus-visible {
+  color: inherit;
+  text-decoration: none;
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, .12);
+  transform: translateY(-1px);
+}
+
+.rb-feature-ico {
+  flex: none;
+  width: 32px;
+  height: 32px;
+  border-radius: 9px;
+  display: grid;
+  place-items: center;
+  color: var(--ifm-color-primary);
+  background: rgba(37, 194, 160, .12);
+  border: 1px solid var(--ifm-color-emphasis-200);
+}
+
+.rb-feature-ico svg {
+  width: 17px;
+  height: 17px;
+  display: block;
+}
+
+.rb-feature-main {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+
+.rb-feature-title {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  line-height: 1.35;
+}
+
+.rb-feature-desc {
+  font-size: 0.82rem;
+  line-height: 1.55;
+  color: var(--ifm-color-emphasis-700);
+}
+
+.rb-feature-state {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 2px;
+  font-size: 0.75rem;
+  color: var(--ifm-color-emphasis-600);
+}
+
+/* ── 状态点 / 标签 ────────────────────────────────────────────────────── */
+.rb-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  flex: none;
+  background: var(--ifm-color-emphasis-400);
+}
+
+.rb-dot.is-on {
+  background: var(--ifm-color-primary);
+  box-shadow: 0 0 0 3px rgba(37, 194, 160, .18);
+}
+
+.rb-tag {
+  flex: none;
+  padding: 1px 7px;
+  border-radius: 6px;
+  font-size: 0.68rem;
+  font-weight: 600;
+  line-height: 1.6;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  color: var(--ifm-color-emphasis-700);
+  white-space: nowrap;
+}
+
+.rb-tag.is-new {
+  color: #8a5a00;
+  border-color: rgba(224, 152, 24, .45);
+  background: rgba(224, 152, 24, .12);
+}
+
+.rb-tag.is-old {
+  color: #a52b35;
+  border-color: rgba(208, 68, 84, .4);
+  background: rgba(208, 68, 84, .1);
+}
+
+[data-theme='dark'] .rb-tag.is-new {
+  color: #ffd9a0;
+  border-color: rgba(240, 180, 80, .45);
+  background: rgba(240, 180, 80, .12);
+}
+
+[data-theme='dark'] .rb-tag.is-old {
+  color: #ffb3b8;
+  border-color: rgba(224, 108, 117, .45);
+  background: rgba(224, 108, 117, .1);
+}
+
+/* ── 截图与图注 ───────────────────────────────────────────────────────── */
+.rb-figure {
+  width: fit-content;
+  max-width: 100%;
+  margin: 16px auto 22px;
+  padding: 0;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 12px;
+  overflow: hidden;
+  background: var(--ifm-background-surface-color);
+}
+
+.rb-figure img {
+  display: block;
+  /* 不要覆盖 width：保留 <img width height> 的占位，
+     否则懒加载图片会塌成 0 高度，锚点跳转后页面整体下移。 */
+  max-width: 100%;
+  height: auto;
+  margin: 0;
+  border-radius: 0;
+}
+
+.rb-figure figcaption {
+  padding: 9px 14px;
+  font-size: 0.76rem;
+  line-height: 1.5;
+  color: var(--ifm-color-emphasis-600);
+  border-top: 1px solid var(--ifm-color-emphasis-200);
+}
+
+/* ── 响应式 ───────────────────────────────────────────────────────────── */
+@media (max-width: 996px) {
+  .rb-feature-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 576px) {
+  .rb-feature-grid {
+    grid-template-columns: 1fr;
+    gap: 9px;
+    margin-bottom: 22px;
+  }
+
+  .rb-feature {
+    padding: 11px 12px;
+    gap: 10px;
+  }
+
+  .rb-feature-ico {
+    width: 29px;
+    height: 29px;
+    border-radius: 8px;
+  }
+
+  .rb-feature-title {
+    font-size: 0.92rem;
+  }
+
+  .rb-feature-desc {
+    font-size: 0.79rem;
+    line-height: 1.5;
+  }
+
+  .rb-feature-state {
+    font-size: 0.72rem;
+  }
+}
+
+/* ══════════════════════════════════════════════════════════════════════
+   UI 面板复刻（线路 4）
+   纯 HTML + CSS 的软件面板示意图：颜色取自 V02 Beta03.4.1 实机截图，
+   交互只用原生 checkbox / details，零 JS。
+   面板本身保持深色（与软件一致），外框随站点主题变化。
+   ══════════════════════════════════════════════════════════════════════ */
+/* 外框衬底（matte）：让深色面板成为「有边界的物件」，
+   而不是让页面在这里塌出一个黑洞，从而把上下正文的视觉权重还回去。 */
+.rb-ui {
+  max-width: 420px;
+  margin: 22px auto 30px;
+  padding: 16px 16px 12px;
+  border-radius: 18px;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  background: var(--ifm-background-surface-color);
+}
+
+[data-theme='dark'] .rb-ui {
+  background: #202225;
+  border-color: rgba(255, 255, 255, .06);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, .035);
+}
+
+[data-theme='light'] .rb-ui {
+  background: #f7f8f9;
+  border-color: #e4e7ea;
+}
+
+/* 面板本体在衬底上居中 */
+.rb-ui .rb-ui-panel {
+  max-width: 388px;
+  margin: 0 auto;
+}
+
+.rb-ui-panel {
+  --rbui-bg: #2b2b2b;
+  --rbui-row: #3a3a3a;
+  --rbui-row-hover: #414141;
+  --rbui-line: #4a4d52;
+  --rbui-text: #e2e2e2;
+  --rbui-muted: #a8acb0;
+  --rbui-accent: #45dceb;
+  --rbui-accent-dot: #0f3941;
+
+  padding: 10px;
+  border-radius: 13px;
+  border: 1px solid rgba(255, 255, 255, .08);
+  background: var(--rbui-bg);
+  color: var(--rbui-text);
+  font-size: 12.5px;
+  line-height: 1.4;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, .32);
+}
+
+[data-theme='light'] .rb-ui-panel {
+  border-color: rgba(0, 0, 0, .18);
+  box-shadow: 0 10px 26px rgba(0, 0, 0, .16);
+}
+
+/* 面板标题 */
+.rb-ui-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 2px 8px;
+}
+
+.rb-ui-title {
+  font-size: 13.5px;
+  font-weight: 600;
+}
+
+.rb-ui-acts {
+  display: flex;
+  gap: 10px;
+  color: #cfd3d7;
+}
+
+.rb-ui-act {
+  width: 20px;
+  height: 20px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  font-size: 13px;
+  opacity: .9;
+}
+
+/* 大按钮 */
+.rb-ui-btn {
+  height: 34px;
+  display: grid;
+  place-items: center;
+  background: var(--rbui-row);
+  border-radius: 9px;
+  font-size: 13px;
+  color: var(--rbui-text);
+  margin-bottom: 6px;
+  user-select: none;
+}
+
+/* 折叠组（校准速度配置 / 高级设置）
+   用原生 checkbox 驱动，不用 <details>：站点的 details 会被主题包装成提示块，
+   会带出边框、下划线和主色三角，跟面板视觉冲突。 */
+.rb-ui-group {
+  position: relative;
+  margin: 6px 0;
+}
+
+.rb-ui-cb {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.rb-ui-group-head {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  height: 32px;
+  padding: 0 10px;
+  border-radius: 9px;
+  background: var(--rbui-row);
+  color: var(--rbui-text);
+  font-size: 12px;
+  cursor: pointer;
+  user-select: none;
+}
+
+.rb-ui-group-head::before {
+  content: "▸";
+  font-size: 10px;
+  color: var(--rbui-muted);
+}
+
+.rb-ui-cb:checked ~ .rb-ui-group-head::before {
+  content: "▾";
+}
+
+.rb-ui-group-head:hover {
+  background: var(--rbui-row-hover);
+}
+
+.rb-ui-cb:focus-visible ~ .rb-ui-group-head {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.rb-ui-group-body {
+  display: none;
+  padding: 4px 2px 2px;
+}
+
+.rb-ui-cb:checked ~ .rb-ui-group-body {
+  display: block;
+}
+
+/* 参数区 */
+.rb-ui-params {
+  padding: 4px 2px 0;
+}
+
+.rb-ui-param {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 5px 4px;
+  font-size: 12px;
+  color: #d5d8db;
+}
+
+.rb-ui-value {
+  min-width: 62px;
+  padding: 3px 8px;
+  text-align: center;
+  font-size: 11.5px;
+  font-variant-numeric: tabular-nums;
+  color: var(--rbui-text);
+  background: #262626;
+  border: 1px solid var(--rbui-line);
+  border-radius: 7px;
+}
+
+/* 2×2 开关格 */
+.rb-ui-cells {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 6px 0;
+}
+
+.rb-ui-cell {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 6px;
+  border-radius: 9px;
+  background: var(--rbui-row);
+}
+
+.rb-ui-row > span:first-child {
+  white-space: nowrap;
+}
+
+.rb-ui-cell .rb-ui-label {
+  font-size: 12px;
+  color: var(--rbui-text);
+}
+
+/* 单行控件 */
+.rb-ui-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  row-gap: 4px;
+  gap: 8px;
+  margin: 6px 0;
+  padding: 7px 10px;
+  border-radius: 9px;
+  background: var(--rbui-row);
+  font-size: 12px;
+}
+
+/* 开关本体
+   结构：<span.rb-ui-switch><input><label.rb-ui-switch-ui><span.rb-ui-knob></label></span>
+   input 与 label 必须是兄弟节点：嵌套在 label 里会被“label 转发点击”二次触发，
+   一次点击等于切两次，视觉上没有反应。 */
+.rb-ui-switch {
+  position: relative;
+  display: inline-block;
+  width: 40px;
+  height: 22px;
+  flex: none;
+}
+
+.rb-ui-switch input {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+  z-index: 2;
+}
+
+.rb-ui-switch-ui {
+  position: absolute;
+  inset: 0;
+  display: block;
+  border-radius: 999px;
+  background: #4b4f55;
+  cursor: pointer;
+  transition: background .18s ease;
+}
+
+.rb-ui-knob {
+  position: absolute;
+  top: 3px;
+  left: 3px;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #c3c8cd;
+  transition: transform .18s ease, background .18s ease;
+}
+
+.rb-ui-switch input:checked + .rb-ui-switch-ui {
+  background: var(--rbui-accent);
+}
+
+.rb-ui-switch input:checked + .rb-ui-switch-ui .rb-ui-knob {
+  transform: translateX(18px);
+  background: var(--rbui-accent-dot);
+}
+
+.rb-ui-switch input:focus-visible + .rb-ui-switch-ui {
+  outline: 2px solid var(--ifm-color-primary);
+  outline-offset: 2px;
+}
+
+.rb-ui-switch-ui:hover {
+  filter: brightness(1.08);
+}
+
+/* 底部帮助链接 */
+.rb-ui-help {
+  display: block;
+  padding: 6px 4px 0;
+  text-align: right;
+  font-size: 12px;
+  color: #c07be0;
+}
+
+/* 说明文字 */
+.rb-ui-hint {
+  max-width: 600px;
+  margin: 10px auto 0;
+  text-align: center;
+  font-size: 11.5px;
+  color: var(--ifm-color-emphasis-600);
+}
+
+
+/* 开关为示意状态：不可点击时保持默认光标，不做 hover 高亮 */
+.rb-ui-switch input:disabled {
+  cursor: default;
+}
+
+.rb-ui-switch input:disabled + .rb-ui-switch-ui {
+  cursor: default;
+}
+
+.rb-ui-switch input:disabled + .rb-ui-switch-ui:hover {
+  filter: none;
+}
+
+
+/* 让浮动区结束后的内容回到整宽（放在校准面板小节末尾） */
+.rb-clear {
+  clear: both;
+  height: 0;
+  overflow: hidden;
+}
+
+/* 手机端：衬底内边距收紧，减少面板占屏高度 */
+@media (max-width: 576px) {
+  .rb-ui {
+    margin: 18px auto 26px;
+    padding: 12px 12px 8px;
+    border-radius: 16px;
+  }
+}
+
+/* ── 功能卡 ↔ 详情切换（配合 static/js/ui-help-panel.js） ────────────── */
+.rb-feature.is-active {
+  border-color: var(--ifm-color-primary);
+  box-shadow: 0 0 0 2px rgba(37, 194, 160, .22);
+}
+
+.rb-all-wrap {
+  display: flex;
+  justify-content: center;
+  margin: 10px 0 4px;
+}
+
+.rb-all-toggle {
+  appearance: none;
+  font: inherit;
+  font-size: 13.5px;
+  padding: 8px 20px;
+  border-radius: 999px;
+  border: 1px solid var(--ifm-color-emphasis-300);
+  background: var(--ifm-background-surface-color);
+  color: var(--ifm-color-emphasis-800);
+  cursor: pointer;
+  transition: border-color .15s ease, color .15s ease, background .15s ease;
+}
+
+.rb-all-toggle:hover,
+.rb-all-toggle:focus-visible {
+  border-color: var(--ifm-color-primary);
+  color: var(--ifm-color-primary);
+  outline: none;
+}
+
+/* 没有 JS 时所有小节本来就全部展开，按钮不出现；
+   脚本初始化后给 .rb-all-wrap 加 .rb-ready 才显示。 */
+.rb-all-wrap {
+  display: none;
+}
+
+.rb-all-wrap.rb-ready {
+  display: flex;
+}
+
+/* ── 状态 / PC / VR 面板用到的额外控件 ─────────────────────────────── */
+.rb-ui-status {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 0 0 6px;
+}
+
+.rb-ui-pill {
+  display: inline-flex;
+  align-items: center;
+  padding: 4px 12px;
+  border-radius: 999px;
+  background: #2f9e5b;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.rb-ui-btn-disabled {
+  color: #8e9195;
+  opacity: .7;
+}
+
+.rb-ui-sub {
+  text-align: center;
+  font-size: 11.5px;
+  color: #c9cdd1;
+  margin: 6px 0 4px;
+}
+
+.rb-ui-sub-left {
+  text-align: left;
+  margin-top: 8px;
+}
+
+.rb-ui-seg {
+  display: flex;
+  justify-content: center;
+  gap: 2px;
+  width: fit-content;
+  margin: 0 auto 6px;
+  padding: 2px;
+  border-radius: 999px;
+  border: 1px solid var(--rbui-line);
+  background: #2f3134;
+}
+
+.rb-ui-seg > span {
+  padding: 2px 14px;
+  border-radius: 999px;
+  font-size: 11px;
+  color: #b9bdc2;
+}
+
+.rb-ui-seg > span.is-on {
+  background: var(--rbui-accent);
+  color: #0f3941;
+  font-weight: 600;
+}
+
+.rb-ui-row-end {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-width: 0;
+}
+
+.rb-ui-trash {
+  display: inline-grid;
+  place-items: center;
+  color: #c3c8cd;
+}
+
+.rb-ui-slider {
+  position: relative;
+  flex: 1;
+  min-width: 36px;
+  height: 4px;
+  border-radius: 99px;
+  background: #4a4d52;
+  margin: 0 3px;
+}
+
+.rb-ui-slider-fill {
+  position: absolute;
+  left: 0;
+  top: 0;
+  height: 100%;
+  border-radius: 99px;
+  background: var(--rbui-accent);
+}
+
+.rb-ui-slider-knob {
+  position: absolute;
+  top: 50%;
+  width: 10px;
+  height: 10px;
+  margin: -5px 0 0 -5px;
+  border-radius: 50%;
+  background: var(--rbui-accent);
+  border: 2px solid #2b2b2b;
+}
+
+.rb-ui-cols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 6px 0;
+}
+
+.rb-ui-cols > .rb-ui-row {
+  margin: 0;
+}
+
+.rb-ui-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 2px 7px;
+  border-radius: 6px;
+  background: #262626;
+  border: 1px solid var(--rbui-line);
+  font-size: 11px;
+  color: var(--rbui-text);
+  white-space: nowrap;
+}
+
+.rb-ui-select::after {
+  content: "⌄";
+  font-size: 9px;
+  color: var(--rbui-muted);
+}
+
+.rb-ui-box {
+  border: 1px solid rgba(255, 255, 255, .13);
+  border-radius: 9px;
+  padding: 4px 5px;
+  margin: 6px 0;
+}
+
+.rb-ui-box > .rb-ui-row {
+  margin: 4px 0;
+}
+
+.rb-ui-action {
+  height: 28px;
+  display: grid;
+  place-items: center;
+  border-radius: 8px;
+  background: var(--rbui-row);
+  font-size: 11.5px;
+  color: var(--rbui-text);
+}
+
+.rb-ui-action-grow {
+  flex: 1;
+  display: grid;
+  place-items: center;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--rbui-row);
+  font-size: 12px;
+}
+
+.rb-ui-muted {
+  color: #9da1a6;
+}
+
+.rb-ui-tap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 6px;
+  margin: 4px 0 6px;
+}
+
+.rb-ui-tap-item {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  padding: 6px 8px;
+  border-radius: 8px;
+  background: #262626;
+  border: 1px solid var(--rbui-line);
+  font-size: 10.5px;
+  color: #c5c9cd;
+}
+
+.rb-ui-tap-item b {
+  color: var(--rbui-text);
+  font-weight: 600;
+}
+
+.rb-ui-tap-item em {
+  font-style: normal;
+  color: var(--rbui-muted);
+}
+
+/* ── 交互区：左面板 + 右功能列表（详情正文在下方） ───────────────────── */
+.rb-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 300px) minmax(0, 1fr);
+  gap: 26px;
+  align-items: start;
+  margin: 20px 0 28px;
+}
+
+.rb-hero .rb-ui {
+  float: none;
+  width: auto;
+  max-width: none;
+  margin: 0;
+  padding: 14px 14px 10px;
+}
+
+.rb-hero .rb-ui .rb-ui-panel {
+  max-width: none;
+}
+
+.rb-hero .rb-feature-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+}
+
+.rb-hero .rb-feature-grid.cols-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.rb-hero .rb-feature {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  background: var(--ifm-card-background-color, var(--ifm-background-surface-color));
+  border: 1px solid var(--ifm-color-emphasis-200);
+  transform: none;
+  box-shadow: none;
+}
+
+.rb-hero .rb-feature:hover {
+  transform: none;
+  box-shadow: none;
+  border-color: var(--ifm-color-primary);
+}
+
+.rb-hero .rb-feature-ico {
+  width: 26px;
+  height: 26px;
+  border-radius: 7px;
+}
+
+.rb-hero .rb-feature-ico svg {
+  width: 14px;
+  height: 14px;
+}
+
+.rb-hero .rb-feature-main {
+  gap: 0;
+  flex: 1;
+  min-width: 0;
+}
+
+.rb-hero .rb-feature-title {
+  font-size: 13px;
+}
+
+.rb-hero .rb-feature-state {
+  margin-top: 0;
+  font-size: 11px;
+}
+
+.rb-hero .rb-feature-state .rb-dot {
+  width: 6px;
+  height: 6px;
+}
+
+/* 窄屏：面板在上、功能列表在下（两列），详情仍在最下方 */
+@media (max-width: 995px) {
+  .rb-hero {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .rb-hero .rb-feature-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 576px) {
+  .rb-hero {
+    gap: 12px;
+    margin: 14px 0 20px;
+  }
+
+  .rb-hero .rb-feature {
+    padding: 7px 8px;
+    gap: 8px;
+  }
+
+  .rb-hero .rb-feature-ico {
+    width: 24px;
+    height: 24px;
+  }
+
+  .rb-hero .rb-feature-title {
+    font-size: 12.5px;
+  }
+
+  .rb-hero .rb-feature-state {
+    font-size: 10.5px;
+  }
+}
+/* 切换功能时，给选中的小节标题一个短暂的高亮底色 */
+.markdown h3 {
+  transition: background-color .45s ease, box-shadow .45s ease;
+}
+
+.markdown h3.rb-detail-flash {
+  background-color: rgba(37, 194, 160, .16);
+  box-shadow: 0 0 0 6px rgba(37, 194, 160, .16);
+  border-radius: 6px;
+}
+
+/* hidden 属性必须优先于 .markdown 里给 table 等元素设置的 display，
+   否则切换卡片后表格不会隐藏（hidden 被 display:block 覆盖）。 */
+.markdown [hidden] {
+  display: none !important;
+}
+
+/* 当前选中的小节：常驻高亮外框（由 ui-help-panel.js 定位，不改变正文布局） */
+.markdown {
+  position: relative;
+  isolation: isolate;
+}
+
+.rb-detail-frame {
+  position: absolute;
+  display: none;
+  z-index: -1;
+  pointer-events: none;
+  border: 1.5px solid var(--ifm-color-primary);
+  border-radius: 14px;
+  background: rgba(37, 194, 160, .05);
+  box-shadow: 0 0 0 4px rgba(37, 194, 160, .07);
+}
+
+/* 本页右侧目录：面板级（H2）条目用提示色背景框 */
+.table-of-contents.rb-toc > li > a {
+  display: inline-block;
+  margin: 3px 0;
+  padding: 3px 10px;
+  border-radius: 8px;
+  background: rgba(37, 194, 160, .14);
+  color: var(--ifm-color-primary);
+  font-weight: 600;
+  box-shadow: inset 0 0 0 1px rgba(37, 194, 160, .25);
+}
+
+.table-of-contents.rb-toc > li > a:hover {
+  background: var(--ifm-color-primary);
+  color: var(--ifm-background-color);
+  text-decoration: none;
+}
+
+.table-of-contents.rb-toc > li {
+  margin-top: 10px;
+}
