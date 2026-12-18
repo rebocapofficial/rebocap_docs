@@ -20,7 +20,7 @@ title: "제품 및 통신 관련 인증"
     <img src="/img/telec_rebocap_with_border.png" alt="telec" width="40%" />
   </div>
 
-- 인증 문서 다운로드: <a href="/img/files/MIC-RL-Certificate-rebocap.pdf" target="_blank" download="MIC-RL-Certificate-rebocap.pdf">다운로드</a>
+- 인증 문서 다운로드: <a href="https://doc.rebocap.com/img/files/MIC-RL-Certificate-rebocap.pdf" target="_blank" download="MIC-RL-Certificate-rebocap.pdf">다운로드</a>
 
 - 공식 인증 웹사이트 조회: [조회 주소](https://www.tele.soumu.go.jp/giteki/SearchServlet?pageID=jk01\&NUM=219-249127\&NAM=\&FOM=\&PC=\&YAR_FROM=\&MON_FROM=\&DAY_FROM=\&YAR_TO=\&MON_TO=\&DAY_TO=\&RAD=00-00-00-00\&TEC=1\&TEC=2\&TEC=3\&TEC=4\&TEC=5\&TEC=6\&TEC=7\&SK=0\&DC=0\&SC=1\&as_fid=72c46d34a65f25d1fc7ef4124c891fbf39a58692#searchlist)
 
@@ -34,7 +34,7 @@ title: "제품 및 통신 관련 인증"
 
 - 유럽 제품 및 무선 인증
 - 명판 식별: 제품 명판에 이미 반영됨
-- 인증 문서 다운로드 <a href="/img/files/Rebocap_CE_T.zip" target="_blank" download="Rebocap_CE_T.zip">다운로드</a>
+- 인증 문서 다운로드 <a href="https://doc.rebocap.com/img/files/Rebocap_CE_T.zip" target="_blank" download="Rebocap_CE_T.zip">다운로드</a>
 
 # 배터리 관련 인증
 
@@ -52,8 +52,8 @@ title: "제품 및 통신 관련 인증"
   </div>
 - 인증 문서 다운로드
 
-  - 문서 1 <a href="/img/files/rebocap_PSE-certificate.pdf" target="_blank" download="rebocap_PSE-certificate.pdf">다운로드</a>
-  - 문서 2 <a href="/img/files/PSE_602525.pdf" target="_blank" download="PSE_602525.pdf">다운로드</a>
+  - 문서 1 <a href="https://doc.rebocap.com/img/files/rebocap_PSE-certificate.pdf" target="_blank" download="rebocap_PSE-certificate.pdf">다운로드</a>
+  - 문서 2 <a href="https://doc.rebocap.com/img/files/PSE_602525.pdf" target="_blank" download="PSE_602525.pdf">다운로드</a>
 
 
 

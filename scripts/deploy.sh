@@ -237,7 +237,7 @@ log "Deploying ${REMOTE:0:7} (last successful: ${DEPLOYED:0:7})"
 # D-2 + C：先清理缓存与遗留产物腾出空间，再按构建真实需求预检。
 # 顺序不可颠倒：磁盘将满时若先要求 7 GB 才清理，会「因没有空间而无法腾空间」。
 cleanup_before_build
-require_disk "${BUILD_MIN_FREE_MB:-7000}" "$PROJECT_DIR" "Docusaurus 全量构建"
+require_disk "${BUILD_MIN_FREE_MB:-9000}" "$PROJECT_DIR" "Docusaurus 全量构建"
 
 # Abort any in-progress merge, discard ALL local changes, force-sync to remote
 git merge --abort 2>/dev/null || true

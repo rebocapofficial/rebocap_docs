@@ -55,5 +55,11 @@ backups/
 # AI Warning Memo (Local reference only, DO NOT COMMIT/PUSH)
 AI_WARNING_MEMO.md
 
+# UI 帮助页制作经验（本地参考，不入库）
+UI_HELP_PAGE_制作经验.md
+
+# 本地草稿 / 脚本 / 备份 / 截图（永不入库）
+scratch/
+
 # 测试素材（已验证，稳定后换成 CDN 链接，不入库）
 static/img/ue_plugin/ue插件_无声.mp4

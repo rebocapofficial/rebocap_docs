@@ -18,10 +18,10 @@ title: "製品および通信関連認証"
     <img src="/img/telec_recevier@4x.png" alt="telec" width="30%" />
   </div>
 
-- 認証ファイルのダウンロード：<a href="/img/files/MIC-RL-Certificate-rebocap.pdf" target="_blank" download="MIC-RL-Certificate-rebocap.pdf">ダウンロード</a>
+- 認証ファイルのダウンロード：<a href="https://doc.rebocap.com/img/files/MIC-RL-Certificate-rebocap.pdf" target="_blank" download="MIC-RL-Certificate-rebocap.pdf">ダウンロード</a>
   > 認証公式ウェブサイト検索：<a href="https://www.tele.soumu.go.jp/giteki/SearchServlet?pageID=jk01&amp;NUM=219-249127&amp;NAM=&amp;FOM=&amp;PC=&amp;YAR_FROM=&amp;MON_FROM=&amp;DAY_FROM=&amp;YAR_TO=&amp;MON_TO=&amp;DAY_TO=&amp;RAD=00-00-00-00&amp;TEC=1&amp;TEC=2&amp;TEC=3&amp;TEC=4&amp;TEC=5&amp;TEC=6&amp;TEC=7&amp;SK=0&amp;DC=0&amp;SC=1&amp;as_fid=72c46d34a65f25d1fc7ef4124c891fbf39a58692#searchlist" target="_blank">検索アドレス</a>
 
-- テレック受信機認証ファイル：<a href="/img/files/MIC-RL-Certificate_240723004_219-249257.pdf" target="_blank" download="MIC-RL-Certificate-rebocap.pdf">ダウンロード</a>
+- テレック受信機認証ファイル：<a href="https://doc.rebocap.com/img/files/MIC-RL-Certificate_240723004_219-249257.pdf" target="_blank" download="MIC-RL-Certificate-rebocap.pdf">ダウンロード</a>
   > 認証公式ウェブサイト検索：<a href="https://www.tele.soumu.go.jp/giteki/SearchServlet?pageID=jk01&amp;NUM=219-249257&amp;NAM=&amp;FOM=&amp;PC=&amp;YAR_FROM=&amp;MON_FROM=&amp;DAY_FROM=&amp;YAR_TO=&amp;MON_TO=&amp;DAY_TO=&amp;RAD=00-00-00-00&amp;TEC=1&amp;TEC=2&amp;TEC=3&amp;TEC=4&amp;TEC=5&amp;TEC=6&amp;TEC=7&amp;SK=0&amp;DC=0&amp;SC=1&amp;as_fid=c98221d36248d7d901cb605c3d5e2cc7513df13a#searchlist" target="_blank">検索アドレス</a>
 
 ## FCC ID 認証
@@ -32,7 +32,7 @@ title: "製品および通信関連認証"
 ## CE 認証
 - ヨーロッパ地域製品および無線認証
 - 名札表示：製品名札に既に表示されています
-- 認証書類ダウンロード <a href="/img/files/Rebocap_CE_T.zip" target="_blank" download="Rebocap_CE_T.zip">download</a>
+- 認証書類ダウンロード <a href="https://doc.rebocap.com/img/files/Rebocap_CE_T.zip" target="_blank" download="Rebocap_CE_T.zip">download</a>
 
 <span id="バッテリー関連認証" class="legacy-anchor-alias" aria-hidden="true"></span>
 
@@ -48,5 +48,5 @@ _認証完了、2つの証明書の表紙を追加予定_
     <img src="/img/rebocap_pse.png" alt="telec" width="40%" />
   </div>
 - 認証書類ダウンロード
-  - ファイル1 <a href="/img/files/rebocap_PSE-certificate.pdf" target="_blank" download="rebocap_PSE-certificate.pdf">download</a>
-  - ファイル2 <a href="/img/files/PSE_602525.pdf" target="_blank" download="PSE_602525.pdf">download</a>
+  - ファイル1 <a href="https://doc.rebocap.com/img/files/rebocap_PSE-certificate.pdf" target="_blank" download="rebocap_PSE-certificate.pdf">download</a>
+  - ファイル2 <a href="https://doc.rebocap.com/img/files/PSE_602525.pdf" target="_blank" download="PSE_602525.pdf">download</a>
