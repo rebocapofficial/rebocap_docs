@@ -14,6 +14,24 @@ function checkHtmlIntegrity(dir) {
       const html = fs.readFileSync(file, 'utf8');
       if (html.includes('\0')) throw new Error(`NUL character in generated HTML: ${file}`);
       if (html.includes('data-legacy-anchor-generated')) throw new Error(`Post-build DOM injection found in ${file}`);
+      if (html.includes('data-canonical-id')) {
+        const $ = load(html);
+        const idCounts = new Map();
+        $('[id]').each((_, element) => {
+          const id = $(element).attr('id');
+          idCounts.set(id, (idCounts.get(id) || 0) + 1);
+        });
+        for (const element of $('[data-canonical-id]').toArray()) {
+          const target = $(element).attr('data-canonical-id');
+          if (!target) continue;
+          const count = idCounts.get(target) || 0;
+          if (count !== 1) {
+            throw new Error(
+              `Canonical target #${target} must appear exactly once on ${file} (found ${count}), referenced by data-canonical-id of #${$(element).attr('id') || '(no id)'}`,
+            );
+          }
+        }
+      }
     }
   }
 }

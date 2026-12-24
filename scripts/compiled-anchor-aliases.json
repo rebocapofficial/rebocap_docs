@@ -867,6 +867,24 @@
         "tag": "h2",
         "text": "SteamVR 트래커 표시 및 숨기기",
         "occurrence": 0
+      },
+      {
+        "id": "vr-헤드셋--스트리밍-소프트웨어-권장-사항",
+        "tag": "h2",
+        "text": "VR 헤드셋 / 스트리밍 소프트웨어 권장 사항",
+        "occurrence": 0
+      },
+      {
+        "id": "steamvr-연결-실패",
+        "tag": "h2",
+        "text": "SteamVR 연결 실패",
+        "occurrence": 0
+      },
+      {
+        "id": "openvr-게임에서-트래킹-포인트를-인식하지-못함",
+        "tag": "h2",
+        "text": "OpenVR 게임에서 트래킹 포인트를 인식하지 못함",
+        "occurrence": 0
       }
     ]
   },
@@ -1842,6 +1860,180 @@
         "id": "日誌功能",
         "tag": "h1",
         "text": "日誌功能",
+        "occurrence": 0
+      }
+    ]
+  },
+  "i18n/zh-Hans/docusaurus-plugin-content-docs/current/rebocap-tutorials/steamvr_guide.mdx": {
+    "page": "zh-Hans/docs/rebocap-tutorials/steamvr_guide/index.html",
+    "aliases": [
+      {
+        "id": "vr头显--串流软件操作建议",
+        "tag": "h2",
+        "text": "VR头显 / 串流软件操作建议",
+        "occurrence": 0
+      },
+      {
+        "id": "无法连接steamvr",
+        "tag": "h2",
+        "text": "无法连接SteamVR",
+        "occurrence": 0
+      },
+      {
+        "id": "steamvr追踪点的显示和隐藏",
+        "tag": "h2",
+        "text": "SteamVR追踪点的显示和隐藏",
+        "occurrence": 0
+      },
+      {
+        "id": "openvr的游戏无法识别追踪点",
+        "tag": "h2",
+        "text": "OpenVR的游戏无法识别追踪点",
+        "occurrence": 0
+      }
+    ]
+  },
+  "i18n/zh-Hant/docusaurus-plugin-content-docs/current/rebocap-tutorials/steamvr_guide.mdx": {
+    "page": "zh-Hant/docs/rebocap-tutorials/steamvr_guide/index.html",
+    "aliases": [
+      {
+        "id": "vr-頭顯--串流軟體操作建議",
+        "tag": "h2",
+        "text": "VR 頭顯 / 串流軟體操作建議",
+        "occurrence": 0
+      },
+      {
+        "id": "無法連接-steamvr",
+        "tag": "h2",
+        "text": "無法連接 SteamVR",
+        "occurrence": 0
+      },
+      {
+        "id": "steamvr-追蹤點的顯示和隱藏",
+        "tag": "h2",
+        "text": "SteamVR 追蹤點的顯示和隱藏",
+        "occurrence": 0
+      },
+      {
+        "id": "openvr-的遊戲無法識別追蹤點",
+        "tag": "h2",
+        "text": "OpenVR 的遊戲無法識別追蹤點",
+        "occurrence": 0
+      }
+    ]
+  },
+  "i18n/ja/docusaurus-plugin-content-docs/current/rebocap-tutorials/steamvr_guide.mdx": {
+    "page": "ja/docs/rebocap-tutorials/steamvr_guide/index.html",
+    "aliases": [
+      {
+        "id": "vrヘッドセット--ストリーミングソフトの操作推奨",
+        "tag": "h2",
+        "text": "VRヘッドセット / ストリーミングソフトの操作推奨",
+        "occurrence": 0
+      },
+      {
+        "id": "steamvrに接続できない場合",
+        "tag": "h2",
+        "text": "SteamVRに接続できない場合",
+        "occurrence": 0
+      },
+      {
+        "id": "steamvrトラッキング点の表示と非表示",
+        "tag": "h2",
+        "text": "SteamVRトラッキング点の表示と非表示",
+        "occurrence": 0
+      },
+      {
+        "id": "openvr-のゲームでトラッキングポイントが認識されない",
+        "tag": "h2",
+        "text": "OpenVR のゲームでトラッキングポイントが認識されない",
+        "occurrence": 0
+      }
+    ]
+  },
+  "i18n/es/docusaurus-plugin-content-docs/current/rebocap-tutorials/steamvr_guide.mdx": {
+    "page": "es/docs/rebocap-tutorials/steamvr_guide/index.html",
+    "aliases": [
+      {
+        "id": "recomendaciones-de-visor-vr--software-de-transmisión",
+        "tag": "h2",
+        "text": "Recomendaciones de Visor VR / Software de Transmisión",
+        "occurrence": 0
+      },
+      {
+        "id": "no-se-puede-conectar-a-steamvr",
+        "tag": "h2",
+        "text": "No se puede conectar a SteamVR",
+        "occurrence": 0
+      },
+      {
+        "id": "mostrar-y-ocultar-rastreadores-de-steamvr",
+        "tag": "h2",
+        "text": "Mostrar y Ocultar Rastreadores de SteamVR",
+        "occurrence": 0
+      },
+      {
+        "id": "los-juegos-de-openvr-no-reconocen-los-puntos-de-seguimiento",
+        "tag": "h2",
+        "text": "Los juegos de OpenVR no reconocen los puntos de seguimiento",
+        "occurrence": 0
+      }
+    ]
+  },
+  "i18n/fr/docusaurus-plugin-content-docs/current/rebocap-tutorials/steamvr_guide.mdx": {
+    "page": "fr/docs/rebocap-tutorials/steamvr_guide/index.html",
+    "aliases": [
+      {
+        "id": "recommandations-pour-le-casque-vr--logiciel-de-streaming",
+        "tag": "h2",
+        "text": "Recommandations pour le casque VR / Logiciel de streaming",
+        "occurrence": 0
+      },
+      {
+        "id": "impossible-de-se-connecter-à-steamvr",
+        "tag": "h2",
+        "text": "Impossible de se connecter à SteamVR",
+        "occurrence": 0
+      },
+      {
+        "id": "afficher-et-masquer-les-trackers-steamvr",
+        "tag": "h2",
+        "text": "Afficher et masquer les trackers SteamVR",
+        "occurrence": 0
+      },
+      {
+        "id": "les-jeux-openvr-ne-reconnaissent-pas-les-points-de-suivi",
+        "tag": "h2",
+        "text": "Les jeux OpenVR ne reconnaissent pas les points de suivi",
+        "occurrence": 0
+      }
+    ]
+  },
+  "i18n/ru/docusaurus-plugin-content-docs/current/rebocap-tutorials/steamvr_guide.mdx": {
+    "page": "ru/docs/rebocap-tutorials/steamvr_guide/index.html",
+    "aliases": [
+      {
+        "id": "рекомендации-по-vr-гарнитурам--по-для-стриминга",
+        "tag": "h2",
+        "text": "Рекомендации по VR-гарнитурам / ПО для стриминга",
+        "occurrence": 0
+      },
+      {
+        "id": "не-удается-подключиться-к-steamvr",
+        "tag": "h2",
+        "text": "Не удается подключиться к SteamVR",
+        "occurrence": 0
+      },
+      {
+        "id": "отображение-и-скрытие-трекеров-steamvr",
+        "tag": "h2",
+        "text": "Отображение и скрытие трекеров SteamVR",
+        "occurrence": 0
+      },
+      {
+        "id": "игры-openvr-не-распознают-точки-отслеживания",
+        "tag": "h2",
+        "text": "Игры OpenVR не распознают точки отслеживания",
         "occurrence": 0
       }
     ]

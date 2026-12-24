@@ -13,6 +13,30 @@ When adding a new compatibility ID, put it in the appropriate source file and
 add its ID/page to the fixtures. If the heading already supplies that ID, do not
 add a second span. Preserve existing IDs when translating or renaming headings.
 
+## Canonical anchors and localized aliases
+
+A canonical anchor is an explicit heading ID shared by all locales of a page
+(for example `## Unable to Connect to SteamVR {#unable-to-connect-to-steamvr}`).
+Canonical IDs are opt-in per heading: use them only for the small subset of
+pages/headings that need language-independent links, not as a site-wide rule.
+
+Do not discard the old localized auto ID when adding a canonical ID. Keep it as
+a source-rendered compatibility anchor next to the heading, with
+`data-canonical-id` pointing at the canonical ID:
+
+```html
+<span id="无法连接steamvr" class="legacy-anchor-alias"
+      data-canonical-id="unable-to-connect-to-steamvr" aria-hidden="true"></span>
+```
+
+`static/js/anchor-canonical.js` rewrites an old localized hash in the address
+bar to the canonical ID. Docusaurus's locale switcher already keeps the hash,
+so a canonical URL lands on the same heading after switching languages. Record
+localized alias IDs added for a canonical ID in the same compatibility fixtures;
+the alias and its canonical target must resolve exactly once on the page —
+`check-anchor-aliases.mjs` verifies this for every built page. H1 page titles do
+not receive rendered IDs and are not used as anchor targets.
+
 `npm run build` and `deploy.sh` check compatibility IDs, HTML integrity and
 internal links. `check-anchor-aliases.mjs` never modifies output files.
 

@@ -138,7 +138,7 @@ const config: Config = {
   ],
 
 
-  scripts: ['/js/custom_carousel.js?v=3', '/js/beta-issues.js?v=1', '/js/ui-help-panel.js?v=1'],
+  scripts: ['/js/custom_carousel.js?v=3', '/js/beta-issues.js?v=1', '/js/ui-help-panel.js?v=1', '/js/anchor-canonical.js?v=1'],
 
 
   themeConfig: {
